@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ThreeWeight.dual_triples_ordered",
+    "ThreeWeight.involution_fixes_coordinate",
+    "ThreeWeight.uniform_even_cycles_excluded"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

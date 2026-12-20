@@ -1,0 +1,42 @@
+version: v0.4
+project:
+  name: An involution obstruction for binary three-weight codes of length 48
+  description: >-
+    A full-support binary linear code of length 48 and dimension 9 whose
+    nonzero weights belong to {20,24,28} has 210 ordered triples of
+    coordinates summing to zero on the code. Every involutory coordinate
+    automorphism fixes a coordinate. Consequently an automorphism cannot
+    have uniform even cycle length, including cycle types consisting of
+    four 12-cycles or six 8-cycles. The proof derives the third signed
+    weight moment and uses a parity count on coordinate triples.
+  authors: [Ranbaixin]
+  responsible_maintainers: [Ranbaixin]
+  license: MIT
+classification:
+  arxiv: [cs.IT, math.CO]
+  msc2020: [94B05, 05E18]
+sources:
+  - title: A fixed-position theorem for involutions of full-support binary length-48 three-weight codes
+    type: original-proof
+    relationship: other
+    note: This development presents an automorphism obstruction for the specified parameters. It makes no priority claim for the moment formula or parity principle.
+  - title: On strongly walk regular graphs, triple sum sets and their codes
+    authors: [Michael Kiermaier, Sascha Kurz, Patrick Solé, Michael Stoll, Alfred Wassermann]
+    type: article
+    relationship: background
+    location: https://doi.org/10.1007/s10623-022-01118-z
+    note: Section 2.2 gives moment identities and Table 1 lists the projective parameter set. Our theorem uses the weaker full-support condition and imposes a symmetry constraint.
+automation:
+  methods:
+    - method: agent
+      models: [OpenAI GPT-6 family]
+      framework: OpenAI Codex
+      prompting_notes: An earlier finite symmetry exclusion motivated the search for an independent proof. Codex derived and formalized the character count and the involution argument.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: The statements were checked against coordinate-code definitions and compiled in Lean. No independent human mathematical review is recorded.
+fidelity:
+  divergences: The theorem rules out the specified automorphisms. It does not determine whether a code with the stated parameters exists without symmetry restrictions.
+status:
+  notes: Three mathematical declarations are compared. The Hamming benchmark and the reductions conditional on external distance bounds are separate companion modules.
