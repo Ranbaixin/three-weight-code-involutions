@@ -1,0 +1,74 @@
+Build completed successfully (1643 jobs).
+GL(9,2) order 699612310033197642547200, conjugacy classes 490, distinct orbits 349
+Residue test leaves 124 orbits
+1 34624 7 19 21 42 50 52 67 140 304
+16 40000 37 74 290 400
+35 34112 7 81 137 162 268 289
+60 36416 13 26 193 273 292
+151 46656 74 161 276
+217 33984 25 100 112 131 137 262 392
+231 38592 26 97 140 262 274 400
+ANF 0 7 19 21 42 50 52 67 140 304
+form 1 shear 0 peak 184 matches 1 accepted 1
+ANF 0 33 37 74 288 290 400
+ANF 0 5 37 74 290 400
+ANF 0 37 74 144 290 400
+form 16 shear 1 peak 200 matches 3 accepted 0
+ANF 0 7 32 33 34 81 137 160 162 256 257 260 264 268 289
+form 35 shear 0 peak 184 matches 1 accepted 0
+ANF 0 13 26 193 273 292
+ANF 0 13 26 193 257 273 288 292
+ANF 0 4 5 13 26 36 193 260 273 292
+form 60 shear 1 peak 184 matches 3 accepted 0
+form 151 shear 1 peak 216 matches 0 accepted 0
+form 217 shear 0 peak 168 matches 0 accepted 0
+form 231 shear 0 peak 168 matches 0 accepted 0
+Stabilizers 768 82944 8064 4608
+Weight 164 756987922760787925401600 translated representatives passing Walsh tests 1
+direct n0 2 counts 16 2552 53312 290304 11520 768 0
+direct n0 4 counts 3589 19808 90528 274176 2048 0
+inverse n0 2 counts 59136 1792 0
+inverse n0 4 counts 64128 0 0
+replaying CodeSpec
+replaying Moments
+replaying Involutions
+replaying Solution
+replaying Reduction
+replaying Quadratic
+replaying Fixed
+replaying ExcludeEight
+replaying Correlation
+replaying ExcludeTwo
+replaying Witness
+replaying Cycles
+replaying Maximum
+replaying Projective
+replaying Unrestricted
+replaying Radical
+replaying Layers
+replaying NormalForm
+replaying Certificate
+'ThreeWeight.Unrestricted.exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.maximum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.Lift.spectrum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.Spectrum.plus_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.quadratic_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.Spectrum.rank_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.Spectrum.small_radical_codimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.Lift.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.Lift.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.Lift.layer_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.Lift.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.model_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.affine_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.Spectrum.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.model_no_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.model_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.model_planes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.finite_iff_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.exclusion_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.maximum_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeWeight.Unrestricted.three_weight_maximum_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]

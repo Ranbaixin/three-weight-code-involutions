@@ -1,6 +1,6 @@
 name = "ThreeWeightCodes"
 version = "1.0.0"
-defaultTargets = ["Solution", "Hamming7", "AdjoinOnes", "Projective", "SelfComplementary"]
+defaultTargets = ["Solution", "Hamming7", "AdjoinOnes", "Projective", "SelfComplementary", "Unrestricted", "Radical", "Layers", "NormalForm", "Certificate"]
 
 [[require]]
 name = "mathlib"
@@ -60,3 +60,18 @@ name = "Projective"
 
 [[lean_lib]]
 name = "SelfComplementary"
+
+[[lean_lib]]
+name = "Unrestricted"
+
+[[lean_lib]]
+name = "Radical"
+
+[[lean_lib]]
+name = "Layers"
+
+[[lean_lib]]
+name = "NormalForm"
+
+[[lean_lib]]
+name = "Certificate"

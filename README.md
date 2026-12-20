@@ -1,4 +1,23 @@
-# A sharp dimension bound for binary three-weight codes of length 48
+# The projective dimension bound at length 48
+
+**No projective binary [48,9] code has all nonzero weights in {20,24,28}.** The computer-assisted proof allows any automorphism group, including the trivial group. Together with the explicit eight-dimensional example and the third-moment bound, it gives maximum dimension **8**. The example realizes all three weights.
+
+[Proof and finite algorithms](UNRESTRICTED.md) · [Lean interface](Certificate.lean) · [Reproduction script](unrestricted/replay.sh) · [Expected counts](unrestricted/expected.txt) · [Literature assessment](LITERATURE.md)
+
+The proof filters cubic signs down to eight affine families and one linear normal form. Two different column searches exclude that form. The result addresses the length-48, dimension-nine row with multiplicities $(171,163,177)$ in [Table 1 of Kiermaier et al.](https://epub.uni-bayreuth.de/id/eprint/7176/1/s10623-022-01118-z.pdf#page=10).
+
+**Formal status.** The unrestricted exclusion is a computer-assisted proof with partial Lean verification. Two explicit hypotheses in [Certificate.lean](Certificate.lean) remain external. `Coverage` concerns the eight affine families and `NoColumns` concerns the final column problem. The Lean kernel verifies the equivalence with the original code problem, correlation and layer constraints, Walsh obstructions for the seven discarded inputs, centering of the remaining one and the implications of both hypotheses. Neither external computation is imported as an axiom.
+
+With the pinned Lean 4.35.0 toolchain, Bash, Python 3.10+ and a C++20 compiler, run
+
+```sh
+lake exe cache get
+./unrestricted/replay.sh
+```
+
+Use `./unrestricted/replay.sh --finite` for only the integer computations, or `./unrestricted/replay.sh --lean` for only the build, kernel replay and axiom audit. The [full log](unrestricted/verified.txt) records the successful run. This research branch has no journal or registry endorsement.
+
+## Earlier unconditional Lean results with symmetry
 
 **The maximum dimension is 8** if every nonzero word has weight 20, 24 or 28 and some coordinate automorphism has a common cycle length greater than one on all 48 coordinates. The upper bound allows zero and repeated columns. An explicit projective code attains it, realizes all three weights and admits sixteen 3-cycles.
 
@@ -6,9 +25,9 @@ A second sharp result concerns doubly even self-complementary binary codes of le
 
 [Mathematical proof](PROOF.md) · [Literature and novelty assessment](LITERATURE.md) · [Independent finite checks](SEARCH.md) · [Original involution release](https://github.com/Ranbaixin/three-weight-code-involutions/releases/tag/v1.0.0)
 
-## Scope and proof
+### Scope and proof of the symmetry results
 
-An automorphism of a nine-dimensional code with these allowed weights can have no nontrivial common cycle length. In particular the code cannot admit a nontrivial semiregular permutation group on the coordinates, since the cycles of any nonidentity element of such a group all have length equal to its order. The general existence question in [Table 1 of Kiermaier et al.](https://doi.org/10.1007/s10623-022-01118-z) allows codes with no such symmetry and remains outside this theorem.
+An automorphism of a nine-dimensional code with these allowed weights can have no nontrivial common cycle length. In particular the code cannot admit a nontrivial semiregular permutation group on the coordinates, since the cycles of any nonidentity element of such a group all have length equal to its order. For projective codes the separate argument above also handles every remaining cycle type.
 
 The third moment excludes larger dimensions and a parity argument handles even cycles. This leaves the cycle type $3^{16}$. Its two possible fixed subcodes are excluded using the second moment, quadratic signs and a gap in the number of positive values of an invariant cubic sign. The Lean upper bound uses no external search results.
 
@@ -22,7 +41,7 @@ The third moment excludes larger dimensions and a parity argument handles even c
 
 See [CodeSpec.lean](CodeSpec.lean) and [Cycles.lean](Cycles.lean) for the definitions. The code is a submodule of the 48-coordinate binary word space. Dimension is Mathlib's finrank and the common cycle length uses the minimal period of each position. The [generator](Witness.lean) and [projectivity check](Projective.lean) use kernel computation.
 
-## Reproduce
+### Reproduce the earlier symmetry results
 
 Use the pinned Lean 4.35.0 toolchain and Mathlib revision from the manifest. With the repository checked out at this revision, run
 
