@@ -1,6 +1,6 @@
 name = "ThreeWeightCodes"
 version = "1.0.0"
-defaultTargets = ["Solution", "Hamming7", "AdjoinOnes"]
+defaultTargets = ["Solution", "Hamming7", "AdjoinOnes", "Projective", "SelfComplementary"]
 
 [[require]]
 name = "mathlib"
@@ -27,3 +27,36 @@ name = "Challenge"
 
 [[lean_lib]]
 name = "Solution"
+
+[[lean_lib]]
+name = "Reduction"
+
+[[lean_lib]]
+name = "Witness"
+
+[[lean_lib]]
+name = "Quadratic"
+
+[[lean_lib]]
+name = "Fixed"
+
+[[lean_lib]]
+name = "ExcludeEight"
+
+[[lean_lib]]
+name = "Cycles"
+
+[[lean_lib]]
+name = "Correlation"
+
+[[lean_lib]]
+name = "ExcludeTwo"
+
+[[lean_lib]]
+name = "Maximum"
+
+[[lean_lib]]
+name = "Projective"
+
+[[lean_lib]]
+name = "SelfComplementary"

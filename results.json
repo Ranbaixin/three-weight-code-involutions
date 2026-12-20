@@ -1,0 +1,363 @@
+{
+  "fixed_one": {
+    "normalized": 10611,
+    "representatives": 19,
+    "candidates": 930,
+    "survivors": 0,
+    "rows": [
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          22,
+          31,
+          34,
+          35
+        ],
+        "forms": 3,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          22,
+          31,
+          34,
+          37
+        ],
+        "forms": 116,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          22,
+          31,
+          34,
+          39
+        ],
+        "forms": 116,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          22,
+          31,
+          36,
+          39
+        ],
+        "forms": 204,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          22,
+          31,
+          36,
+          44
+        ],
+        "forms": 1308,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          22,
+          31,
+          36,
+          46
+        ],
+        "forms": 690,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          22,
+          31,
+          36,
+          48
+        ],
+        "forms": 1308,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          22,
+          31,
+          45,
+          46
+        ],
+        "forms": 78,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          22,
+          31,
+          45,
+          57
+        ],
+        "forms": 276,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          22,
+          31,
+          47,
+          55
+        ],
+        "forms": 336,
+        "candidates": 120
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          22,
+          32,
+          37,
+          45
+        ],
+        "forms": 756,
+        "candidates": 184
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          58,
+          0,
+          48,
+          65
+        ],
+        "forms": 60,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          58,
+          4,
+          36,
+          44
+        ],
+        "forms": 1320,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          58,
+          4,
+          36,
+          55
+        ],
+        "forms": 1320,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          58,
+          4,
+          47,
+          55
+        ],
+        "forms": 240,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          58,
+          4,
+          47,
+          80
+        ],
+        "forms": 780,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          58,
+          23,
+          32,
+          45
+        ],
+        "forms": 720,
+        "candidates": 0
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          58,
+          23,
+          36,
+          49
+        ],
+        "forms": 960,
+        "candidates": 626
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          3,
+          58,
+          27,
+          42,
+          83
+        ],
+        "forms": 20,
+        "candidates": 0
+      }
+    ]
+  },
+  "fixed_three": {
+    "bisections": 30,
+    "support_orbits": 13,
+    "multisets": 613896,
+    "pairs": 11702880,
+    "survivors": 0,
+    "rows": [
+      {
+        "odd_support": 0,
+        "orbit": 1,
+        "multisets": 0,
+        "pairs": 0
+      },
+      {
+        "odd_support": 1406,
+        "orbit": 210,
+        "multisets": 432,
+        "pairs": 2544
+      },
+      {
+        "odd_support": 4340,
+        "orbit": 168,
+        "multisets": 510,
+        "pairs": 7560
+      },
+      {
+        "odd_support": 7991,
+        "orbit": 1008,
+        "multisets": 280,
+        "pairs": 9600
+      },
+      {
+        "odd_support": 32698,
+        "orbit": 280,
+        "multisets": 120,
+        "pairs": 792
+      },
+      {
+        "odd_support": 114558,
+        "orbit": 360,
+        "multisets": 22,
+        "pairs": 0
+      },
+      {
+        "odd_support": 261117,
+        "orbit": 21,
+        "multisets": 0,
+        "pairs": 0
+      },
+      {
+        "odd_support": 2097211,
+        "orbit": 21,
+        "multisets": 288,
+        "pairs": 0
+      },
+      {
+        "odd_support": 2101240,
+        "orbit": 280,
+        "multisets": 72,
+        "pairs": 0
+      },
+      {
+        "odd_support": 2101455,
+        "orbit": 360,
+        "multisets": 154,
+        "pairs": 0
+      },
+      {
+        "odd_support": 2112989,
+        "orbit": 1008,
+        "multisets": 30,
+        "pairs": 0
+      },
+      {
+        "odd_support": 2128639,
+        "orbit": 210,
+        "multisets": 8,
+        "pairs": 0
+      },
+      {
+        "odd_support": 2422271,
+        "orbit": 168,
+        "multisets": 1,
+        "pairs": 0
+      }
+    ]
+  }
+}
