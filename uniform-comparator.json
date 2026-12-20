@@ -1,0 +1,29 @@
+{
+  "challenge_module": "UniformChallenge",
+  "solution_module": "UniformSolution",
+  "theorem_names": [
+    "ThreeWeight.maximum_including_zero_columns",
+    "ThreeWeight.maximum_dimension_eight",
+    "ThreeWeight.projective_maximum_dimension_eight",
+    "ThreeWeight.three_cycles_excluded",
+    "ThreeWeight.self_complementary_maximum_nine",
+    "ThreeWeight.dimension_at_most_eight",
+    "ThreeWeight.Example8.example_exists",
+    "ThreeWeight.upper_with_zero_columns"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "con-ron": [
+      "con-ron",
+      "--verified",
+      "--jobs=1"
+    ],
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}

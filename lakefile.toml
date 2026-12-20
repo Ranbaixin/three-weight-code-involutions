@@ -60,3 +60,18 @@ name = "Projective"
 
 [[lean_lib]]
 name = "SelfComplementary"
+
+[[lean_lib]]
+name = "UniformChallenge"
+
+[[lean_lib]]
+name = "UniformSolution"
+
+[[lean_lib]]
+name = "Motion"
+
+[[lean_lib]]
+name = "MotionChallenge"
+
+[[lean_lib]]
+name = "MotionSolution"

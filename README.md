@@ -1,5 +1,9 @@
 # A sharp dimension bound for binary three-weight codes of length 48
 
+## Research branch
+
+[Sharp dimensions and motion](RESEARCH.md) adds the general fixed-code inequalities and two independent comparison configurations. The original submission metadata below continues to describe the earlier version.
+
 **The maximum dimension is 8** if every nonzero word has weight 20, 24 or 28 and some coordinate automorphism has a common cycle length greater than one on all 48 coordinates. The upper bound allows zero and repeated columns. An explicit projective code attains it, realizes all three weights and admits sixteen 3-cycles.
 
 A second sharp result concerns doubly even self-complementary binary codes of length 48, minimum distance at least 20, admitting sixteen 3-cycles. **Their maximum dimension is 9.**
