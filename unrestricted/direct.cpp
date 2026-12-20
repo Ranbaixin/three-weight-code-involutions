@@ -5,11 +5,18 @@
 #include <bit>
 #include <cstdint>
 #include <iostream>
-#include <stdexcept>
 #include <unordered_map>
 #include <vector>
 
+#include <limits>
+#include <stdexcept>
 using namespace std;
+static_assert(numeric_limits<int>::digits >= 31 && numeric_limits<unsigned>::digits >= 32);
+void add_count(uint64_t& count, uint64_t delta = 1) {
+    if (delta > numeric_limits<uint64_t>::max() - count)
+        throw overflow_error("counter overflow");
+    count += delta;
+}
 using Mask = uint64_t;
 using Key = uint64_t;
 constexpr int order[] = {0,1,2,4,3,5,6};
@@ -96,7 +103,7 @@ using Profile = array<int,64>;
 array<uint64_t,8> counts{};
 int stop;
 void join(int d, Tuple& t, const Profile& prefix) {
-    ++counts[d];
+    add_count(counts[d]);
     if (d == stop) throw runtime_error("column extension found");
     Key key = project(d,t[0],&t);
     auto bucket = layers[d].find(key);

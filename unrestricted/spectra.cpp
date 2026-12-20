@@ -6,10 +6,17 @@
 #include <cstdint>
 #include <iostream>
 #include <sstream>
-#include <stdexcept>
 #include <vector>
 
+#include <limits>
+#include <stdexcept>
 using namespace std;
+static_assert(numeric_limits<int>::digits >= 31 && numeric_limits<unsigned>::digits >= 32);
+void add_count(uint64_t& count, uint64_t delta = 1) {
+    if (delta > numeric_limits<uint64_t>::max() - count)
+        throw overflow_error("counter overflow");
+    count += delta;
+}
 using Half = array<int16_t, 256>;
 using Table = array<int, 512>;
 
@@ -83,14 +90,14 @@ Table model() {
 }
 
 struct Counters {
-    int candidates = 0, accepted = 0;
+    uint64_t candidates = 0, accepted = 0;
 };
 
 // The two half spectra change independently by a frequency shift and a sign.
 // The linear terms multiplied by the last input bit allow independent shifts.
 void candidate(const Half& p, const Half& q, int i, int j, int a, int b,
                int mask, Counters& counts) {
-    ++counts.candidates;
+    add_count(counts.candidates);
     Table w{};
     int center = 0;
     for (int u = 0; u < 512; ++u) {
@@ -120,7 +127,7 @@ void candidate(const Half& p, const Half& q, int i, int j, int a, int b,
     const Table target = model();
     for (int x = 0; x < 512; ++x)
         check(w[shear(x,mask)] == 512*target[x], "unexpected sign survives");
-    ++counts.accepted;
+    add_count(counts.accepted);
 }
 
 int peak(const Half& a) {
@@ -180,7 +187,7 @@ Counters scan(int index, const vector<int>& terms) {
 }
 
 int main() {
-    int forms = 0, matches = 0, accepted = 0;
+    uint64_t forms = 0, matches = 0, accepted = 0;
     for (string line; getline(cin,line); ) {
         istringstream in(line);
         int index, bound;
@@ -192,9 +199,9 @@ int main() {
         }
         check(in.eof(), "trailing input");
         auto counts = scan(index, terms);
-        matches += counts.candidates;
-        accepted += counts.accepted;
-        ++forms;
+        add_count(matches, counts.candidates);
+        add_count(accepted, counts.accepted);
+        add_count(forms);
     }
     check(forms == 7 && matches == 8 && accepted == 1, "unexpected spectrum totals");
 }

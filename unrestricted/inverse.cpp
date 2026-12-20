@@ -6,10 +6,17 @@
 #include <cstdint>
 #include <iostream>
 #include <map>
-#include <stdexcept>
 #include <vector>
 
+#include <limits>
+#include <stdexcept>
 using namespace std;
+static_assert(numeric_limits<int>::digits >= 31 && numeric_limits<unsigned>::digits >= 32);
+void add_count(uint64_t& count, uint64_t delta = 1) {
+    if (delta > numeric_limits<uint64_t>::max() - count)
+        throw overflow_error("counter overflow");
+    count += delta;
+}
 using Mask = uint64_t;
 using Row = array<int,64>;
 using Tail = array<int,2>;
@@ -155,9 +162,10 @@ bool recover(Row a, Layer& layer) {
     return layer.valid();
 }
 
-int reached[3]{}, n0;
+uint64_t reached[3]{};
+int n0;
 void complete(const Domain& options, int level) {
-    ++reached[level];
+    add_count(reached[level]);
     if (level == 2) throw runtime_error("inverse extension survived");
     System sys;
     Mask ternary = 0;
@@ -253,9 +261,9 @@ int main() {
         for (int i = 0; i < 64; ++i)
             for (const auto& z : first[i]) search(z,others[i]);
         cout << "inverse n0 " << size << " counts";
-        for (int v : reached) cout << ' ' << v;
+        for (auto v : reached) cout << ' ' << v;
         cout << endl;
-        require(reached[0] == (size == 2 ? 59136 : 64128));
-        require(reached[1] == (size == 2 ? 1792 : 0));
+        require(reached[0] == (size == 2 ? 59136u : 64128u));
+        require(reached[1] == (size == 2 ? 1792u : 0u));
     }
 }

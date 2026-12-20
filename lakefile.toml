@@ -75,3 +75,6 @@ name = "NormalForm"
 
 [[lean_lib]]
 name = "Certificate"
+
+[[lean_lib]]
+name = "Projection"

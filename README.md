@@ -1,5 +1,9 @@
 # The projective dimension bound at length 48
 
+## Research extension
+
+[The all-columns argument](ALL-COLUMNS.md) removes projectivity using a two-block projection. [The independent reduction](REPETITIONS.md) avoids orbit data for the repeated-column step. The final projective exclusion still uses external computations. The new [Lean lemma](Projection.lean) covers the additive table contradiction. Run `lake build +Projection` to check it. Earlier descriptions of scope below refer to the projective proof alone.
+
 **No projective binary [48,9] code has all nonzero weights in {20,24,28}.** The computer-assisted proof allows any automorphism group, including the trivial group. Together with the explicit eight-dimensional example and the third-moment bound, it gives maximum dimension **8**. The example realizes all three weights.
 
 [Proof and finite algorithms](UNRESTRICTED.md) · [Lean interface](Certificate.lean) · [Reproduction script](unrestricted/replay.sh) · [Expected counts](unrestricted/expected.txt) · [Literature assessment](LITERATURE.md)

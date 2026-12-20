@@ -7,7 +7,15 @@
 #include <vector>
 #include <cstdint>
 
+#include <limits>
+#include <stdexcept>
 using namespace std;
+static_assert(numeric_limits<int>::digits >= 31 && numeric_limits<unsigned>::digits >= 32);
+void add_count(uint64_t& count, uint64_t delta = 1) {
+    if (delta > numeric_limits<uint64_t>::max() - count)
+        throw overflow_error("counter overflow");
+    count += delta;
+}
 array<int,512> f, rank_value, weight;
 array<vector<int>,10> colors;
 int basis[9], image[9], source[512], target[512];
@@ -52,7 +60,7 @@ void prepare() {
 }
 
 void count_maps(int d) {
-    if (d == 9) { ++total; return; }
+    if (d == 9) { add_count(total); return; }
     for (int v : colors[rank_value[basis[d]]]) {
         bool ok = true;
         for (int j = 0; j < d && ok; ++j) {
