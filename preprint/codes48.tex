@@ -1,0 +1,864 @@
+% Compile twice with pdfLaTeX, or use Tectonic. No external graphics or .bib.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=26mm,top=26mm,bottom=25mm,headheight=15pt,headsep=6mm]{geometry}
+\usepackage{microtype,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{18374B}
+\definecolor{link}{HTML}{0C6271}
+\hypersetup{colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,
+  pdftitle={A sharp dimension bound for binary codes of length 48 with weights 20, 24 and 28},
+  pdfauthor={Ranbaixin},pdfsubject={Preprint v1. Computer-assisted proof in coding theory},
+  pdfkeywords={binary linear codes, three-weight codes, Walsh transform, Reed-Muller codes}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Binary codes of length 48}
+\fancyhead[R]{\small\sffamily\color{ink}Ranbaixin}
+\fancyfoot[L]{\small\sffamily\color{ink}Preprint v1\quad\textperiodcentered\quad 20 December 2026}
+\fancyfoot[R]{\small\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{first}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lem}[theorem]{Lemma}
+\newtheorem{cor}[theorem]{Corollary}
+\newtheorem{prop}[theorem]{Proposition}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\RM}{\operatorname{RM}}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\file}[1]{\texttt{\small #1}}
+\newcommand{\release}{https://github.com/Ranbaixin/three-weight-code-involutions/releases/tag/preprint-48-v1}
+\newcommand{\source}{https://github.com/Ranbaixin/three-weight-code-involutions/tree/7ef55a9c520d49e9fcbda409d8e1ae18d735ae41}
+\newcommand{\partitle}[1]{\par\medskip\noindent\textbf{#1.}\enspace}
+\setlength{\parindent}{1.3em}
+\setlength{\parskip}{1.8pt plus .5pt}
+\setlength{\emergencystretch}{1.3em}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{4pt plus 2pt}
+\setlength{\belowdisplayshortskip}{5pt plus 2pt}
+\linespread{1.045}
+\raggedbottom
+\begin{document}
+\thispagestyle{first}
+\noindent{\sffamily\small\color{link}\textbf{CODING THEORY}\hfill PREPRINT \quad / \quad VERSION 1}\par
+\vspace{2pt}\noindent{\color{link}\rule{\linewidth}{.7pt}}\par
+\vspace{8pt}
+{\noindent\LARGE\bfseries\color{ink}
+A sharp dimension bound for binary codes\\[3pt]
+of length 48 with weights 20, 24 and 28\par}
+\vspace{9pt}
+\noindent{\large Ranbaixin}\hfill{\small 20 December 2026}\par
+\vspace{10pt}
+\begin{quotation}\small
+\noindent\textbf{Abstract.}
+We prove that a binary linear code of length 48 in which every nonzero word
+has weight 20, 24 or 28 has dimension at most eight. A projective example
+attains the bound and realizes all three weights. This settles the
+dimension-nine parameter set listed as open by Kiermaier, Kurz, Sol\'e,
+Stoll and Wassermann. We impose no restriction on the columns or the
+automorphism group. The proof uses the Walsh transform of $(-1)^{\wt(c)/4}$. Column-pair multiplicities force a single cubic
+sign up to linear equivalence. Two finite searches rule out a realization
+of that sign by columns. As a consequence, the maximum dimension of a
+doubly even self-complementary binary code of length 48 and minimum
+distance at least 20 is nine. We give reproducible computations and
+specify which parts of the proof have been verified in Lean.
+\end{quotation}
+
+\section{The dimension problem}
+A binary linear code of length $n$ is a subspace of $\F^n$. It is
+\emph{projective} if the columns of a generator matrix are nonzero and
+pairwise distinct. In their study of strongly walk regular graphs and
+triple sum sets, Kiermaier et al.~\cite[Table~1]{KKSSW} list the
+projective length-48 case with dimension nine and weight multiplicities
+$(171,163,177)$ as open. They record at least 86 projective types in
+dimension eight. We determine the maximum dimension.
+
+\begin{theorem}\label{main}
+Let $C\leq\F^{48}$ satisfy $\wt(c)\in\{20,24,28\}$ for every $0\ne c\in C$.
+Then $\dim C\leq8$. Equality is possible with a projective code in which
+all three weights occur.
+\end{theorem}
+
+\begin{cor}\label{self}
+Among doubly even binary linear codes of length 48 containing the all-one
+word and having minimum distance at least 20, the maximum dimension is nine.
+\end{cor}
+
+The obstruction is a realization problem. The permitted weights determine
+the square of a character sum, but taking a pointwise square root does not
+ensure that the inverse transform is a set of columns. We first reduce the
+possible squares to one explicit function. We then recover partial column
+sets by Fourier inversion on three coordinates. No search over putative
+automorphism groups is needed.
+
+Two routes check the reduction to a single sign. The shorter one uses
+the weight distribution of $\RM(3,9)$ and the classification of
+binary $[46,9,20]$ codes. The appendices give the details needed to
+repeat the argument without either of these classification results.
+
+\medskip
+\noindent{\small\textbf{Availability.}
+\href{\release}{Versioned manuscript and software}\quad$\cdot$\quad
+\href{\source}{Reproduction files, revision \texttt{7ef55a9}}.
+This preprint presents a computer-assisted proof with partial Lean verification.}
+
+\newpage
+\section{From columns to a cubic sign}\label{sec:columns}
+Every code of dimension at least nine contains a nine-dimensional subcode.
+The weight restriction passes to subcodes, even if projectivity is lost.
+Fix an injective encoder on $V=\F^9$, and write $d_1,\ldots,d_{48}\in V^*$
+for its columns, with multiplicities. For a message $x$ put
+\[
+  w(x)=\#\{i:d_i(x)=1\},\quad
+  A(x)=\sum_i(-1)^{d_i(x)}=48-2w(x),\quad F(x)=(-1)^{w(x)/4}.
+\]
+The crucial identity, including its exceptional value at zero, is
+\begin{equation}\label{square}
+ A(x)^2=32-32F(x)+2304\,\one_{\{0\}}(x).
+\end{equation}
+Conversely, if a sign $F$ and 48 linear forms satisfy \eqref{square},
+then every nonzero message has $A(x)\in\{0,8,-8\}$. Its weight lies in
+the prescribed set, and the encoder is injective.
+
+\begin{lem}\label{project}
+The columns are distinct. A common translation of the columns makes
+them all nonzero without changing $F$.
+\end{lem}
+\begin{proof}
+Adding $h\in V^*$ to every column multiplies $A(x)$ by $(-1)^{h(x)}$.
+This preserves \eqref{square}. If two columns coincide, choose $h$ equal
+to their common value and delete the resulting two zero coordinates.
+We obtain a binary code of length 46 and dimension nine with all
+nonzero weights in $\{20,24,28\}$. Its minimum distance is 20, since the
+sum of all weights is at most $46\cdot256<511\cdot24$. By
+Kurz~\cite[Theorem~3.3 and the enumerator following Lemma~3.2]{Kurz},
+the unique binary $[46,9,20]$ code has eight words of weight 32.
+This is impossible. Now choose $h$ outside the set of 48 columns.
+\end{proof}
+
+Appendix~\ref{app:repeated} gives two further proofs of the lemma. One
+uses the cubic enumeration and one requires no classification.
+
+\partitle{Degree}
+Write $F=(-1)^p$ with $p$ a square-free Boolean polynomial. The
+weight of a sum of generator rows is given by inclusion--exclusion,
+with coefficient $(-2)^{j-1}$ on a $j$-fold intersection of supports.
+Each row has weight divisible by four. Each pair of rows intersects in
+an even number of positions, by applying the weight formula to their sum.
+Dividing by four and reducing modulo two therefore gives $\deg p\leq3$.
+
+\partitle{Pair counts}
+Use the unnormalized Walsh transform
+$W(v)=\sum_x F(x)(-1)^{v(x)}$. Let $m(v)$ count unordered pairs $i<j$
+with $d_i+d_j=v$ and put $\tau=m(0)$. The transform of $A^2$ counts
+ordered pairs multiplied by 512. Including the diagonal in
+\eqref{square} gives
+\begin{equation}\label{walsh}
+ W(0)=-184-32\tau,\qquad W(v)=72-32m(v)\quad(v\ne0).
+\end{equation}
+Thus $W(v)\le72$ and $W(v)\equiv8\pmod{32}$ at \emph{every} frequency.
+By Lemma~\ref{project}, $\tau=0$. Exactly $(512-184)/2=164$ signs
+are positive. For a projective code the zero message and 163 words of
+weight 24 account for these signs. The remaining multiplicities follow
+from the total weight $48\cdot256$, giving the row in~\cite{KKSSW}.
+
+\newpage
+\section{Eight affine families}\label{sec:families}
+The indicator $(1+F)/2$ is the Boolean function $1+p$. It belongs to the
+third-order Reed--Muller code $\RM(3,9)$. The following finite calculation
+is small enough to specify by eight lists and a basis search. We also give
+an enumeration independent of the published weight distribution in
+Appendix~\ref{app:coverage}.
+
+\begin{prop}\label{cover}
+Every cubic sign on nine bits having 164 positive values is an affine
+change of one of the eight signs $(-1)^{p_i}$ in Table~\ref{tab:signs}.
+Here and below, cubic means degree at most three.
+\end{prop}
+
+\begin{table}[h]
+\centering
+\caption{Square-free monomials of $p_i$ in decimal bit masks. Mask 0
+means the constant 1. A frequency in the last column has Walsh coefficient
+$-104$. The first row is given before centering.}\label{tab:signs}
+\small
+\begin{tabular}{@{}cll r@{}}
+\toprule
+$i$ & Cubic masks & Remaining masks & Frequency\\
+\midrule
+1 & $7,19,21,42,50,52,67,140,304$ & $0$ & ---\\
+2 & $37,74,290,400$ & $0,33,288$ & 32\\
+3 & $37,74,290,400$ & $0,5$ & 2\\
+4 & $37,74,290,400$ & $0,144$ & 2\\
+5 & $7,81,137,162,268,289$ & $0,32,33,34,160,256,257,260,264$ & 1\\
+6 & $13,26,193,273,292$ & $0$ & 1\\
+7 & $13,26,193,273,292$ & $0,257,288$ & 1\\
+8 & $13,26,193,273,292$ & $0,4,5,36,260$ & 1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+A mask $m$ denotes $\prod_{j:m_j=1}x_j$, with bit zero least significant.
+Directly evaluate all 512 inputs. Each row has 164 positive signs, and
+within each group of identical cubic masks the 512 translates of each row
+are all distinct, including across rows. This is a comparison of entire
+truth tables.
+
+A cubic part modulo terms of degree at most two is an alternating
+three-form $T$ under linear substitution. Its values are the third
+differences of $p$. Equivalently, the coefficient of three distinct
+variables transforms by a $3\times3$ minor. Put
+$r(u)=\operatorname{rank} T(u,\cdot,\cdot)$.
+The four cubic parts, in order of first appearance, have linear
+stabilizer orders
+\[
+  768,\qquad 82944,\qquad 8064,\qquad 4608.
+\]
+For reproducibility, fix a basis and choose images one by one. At each
+step try every vector outside the span of the images already chosen.
+Test equality of $r$ on the new coset and preservation of $T$ on the
+new basis triples. Count completed bases. No stabilizer element can
+fail these tests, and equality on all basis triples suffices by
+multilinearity. This is the calculation in \file{mass.cpp}.
+
+The four orders differ, so the four orbits are disjoint. Over any given
+cubic part in an orbit, a single invertible substitution transports the
+distinct translates just counted. Thus, with $G=\GL(9,2)$, we have
+accounted for at least
+\[
+ 512\abs G\left(\frac1{768}+\frac3{82944}+\frac1{8064}+
+ \frac3{4608}\right)=756987922760787925401600
+\]
+positive sets. This equals the coefficient of weight 164 in the
+published enumerator~\cite{Langevin}, proving coverage.
+\end{proof}
+\newpage
+\section{A single possible sign}\label{sec:model}
+An invertible linear change permutes the Walsh coefficients. A translation
+of the argument by $a$ multiplies the coefficient at $v$ by $(-1)^{v(a)}$.
+By \eqref{walsh}, $104$ is too large and $-104$ is in the wrong residue
+class modulo 32. The last column of Table~\ref{tab:signs}, obtained by
+direct summation, therefore rules out rows 2 through 8, with all their
+affine images.
+
+For row 1 write a message as $(z,t)$ with
+\[
+ z=(X_0,Y_0,X_1,Y_1,X_2,Y_2)\in\F^6,\quad t\in\F^3,\qquad
+ h_i(z)=(1+X_i)(1+Y_i).
+\]
+Define the bit $P$ and the integer sign $F_*$ by
+\begin{equation}\label{model}
+ P(z,t)=\one_{\{X=0\}}+\one_{\{Y=0\}}+
+          \sum_{i=0}^2 (1+t_i)h_i(z)\pmod 2,\qquad F_*=2P-1 .
+\end{equation}
+For the linear substitution
+$L(z,t)=(z,t+(X_1+X_2,0,Y_0+X_1))$ we have
+$F_*(x)=(-1)^{p_1(Lx+\mathbf1)}$. This can be checked by expansion or
+over all 512 inputs. The basis coefficients of $F_*$ are 72 on the first
+six coordinates and 40 on the last three. Since $-72$ and $-40$ both
+violate \eqref{walsh}, no nonzero translation survives. More explicitly,
+any affine image can be written $x\mapsto F_*(Mx+a)$ with $M$ invertible.
+Removing $M$ preserves the conditions at all frequencies. The nine basis
+tests then give $a=0$. We may assume $F=F_*$ by a \emph{linear} choice of
+message coordinates.
+
+The spectrum of this sign satisfies all of the numerical tests so far.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Coefficient & $-184$ & $-56$ & $-24$ & $8$ & $40$ & $72$\\
+Multiplicity & 1 & 6 & 151 & 303 & 45 & 6\\
+\bottomrule
+\end{tabular}
+\end{center}
+It remains to decide whether the sign comes from actual columns.
+
+\section{Recovering the columns}\label{sec:layers}
+Identify a column with $(v,b)\in\F^6\times\F^3$ by the dot product.
+Let $D_b$ be the set of $v$ with tag $b$. These are sets because the
+columns are distinct. The eight-point transform gives
+\begin{equation}\label{layer}
+ a_b(z)=\sum_{v\in D_b}(-1)^{v\cdot z}
+       =\frac18\sum_t A(z,t)(-1)^{b\cdot t}.
+\end{equation}
+All tags and frequencies are written as decimal masks. At $z=0$ the
+entry for $t=0$ is 48 in $A$. Only $t=1,2,4,7$ have other nonzero
+entries, each $\pm8$. A common translation of the \emph{columns} in their
+last three bits sets the entries at $1,2,4$ to $-8$. This preserves
+\eqref{square} and distinctness. We now allow a zero column. Equation
+\eqref{layer} leaves two size profiles, in increasing tag order,
+\begin{equation}\label{sizes}
+ (2,6,6,6,6,6,6,10)\qquad\text{or}\qquad (4,4,4,8,4,8,8,8).
+\end{equation}
+For instance, writing $\epsilon=A(0,7)/8$, one obtains
+$|D_b|=6-\sum_{j=0}^2(-1)^{b_j}+\epsilon(-1)^{b_0+b_1+b_2}$.
+A common translation in the low six bits also puts $0$ in $D_0$.
+
+\newpage
+\subsection{Local tests for partial column sets}
+For each $z\ne0$ form the table
+\begin{equation}\label{table}
+ \mathcal T_z=\left\{\left(\sum_t s_t(-1)^{b\cdot t}\right)_{b=0}^7:
+ \ s_t=0\ \text{if }F_*(z,t)=1,\quad
+ s_t\in\{-1,1\}\ \text{otherwise}\right\}.
+\end{equation}
+It has at most 256 rows. Taking $s_t=A(z,t)/8$ in \eqref{layer} shows
+that $(a_b(z))_b$ must occur in this table. We impose the constraint
+separately at all 63 nonzero $z$. We record four consequences.
+
+\begin{enumerate}
+\item At $z=21$ and $42$ the support of $s$ is empty, by \eqref{model}.
+Consequently each $D_b$ is balanced on these two characters.
+
+\item If $h=h(z)\ne0$, the support is the affine plane where
+$(-1)^{h\cdot t}=-F_*(z,0)$. Thus $|a_b(z)|\le4$ and
+\begin{equation}\label{paired}
+ a_{b+h}(z)=-F_*(z,0)a_b(z).
+\end{equation}
+
+\item The $a_b(z)$ agree modulo four. Indeed, the support is empty,
+a plane or the whole space. On any of these a character is negative an
+even number of times. Subtracting the entry for $b=0$ therefore gives
+twice a sum of an even number of signs. The sizes in either profile also
+agree modulo four. It follows that $(|D_b|-a_b(z))/2$ has the same
+parity for all $b$. This parity is $z\cdot\sum_{v\in D_b}v$ in $\F$.
+Varying $z$ shows that all eight sets have the same binary vector sum.
+
+\item No two elements of one $D_b$ differ by a unit vector. The
+corresponding six Walsh coefficients are 72, so \eqref{walsh} gives
+pair count zero.
+\end{enumerate}
+
+\subsection{Direct extension of subsets}
+Use the tag order $0,1,2,4,3,5,6$. To generate sets of size $n$,
+enumerate $n/2$ points from either half cut out by mask 21, combining
+every pair of halves. Enforce balance for 42, reject unit differences
+and, for the first set, require zero. For each next tag join every
+surviving prefix to all generated sets with the required size and binary
+sum. Equation \eqref{paired} supplies extra lookup keys whenever
+the partner tag has already been assigned. Finally require, for every
+$z\ne0$, that the prefix of transform values extends to a row of
+$\mathcal T_z$. In \file{direct.cpp} each such lookup uses at most 15 paired
+values. The final prefix check uses all 63 frequencies.
+An entry $a$ is stored as the digit $(a+8)/2$ in base nine, so no
+two prefixes of equal length are identified. The counts are as follows.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+$|D_0|$ & Add 0 & Add 1 & Add 2 & Add 4 & Add 3 & Add 5 & Add 6\\
+\midrule
+2 & 16 & 2552 & 53312 & 290304 & 11520 & 768 & 0\\
+4 & 3589 & 19808 & 90528 & 274176 & 2048 & 0 & ---\\
+\bottomrule
+\end{tabular}
+\end{center}
+Inductively a realization supplies a prefix at each depth, since each
+test was necessary and every eligible subset was generated. Neither
+profile extends. Tag 7 need never be tried. This proves the upper bound
+in Theorem~\ref{main}.
+
+\newpage
+\section{Verification of the exclusion and sharpness}
+\subsection{An alternative search by inverse transforms}
+We describe a second check, \file{inverse.cpp}. It uses the coordinates
+before the shear $L$ in Section~\ref{sec:model}. This changes each
+$D_b$ by a translation depending on $b$, preserving its size.
+The program recomputes all pair budgets $m(v)$ by direct summation.
+It generates the first four sets in increasing point order and chooses
+the least bit mask among translates of $D_0$ containing zero.
+It bounds the combined within-set pair counts and the cross counts for
+each pair of sets by the available budgets. In addition,
+$\sum_b a_b(z)^2=8\abs{\operatorname{supp}s}$ by Parseval.
+On a plane, one pair of magnitudes four exhausts this energy.
+In the full-support case the energy is 64, too small for two magnitudes
+of at least six.
+
+For a fixed prefix of four sets, consider the allowable transform entries
+for the next tag. At each nonzero $z$ they agree modulo eight.
+Indeed, for two rows agreeing on $0,1,2,4$, let $d_t$ be the
+half-difference of the sign assignments. Then $\sum d_t=0$ and
+$\sum d_t t_i=0$ over the integers. Use
+$(-1)^{b\cdot t}\equiv1-2\sum_i b_it_i\pmod4$.
+Write a candidate entry as $v_z=c_z+8q_z$, with $v_0$ the required
+size. For two adjacent choices take the smaller as $c_z$. For a span
+from $-8$ to $8$ take center zero and allow $q_z\in\{-1,0,1\}$.
+
+For each mask $M$ of size at most two, the sum of $v_z$ over $z$
+containing $M$ is divisible by $2^{6-|M|}$, since a character sums to
+zero or to plus or minus the size of that face. This gives $1+6+15=22$ binary
+equations for the parities of $q_z$. Explicitly, for each $M$ we require
+$8\mid\sum_{z\supseteq M} c_z$ and
+\[
+ \sum_{z\supseteq M}q_z\equiv
+ -\frac18\sum_{z\supseteq M}c_z\pmod2 .
+\]
+Enumerate the entire affine solution
+space by elimination, trying both signs at every odd ternary choice.
+Require the unnormalized inverse transform to lie in $\{0,64\}^{64}$,
+recover the subset, and check its entries against the retained rows.
+Iterating for tags 3 and 5 gives the counts below. The extra tests and
+normalization account for the different prefix counts.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+$|D_0|$ & Four sets & Add 3 & Add 5\\
+\midrule
+2 & 59136 & 1792 & 0\\
+4 & 64128 & 0 & ---\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{An eight-dimensional example}
+Read each integer below as an eight-bit column, least significant bit
+at the top. The four lines are consecutive blocks of the same matrix.
+\begin{center}
+\small
+$\begin{array}{@{}rrrrrrrrrrrr@{}}
+  4&8&12&7&11&15&5&9&13&17&33&49\\
+ 67&131&195&38&58&30&55&27&47&83&163&243\\
+ 82&162&242&133&201&77&145&225&113&196&72&140\\
+ 210&98&178&84&168&252&102&186&222&100&184&220
+\end{array}$
+\end{center}
+The columns are distinct and nonzero. Counting the weights of the 256
+row combinations gives $1+75x^{20}+99x^{24}+81x^{28}$. In particular
+the kernel is trivial. This completes the proof of Theorem~\ref{main}.
+
+\newpage
+\section{The self-complementary case}
+A binary linear code is self-complementary precisely when it contains
+the all-one word. It is doubly even if each weight is divisible by four.
+
+\begin{proof}[Proof of Corollary~\ref{self}]
+Take the kernel of any coordinate functional on such a code of minimum
+distance at least 20. This removes one dimension, since the all-one word
+has value one there. If $c$ is a nonzero word in the kernel, both $c$
+and $c+\one$ are nonzero words of the parent code. Hence
+$20\le\wt(c)\le28$. Double evenness leaves just the three weights of
+Theorem~\ref{main}. Crucially, the kernel has a zero coordinate, which
+the theorem allows. The parent dimension is at most nine.
+
+Conversely, adjoin $\one$ to the preceding eight-dimensional example.
+This increases the dimension by one and adds the complements of its
+words. The weight enumerator becomes
+\[
+   1+156x^{20}+198x^{24}+156x^{28}+x^{48}.
+\]
+The resulting code meets all the requirements.
+\end{proof}
+
+Freibert and Kim~\cite[Lemmas 5.9--5.11]{FK} study possible
+self-complementary $[48,10,20]$ subcodes of the extended quadratic
+residue code. Corollary~\ref{self} rules out that possibility and
+requires no specified ambient code. It does not impose a bound of nine
+on general binary codes of length 48 and minimum distance 20.
+
+\section{What the computation certifies}\label{sec:scope}
+All finite counts used for the upper bound are integer calculations.
+Proposition~\ref{cover} uses a published weight distribution and a
+small stabilizer computation. Appendix~\ref{app:coverage} checks coverage
+from the action on cubic parts and all lower-degree corrections.
+The two column searches share the same square identity and normal form.
+They generate the missing layers in different ways.
+
+The Lean development starts from a submodule of the binary word space.
+It proves the projective equivalence with an explicit finite instance,
+the spectral identity, a rank bound, the seven individual Walsh
+obstructions, the nine basis values of $F_*$ and the reduction from
+affine to linear equivalence. It also proves the eight-point inversion,
+the size profiles and several row constraints. The example is checked
+directly in Lean.
+
+In \file{Certificate.lean}, the final projective implications have two
+explicit hypotheses. \file{Coverage} expresses Proposition~\ref{cover}
+with the first representative replaced by its equivalent form $F_*$.
+\file{NoColumns} asserts the impossibility of realizing $F_*$ by the
+specified columns. The counting programs discharge these steps in the
+computer-assisted argument. Neither step is a Lean theorem in this
+version. The reduction of arbitrary columns to the projective case is
+also outside the end-to-end formalization. The separate Lean theorem
+for codes with an automorphism of common cycle length greater than one
+has no such computational premises.
+
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Source file & Selected declarations in the projective argument \\
+\midrule
+\file{Unrestricted.lean} & \file{exists\_iff}, \file{Lift.spectrum\_eq}\\
+\file{Radical.lean} & \file{Spectrum.rank\_filter}\\
+\file{Layers.lean} & \file{Lift.row}, \file{Lift.paired}, \file{Lift.sizes}\\
+\file{NormalForm.lean} & \file{obstruction}, \file{model\_transform}\\
+\file{Certificate.lean} & \file{Spectrum.normalize}, \file{maximum\_of\_checks}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\appendix
+\section{Recomputing the eight families}\label{app:coverage}
+Here we prove the finite coverage statement without using the coefficient
+of weight 164. Our input is a list of candidate cubic parts. We check
+both completeness and inequivalence before using it. The number of orbits
+is classical~\cite{BL,Langevin}.
+
+\subsection{Counting and distinguishing the orbits}
+A linear substitution acts on the $\binom93=84$ square-free cubic
+coefficients modulo lower degrees by the third exterior power. We count
+orbits by Burnside's lemma. Rational canonical form indexes the conjugacy
+classes of $G$ by partitions $\lambda_f$ for the irreducibles
+$f\ne X$ over $\F$ with $\sum_f\deg(f)|\lambda_f|=9$.
+If $q=2^{\deg f}$ and $m_j$ is the number of parts of size $j$ in
+$\lambda_f$, this primary component contributes
+\[
+ q^{\sum_{a,b\in\lambda_f}\min(a,b)}
+       \prod_j\prod_{i=1}^{m_j}(1-q^{-i})
+\]
+to the centralizer order. The sum uses ordered pairs with multiplicity.
+Indeed homomorphisms of primary blocks of lengths $a,b$ have
+$q^{\min(a,b)}$ choices. Modulo $f$ the induced matrix is block
+triangular in order of length with free diagonal blocks of sizes $m_j$.
+Invertibility on this quotient suffices by lifting successively through
+the powers of $f$, which act nilpotently. Distinct primary components
+do not mix.
+
+The program \file{burnside.py} constructs companion blocks for every
+class and verifies that all 490 class sizes sum to
+$|G|=699612310033197642547200$. It computes the rank of $I-\bigwedge^3 M$
+by binary elimination on monomials. The weighted average of
+$2^{84-\operatorname{rank}(I-\bigwedge^3 M)}$ is 349.
+
+We index the 349 entries of \file{forms.txt} from zero.
+To distinguish them, \file{catalogue.py} uses three invariants of $T$
+with the contraction rank $r(u)$ of Section~\ref{sec:families}.
+\begin{enumerate}
+\item Color $u$ by the pair consisting of $r(u)$ and
+$\sum_v 2^{3r(v)+3r(v+u)}$. Compare color histograms. The implementation
+uses a common extra factor of 512 from the Walsh transform.
+\item For remaining ties, attach to each $u$ the histogram of colors in
+the radical of $T(u,\cdot,\cdot)$, and compare histograms of the
+resulting pairs.
+\item For ordered pairs $u,v$ with $r(u)=r(v)=4$, attach to $r(u+v)$
+the histogram over $w$ of
+\[
+ \big(r(w),r(w+u),r(w+v),r(w+u+v),T(u,v,w)\big).
+\]
+Compare the histograms over those ordered pairs.
+\end{enumerate}
+A change of basis permutes every indexing set in these comparisons.
+All arithmetic is exact, and no ties remain. Thus each orbit occurs
+once. Our exploratory work used the public classification~\cite{Langevin}.
+The verification does not rely on its ordering or completeness.
+
+\newpage
+\subsection{Bounds and exhaustive lower-degree corrections}\label{app:filter}
+The residue of $\sum_x(-1)^{p(x)}$ modulo 16 depends only on the cubic
+part. Expand the product of $1-2M$ over monomials $M$ of $p$. Selecting
+at least four terms gives a factor 16. If $1\le k\le3$ selected
+monomials include a lower-degree one, their union involves at most
+$3k-1$ variables. Summation over the other bits gives divisibility by
+$2^{k+9-(3k-1)}$. Only 124 cubic parts have the required residue 8.
+
+Put $R(u)=\sum_x F(x)F(x+u)$. We have $\sum_u R(u)=W(0)^2$.
+The derivative sign $Q(x)=F(x)F(x+u)$ is quadratic with polar rank
+$r(u)$. To square $\sum Q$, sum all its derivative sums. A derivative
+off the polar radical is a nonconstant character times a sign and sums
+to zero. On the radical it is constant. Any constant $-1$ forces
+$\sum Q=0$ by translation. Otherwise $(\sum Q)^2=512\cdot2^{9-r(u)}$.
+The resulting necessary bound is
+\begin{equation}\label{bound}
+   W(0)^2\le B(T):=\sum_u512\cdot2^{-r(u)/2}.
+\end{equation}
+Only the following seven parts reach $184^2$ after the residue test.
+The last two rows count matches before and after undoing translations
+and imposing \eqref{walsh} and $F(0)=1$.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Index & 1 & 16 & 35 & 60 & 151 & 217 & 231\\
+\midrule
+$B(T)$ & 34624 & 40000 & 34112 & 36416 & 46656 & 33984 & 38592\\
+Sum $-184$ & 1 & 3 & 1 & 3 & 0 & 0 & 0\\
+Surviving centers & 1 & 0 & 0 & 0 & 0 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+To justify the enumeration in \file{spectra.cpp}, fix a reference
+polynomial for one cubic part. Translating it by $a$ changes the
+quadratic coefficients by contraction with $a$. Translating a correction
+of degree at most two changes it only by an affine term. After a possible
+shear of the last bit by a linear form in the first eight, elimination
+finds nine independent pivot pairs among the first eight bits in all
+seven cases. A translation can therefore set all nine corresponding
+coefficients of the correction to zero. This preserves its total sign
+sum when applied to the whole polynomial.
+
+There are $\binom82-9=19$ free pairs on the first eight bits.
+Visit their $2^{19}$ subsets in Gray order. The eight remaining mixed
+terms and ten affine terms give arbitrary independent affine corrections
+on the two halves defined by the last bit. If the half transforms are
+$U,V$, the possible totals are exactly $\pm U(i)\pm V(j)$ for
+$0\le i,j<256$. A pair can be skipped whenever the sum of absolute
+upper bounds is below 184. Every match is transformed back to the original
+coordinates. Boolean M\"obius inversion recovers exactly the eight lists
+in Table~\ref{tab:signs}, compared term by term in \file{mass.py}.
+For each match, the residue condition on basis frequencies fixes at
+most one center. Testing all coefficients there yields the last row.
+
+
+\newpage
+\section{A second route for repeated columns}\label{app:repeated}
+This appendix proves Lemma~\ref{project} without the length-46 result.
+Together with Appendix~\ref{app:coverage} it gives a proof of
+Theorem~\ref{main} using only the finite calculations supplied here. We first isolate a
+small projection argument. We then give two ways of reaching its
+hypotheses. The second also avoids the classification of cubic parts
+for this step.
+
+\subsection{The projection obstruction}
+Write $g(y)=1-2\one_{\{0\}}(y)$ on $\F^3$.
+Suppose $\tau=1$ and, after a linear change of coordinates,
+\begin{equation}\label{prodform}
+ F(x)=-g(x_1)g(x_2)g(x_3),\qquad x_i\in\F^3 .
+\end{equation}
+The transform of $g$ is 6 at zero and $-2$ elsewhere. Therefore
+$W(v)=72$ on every frequency supported on a single block. By
+\eqref{walsh}, two distinct column values cannot agree in two blocks.
+
+Project the 48 columns onto the first two blocks and let $N_{ab}$ be
+the multiplicity at $(a,b)$ in the resulting $8\times8$ array.
+Every collision here was already a collision of full columns.
+Since $\tau=1$, precisely one cell $(r,s)$ has multiplicity two, and
+all other entries are at most one. Whenever $x_1,x_2$ are nonzero,
+\eqref{prodform} gives $F(x_1,x_2,0)=1$. Thus $A(x_1,x_2,0)=0$ by
+\eqref{square}. These values are exactly the mixed Fourier coefficients
+of $N$. Inversion expresses $N$ as a sum of a row function and a
+column function. In particular
+\[
+ N_{ab}+N_{rs}=N_{as}+N_{rb}.
+\]
+For $a\ne r$ and $b\ne s$ the right side is at most two. Consequently
+$N_{ab}=0$ there. Summing leaves at most $2+7+7=16$ entries with
+multiplicity, contradicting 48. The inequality for such arrays is
+formalized in \file{Projection.lean}.
+
+\subsection{Forcing the product with the rank bound}
+If $\tau>0$, then $|W(0)|\ge216$ and its residue modulo 16 is still
+8. By \eqref{bound} and the table in Appendix~\ref{app:filter},
+only index 151 can occur, with equality $B(T)=216^2$. Thus $\tau=1$.
+The masks $74,161,276$ partition the coordinates into triples.
+Every derivative sum attains its positive upper bound. For a direction
+in one triple the other two triples lie in the polar radical of the
+derivative. The squaring argument above shows that shifts along that
+radical leave the derivative unchanged. Hence each such derivative
+depends only on its own triple. Moving from the origin one block at a
+time now factors the sign into three signs on disjoint triples.
+
+Each factor has nonzero cubic part and hence has sum of magnitude at
+most six. The product of their sums is $-216$, so each is constant except at a
+single point. We obtain $F=-\prod_i g(x_i+c_i)$. On block $i$ alone
+the nonzero frequencies give $72(-1)^{v_i(c_i)}$. The residue in
+\eqref{walsh} forces all $c_i=0$. This is \eqref{prodform}, already
+excluded.
+
+\newpage
+\subsection{A classification-free derivation for repeated columns}
+For completeness, we can force \eqref{prodform} from two facts about
+eight-bit cubic signs. For a sign $J$ on $d$ bits write $S=\sum J$.
+If
+\begin{equation}\label{high}
+ S^2>2^d+(2^d-1)2^{d-2},
+\end{equation}
+some nonzero derivative sum exceeds $2^{d-2}$, since the derivative
+sums total $S^2$. The quadratic sum formula from
+Appendix~\ref{app:filter} leaves two cases. A constant positive
+derivative gives a free bit. Otherwise its polar rank is two and the
+mean is $1/2$. Taking $x$ along that direction, the derivative exponent
+is independent of $x$. Its restriction to the polar radical is linear
+up to a constant and must be constant there by the nonzero sum.
+A symplectic pair of coordinates therefore gives $ab$ plus affine
+terms in $a,b$. Translating these bits and using the positive mean
+reduces this to $ab$. The positive indicator of $J$ is then
+\[
+             xab+p(a,b,y),\qquad y\in\F^{d-3}.
+\]
+The slice $ab=1$ cancels in the sum over $x$. The other three slices
+have a common cubic part in $y$ and contribute twice their sign sums.
+
+\partitle{Five-bit supports}
+A Boolean polynomial of degree at most three on five bits has even
+weight and its support sums to zero in $\F^5$. Indeed the polynomial
+and its product with any coordinate have degree less than five.
+Thus weight two is impossible and a support of size four is an affine
+plane. Functions of weights four and six cannot have the same cubic
+part. Send the plane to the locus of three fixed bits. The second
+polynomial now has cubic term $y_1y_2y_3$. If it contains $y_4y_5$,
+each of the eight slices at fixed first three bits has odd weight.
+Without that term a nonzero affine coefficient of $y_4$ or $y_5$
+makes at least four slices have weight two. If both coefficients
+vanish, the weight is divisible by four. Each alternative excludes six.
+
+\begin{lem}\label{eighta}
+For $d=8$, if $S\equiv8\pmod{16}$ then $|S|<136$.
+\end{lem}
+\begin{proof}
+Reverse the sign if necessary and suppose $S\le-136$. Inequality
+\eqref{high} holds. A free bit gives $16\mid S$ since every seven-bit
+cubic sign sum is divisible by eight. For this last fact, expand
+$\prod(1-2M)$ as before. One or two selected monomials involve at most
+three or six bits, and three or more already supply a factor eight.
+
+In the rank-two case $S/2$ is the sum of three five-bit sign sums.
+If their common cubic part vanishes, each quadratic sign sum is divisible
+by eight, again impossible. Otherwise each sum has magnitude at most
+24 by the support bound applied to both signs. Each is a multiple of
+four. Their total lies between $-72$ and $-68$ and is 4 modulo 8.
+Only $-24,-24,-20$ works, requiring positive weights four and six
+with the same cubic part.
+\end{proof}
+
+\newpage
+\begin{lem}\label{eightb}
+For $d=8$, suppose $S=-144$ and the positive set affinely spans.
+Then $J=-g(X)g(Y)$ in affine coordinates, with two free bits.
+\end{lem}
+\begin{proof}
+The normalized sum is $-9/16$. Condition \eqref{high} holds for this
+mean at dimensions 8, 7 and 6. Remove free bits while possible,
+preserving the mean and the affine spanning condition. Dimension five
+would give positive weight seven, contradicting parity. In the rank-two
+case the three normalized slice sums total $-9/4$. If the slices are
+quadratic, their possible means belong to
+$\{0,\pm1/4,\pm1/2,\pm1\}$. Only $-1,-1,-1/4$ works. The two empty
+positive slices would confine the projection of the support to at most
+two points in the $(a,b)$ plane, contrary to spanning.
+
+Otherwise each slice on $k=d-3$ bits has positive weight at least
+$2^{k-3}$, by nonemptiness for $k=3$, parity for $k=4$ and the
+five-bit argument for $k=5$. The total forces equality in each.
+The three supports are points, pairs or affine planes. They have the
+same direction because the radical of the top alternating form of a
+codimension-three flat indicator is the common kernel of its three
+defining linear forms. Translate $y$ by an affine function of $(a,b)$,
+prescribing its values at $00,01,10$, to align the supports. If their
+common indicator is $h(y)$, then $p+h$ vanishes on these three slices.
+Its degree gives $p+h=ab\ell(y)$ with $\ell$ affine. Replacing $x$ by
+$x+\ell(y)$ leaves $xab+h(y)$, the sum of two disjoint triple
+indicators after translation.
+\end{proof}
+
+\partitle{Recovering the three blocks}
+For $0\ne v$ the sum on $v(x)=0$ is
+$(W(0)+W(v))/2=-56-16(\tau+m(v))$. Lemma~\ref{eighta} gives
+$\tau+m(v)\le4$. The positive count $164-16\tau$ gives $\tau\le10$,
+so $1128-\tau>2\cdot511$ pairs have nonzero sum. Some $m(v)\ge3$.
+Consequently a repetition forces $\tau=1$.
+
+Let $Z=\{v\ne0:m(v)=0\}$, $a=|Z|$. The counts of $m=0,1,2,3$
+are $(a,63-3a,280+3a,168-a)$ by the total count 511, the pair
+count 1127 and Parseval, which gives $\sum_{v\ne0}m(v)^2=2695$.
+Thus $a\le21$. Using $\sum R^2=2^{-9}\sum W^4$ and
+$\sum R=216^2$ gives
+\[
+  0\le\sum_{u\ne0}(R(u)-64)(R(u)-128)=36864(a-7).
+\]
+Here $R(0)=512$ and $\sum W^4=216^4+a72^4+(63-3a)40^4+
+(280+3a)8^4+(168-a)24^4$. The inequality uses the gap in quadratic sign sums. Choose $v\in Z$.
+On $v(x)=1$ the sum is $-144$. Each nonconstant character sum there
+is $(W(w)-W(w+v))/2$, of magnitude at most 48. The 56 positive points
+span affinely, since a constant character on them, nonconstant on the
+slice, would give magnitude 112.
+
+By Lemma~\ref{eightb}, extend the two triple coordinates linearly off
+this slice, using $v$ for constants. Their spans $U,B$ in $V^*$ are
+independent modulo $v$. The 14 nonzero forms in these two spaces
+give exactly the restricted coefficients $+48$, since $g$ has transform
+$6,-2$ and the free bits contribute four. The other representative
+$w+v$ reverses the sign. Thus each $v\in Z$ has exactly 14 neighbors
+$w\in Z$ with $m(v+w)=3$, forming two punctured three-spaces.
+
+\newpage
+\partitle{The projection is forced}
+Each nonzero member of $U$ has six other members of $U\setminus\{0\}$
+with which the sum has multiplicity zero. These six are additional to
+its 14 neighbors. Hence $a\ge21$, forcing equality. Every nonzero
+member of $U$ or $B$ is therefore adjacent to all of $Z$ outside its
+own block. For $u\in U\setminus\{0\}$ the neighbors consist of
+$B\setminus\{0\}$ and the seven remaining points of $Z$ outside
+$U\cup B$. This union is also two punctured three-spaces. A vector
+space cannot be the union of two proper subspaces, so $B$ must coincide
+with one of them and the seven points form the punctured third space.
+The three spaces are in direct sum, since a sum of nonzero members of
+$U$ and $B$ has multiplicity three and cannot belong to $Z$.
+
+At $a=21$ the four counts are $(21,0,343,147)$. The $3\cdot49=147$
+two-block frequencies exhaust multiplicity three. The transform
+according to block support size $0,1,2,3$ is consequently
+$-216,72,-24,8$. Inversion gives \eqref{prodform}. This completes
+the classification-free repeated-column argument.
+
+\section*{Reproducibility and disclosure}
+\addcontentsline{toc}{section}{Reproducibility and disclosure}
+The \href{\release}{release} contains this manuscript and the source
+archive. From the archive root, run the following with Bash, Python
+3.10 or later and a C++20 compiler. No external catalogue is downloaded.
+\begin{quote}
+\small\ttfamily
+bash unrestricted/replay.sh --finite\\
+python3 -B repeated.py\\
+python3 -B check\_example.py\\
+python3 -B preprint/audit.py
+\end{quote}
+The first command compares the regenerated report with
+\file{unrestricted/expected.txt}. The second reads that report and
+checks the stronger threshold for repetitions, the product transform
+and the projection bounds. The third checks the example. The fourth checks the tables and numerical inputs in this manuscript. For the formal
+component use Lean 4.35.0 with the pinned Mathlib revision and follow
+the instructions in \file{preprint/README.md}.
+
+Ranbaixin directed this project. OpenAI Codex contributed to the
+mathematical arguments, implementation, formalization, computational
+checks and drafting. This is a self-published preprint. No independent
+human peer review is claimed.
+
+\begin{thebibliography}{9}\small
+\bibitem{BL}
+E.~Brier and P.~Langevin.
+\href{https://doi.org/10.1109/ITW.2003.1216724}{Classification of Boolean cubic forms of nine variables}.
+\emph{2003 IEEE Information Theory Workshop}, 179--182, 2003.
+
+\bibitem{FK}
+F.~Freibert and J.-L.~Kim.
+\href{https://arxiv.org/abs/1203.1527v4}{Optimal subcodes of self-dual codes and their optimum distance profiles}.
+arXiv:1203.1527v4, 2012.
+
+\bibitem{KKSSW}
+M.~Kiermaier, S.~Kurz, P.~Sol\'e, M.~Stoll and A.~Wassermann.
+\href{https://doi.org/10.1007/s10623-022-01118-z}{On strongly walk regular graphs, triple sum sets and their codes}.
+\emph{Designs, Codes and Cryptography} \textbf{91}, 645--675, 2023.
+
+\bibitem{Kurz}
+S.~Kurz.
+\href{https://doi.org/10.3934/amc.2020074}{The $[46,9,20]_2$ code is unique}.
+\emph{Advances in Mathematics of Communications} \textbf{15}, 415--422, 2021.
+See also \href{https://arxiv.org/abs/1906.02621v2}{arXiv:1906.02621v2}.
+
+\bibitem{Langevin}
+P.~Langevin.
+\href{https://langevin.univ-tln.fr/project/cubics/}{Cubics in nine variables}.
+Public data accompanying the classification with E.~Brier, including
+the \href{https://langevin.univ-tln.fr/project/cubics/rm-3-9.txt}{weight enumerator of $\RM(3,9)$}.
+Accessed 20 December 2026.
+\end{thebibliography}
+\end{document}

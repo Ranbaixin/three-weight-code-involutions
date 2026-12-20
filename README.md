@@ -1,4 +1,10 @@
-# The projective dimension bound at length 48
+# A sharp dimension bound for binary codes of length 48 with weights 20, 24 and 28
+
+**Preprint v1 · Ranbaixin · 20 December 2026**
+
+[Read the paper](preprint/codes48-v1.pdf) · [Download the release](https://github.com/Ranbaixin/three-weight-code-involutions/releases/tag/preprint-48-v1) · [Reproduce the computations](preprint/README.md) · [Cite](preprint/citation.bib)
+
+The maximum dimension is **8** for binary linear codes of length 48 whose nonzero weights belong to {20, 24, 28}. Zero and repeated columns are allowed, and no symmetry is assumed. For doubly even self-complementary binary linear codes of the same length and minimum distance at least 20, the maximum is **9**. The proof is computer-assisted. Section 8 describes the scope of Lean verification. The earlier involution release and its registration are separate from this preprint.
 
 ## Research extension
 
