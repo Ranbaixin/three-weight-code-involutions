@@ -1,0 +1,24 @@
+{
+  "challenge_module": "JointChallenge",
+  "solution_module": "JointSolution",
+  "theorem_names": [
+    "ThreeWeight.Unrestricted.Joint.noColumns_of_prefix",
+    "ThreeWeight.Unrestricted.Joint.Refutes.sound",
+    "ThreeWeight.Six.reconstruct_cover"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "con-ron": [
+      "con-ron",
+      "--verified",
+      "--jobs=1"
+    ],
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}

@@ -1,5 +1,13 @@
 # The projective dimension bound at length 48
 
+## Conditional Lean reduction for the column step
+
+[Joint Walsh refutations](JOINT.md) use a single system of congruences for the four missing layers. The Lean proof in [PrefixRows](PrefixRows.lean) produces the anchored prefix from a hypothetical lift. [JointRows](JointRows.lean) proves the soundness of the row test and splitting rules. Both finite prefix checks remain to be proved in Lean. [SixLayer](SixLayer.lean) proves a separate two-trial reconstruction lemma with full label rank.
+
+Run `lake build JointSolution` with the pinned dependencies. The separate `JointChallenge` is for statement comparison only. For the full external calculation use `c++ -std=c++20 -O3 unrestricted/joint_rows.cpp -o joint_rows && ./joint_rows`. No output of that program is an assumption of a Lean theorem. The independent coverage of the cubic signs is also open in Lean.
+
+[Projection tables](GRIDS.md) reduce the set of tables to a list of length 136. [The fifth-layer check](PAIRING.md) gives an alternative to the joint certificates. Run `lake build GridSolution` to check the new local lemmas. The separate `GridChallenge` is for comparison only. It shares the proof-free table definitions in `GridSpec`. With a two-point zero layer, `Anchor.four_anchors` reduces the nonzero point to 3, 6, 23 or 63 by minimizing the sum of low indices. Run the Python checks from `unrestricted/` with Python 3.11 or newer, without optimization. Neither conditional chain is a complete Lean resolution of the unrestricted maximum.
+
 ## Research extension
 
 [The all-columns argument](ALL-COLUMNS.md) removes projectivity using a two-block projection. [The independent reduction](REPETITIONS.md) avoids orbit data for the repeated-column step. The final projective exclusion still uses external computations. The new [Lean lemma](Projection.lean) covers the additive table contradiction. Run `lake build +Projection` to check it. Earlier descriptions of scope below refer to the projective proof alone.

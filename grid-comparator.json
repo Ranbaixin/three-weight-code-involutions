@@ -1,0 +1,27 @@
+{
+  "challenge_module": "GridChallenge",
+  "solution_module": "GridSolution",
+  "theorem_names": [
+    "ThreeWeight.Unrestricted.Joint.noColumns_of_reduced",
+    "ThreeWeight.Unrestricted.Joint.Grid.atlas_length",
+    "ThreeWeight.Unrestricted.Joint.Grid.inLifts",
+    "ThreeWeight.Unrestricted.Joint.Grid.match_tables",
+    "ThreeWeight.Unrestricted.Joint.Grid.balance",
+    "ThreeWeight.Unrestricted.Joint.Grid.xor_eq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "con-ron": [
+      "con-ron",
+      "--verified",
+      "--jobs=1"
+    ],
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}

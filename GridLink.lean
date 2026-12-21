@@ -1,0 +1,136 @@
+module
+
+public import GridLaw
+import all Moments
+import all Layers
+import Mathlib.Tactic.FinCases
+
+/-! Construct each four-by-four table from the actual four-layer prefix. -/
+@[expose] public section
+namespace ThreeWeight.Unrestricted.Joint.Grid
+open Finset
+open scoped Classical
+
+theorem character (i : Block) (a : J) (v : Point) :
+    bitSign (v (term i a)) = χ a (atBlock i v) := by
+  rw [term,map_add,map_smul,map_smul,smul_eq_mul,smul_eq_mul]
+  exact (by decide +kernel : ∀ (b : J) (x y : Bit),
+    bitSign (xBit b*x + yBit b*y) = χ b (enc x y)) _ _ _
+
+def special (a b : J) : Prop := (a = 1 ∧ b = 1) ∨ (a = 2 ∧ b = 2)
+instance (a b : J) : Decidable (special a b) := by unfold special; infer_instance
+
+private theorem nz (i : Block) (a b : J) (ha : a ≠ 0) : freq i a b ≠ 0 := by
+  have v : freq i a b (aIdx (left i)) ≠ 0 ∨ freq i a b (bIdx (left i)) ≠ 0 := by
+    revert i a b
+    decide +kernel
+  intro h
+  rw [h] at v
+  exact v.elim (· rfl) (· rfl)
+
+set_option maxRecDepth 32768 in
+set_option maxHeartbeats 4000000 in
+theorem model_eq (i : Block) (a b : J) (ha : a ≠ 0) (hb : b ≠ 0) (t : B) :
+    model (low (freq i a b) + high t) =
+      (if special a b then -1 else 1) * bitSign (label i t) := by
+  obtain ⟨k,rfl⟩ := octet.surjective t
+  revert i a b k
+  decide +kernel
+
+theorem transformed (i : Block) (S : Finset Point) (a b : J) :
+    transform (table i S) a b = ∑ v ∈ S, bitSign (v (freq i a b)) := by
+  have single (x y : J) : (∑ j, ∑ k, (if j = x then
+      (if k = y then (1 : ℤ) else 0) else 0) * χ a j * χ b k) = χ a x * χ b y := by
+    simp
+  unfold transform table
+  simp_rw [sum_mul]
+  simp_rw [show ∀ x, (∑ y, ∑ v ∈ S, (if x = atBlock (left i) v then
+    (if y = atBlock (right i) v then (1 : ℤ) else 0) else 0) * χ a x * χ b y) =
+    ∑ v ∈ S, ∑ y, (if x = atBlock (left i) v then
+    (if y = atBlock (right i) v then (1 : ℤ) else 0) else 0) * χ a x * χ b y from
+      fun _ => sum_comm]
+  rw [sum_comm]
+  apply sum_congr rfl
+  intro v _
+  rw [single,freq,map_add,← character,← character]
+  exact (sign_add _ _).symm
+
+theorem transformed_joint (P : Prefix) (i : Block) (a b : J) :
+    transform (joint P i) a b = coeff P (freq i a b) 0 + coeff P (freq i a b) (label i) := by
+  rw [joint,coeff,coeff,← transformed,← transformed]
+  simp only [transform,Pi.add_apply,add_mul,sum_add_distrib]
+
+variable {s : ℤ} {P : Prefix}
+
+private theorem lab (i : Block) : small (label i) := by
+  fin_cases i
+  · exact .inr (.inl rfl)
+  · exact .inr (.inr (.inl rfl))
+  · exact .inr (.inr (.inr rfl))
+
+theorem mixed_value (c : Candidate s P) (i : Block) (a b : J) (ha : a ≠ 0) (hb : b ≠ 0) :
+    transform (joint P i) a b = if special a b then 2 * coeff P (freq i a b) 0 else 0 := by
+  obtain ⟨r,h,m⟩ := c.pass (freq i a b)
+  rw [admissible,ite_eq_right (nz _ _ _ ha)] at h
+  obtain ⟨f,w,e⟩ := h
+  rw [transformed_joint,← m _ (.inl rfl),← m _ (lab i),e,e,← sum_add_distrib]
+  by_cases d : special a b
+  · rw [ite_eq_left d,mul_sum]
+    apply sum_congr rfl
+    intro t _
+    have u := w t
+    rw [model_eq i a b ha hb,ite_eq_left d] at u
+    simp only [LinearMap.zero_apply,bitSign] at u ⊢
+    split_ifs at u ⊢ <;> omega
+  · rw [ite_eq_right d]
+    apply sum_eq_zero
+    intro t _
+    have u := w t
+    rw [model_eq i a b ha hb,ite_eq_right d] at u
+    simp only [LinearMap.zero_apply,bitSign] at u ⊢
+    split_ifs at u ⊢ <;> omega
+
+private theorem even_zero (c : Candidate s P) (hs : s = 1 ∨ s = -1) (z : K) :
+    2 ∣ coeff P z 0 := by
+  have d := dvd_sum (s := P 0) (fun v _ =>
+    show 2 ∣ bitSign (v z) - 1 by unfold bitSign; split <;> decide)
+  rw [sum_sub_distrib,sum_const,nsmul_eq_mul,mul_one, c.number 0 (.inl rfl)] at d
+  change 2 ∣ coeff P z 0 - (6 - 1 - 1 - 1 + s*1) at d
+  rcases hs with rfl|rfl <;> omega
+
+def param (P : Prefix) (i : Block) (a : J) := coeff P (freq i a a) 0 / 2
+
+theorem mixed (c : Candidate s P) (hs : s = 1 ∨ s = -1) (i : Block) :
+    Mixed (joint P i) (param P i 1) (param P i 2) := by
+  constructor
+  · have nn (x y : J) (S : Finset Point) : 0 ≤ table i S x y := by
+      apply sum_nonneg
+      intro v _
+      split_ifs <;> decide
+    exact fun x y => add_nonneg (nn x y _) (nn x y _)
+  · have tot (S : Finset Point) : ∑ x, ∑ y, table i S x y = (S.card : ℤ) := by
+      have h := transformed i S 0 0
+      have z : freq i 0 0 = 0 := by unfold freq term; simp [show xBit 0 = 0 by rfl,
+        show yBit 0 = 0 by rfl]
+      have t (x : J) : χ 0 x = 1 := by revert x; decide
+      simpa only [transform,t,mul_one,z,map_zero,show bitSign 0 = 1 by rfl,
+        sum_const,nsmul_eq_mul] using h
+    simp only [joint,Pi.add_apply,sum_add_distrib,tot,c.number _ (.inl rfl),c.number _ (lab i)]
+    clear tot
+    rcases hs with rfl|rfl <;> revert i <;> decide +kernel
+  · intro a b ha hb
+    rw [mixed_value c i a b ha hb]
+    by_cases h : special a b
+    · rw [ite_eq_left h]
+      unfold param
+      rcases h with ⟨rfl,rfl⟩|⟨rfl,rfl⟩
+      · simp only [and_self,ite_true,show (1 : J) ≠ 2 by decide,ite_false,add_zero]
+        have := even_zero c hs (freq i 1 1)
+        omega
+      · simp only [and_self,ite_true,show (2 : J) ≠ 1 by decide,ite_false,zero_add]
+        have := even_zero c hs (freq i 2 2)
+        omega
+    · rw [ite_eq_right h,ite_eq_right (fun e => h (.inl e)),ite_eq_right (fun e => h (.inr e)),
+        add_zero]
+
+end ThreeWeight.Unrestricted.Joint.Grid

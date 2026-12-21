@@ -78,3 +78,54 @@ name = "Certificate"
 
 [[lean_lib]]
 name = "Projection"
+
+[[lean_lib]]
+name = "SixLayer"
+
+[[lean_lib]]
+name = "JointRows"
+
+[[lean_lib]]
+name = "PrefixRows"
+
+[[lean_lib]]
+name = "JointSolution"
+
+[[lean_lib]]
+name = "JointChallenge"
+
+[[lean_lib]]
+name = "SymRows"
+
+[[lean_lib]]
+name = "BlockMoves"
+
+[[lean_lib]]
+name = "GridLaw"
+
+[[lean_lib]]
+name = "GridLink"
+
+[[lean_lib]]
+name = "GridCover"
+
+[[lean_lib]]
+name = "GridFibre"
+
+[[lean_lib]]
+name = "GridPrune"
+
+[[lean_lib]]
+name = "GridMatch"
+
+[[lean_lib]]
+name = "GridSolution"
+
+[[lean_lib]]
+name = "GridChallenge"
+
+[[lean_lib]]
+name = "GridSpec"
+
+[[lean_lib]]
+name = "PairAnchor"
