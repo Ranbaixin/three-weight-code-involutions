@@ -1,0 +1,22 @@
+{
+  "ThreeWeight.maximum_self_complementary_arbitrary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.interval_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "AdjoinOnes.maximum_transfer": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.maximum_arbitrary_columns": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

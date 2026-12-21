@@ -1,0 +1,29 @@
+{
+  "id": "selfsharp48",
+  "kind": "lemma",
+  "priority": 1,
+  "role": "main",
+  "repository": "three-weight-code-involutions",
+  "source": "1ba1c40657d024d06c7b9dc653167d2324a5aac4",
+  "claim": "Binary length 48 linear codes containing the all-one word with all nonzero weights at least 20 and divisible by four have exact maximum dimension 9. No symmetry or projectivity.",
+  "theorems": [
+    "ThreeWeight.maximum_self_complementary_arbitrary",
+    "ThreeWeight.interval_iff",
+    "AdjoinOnes.maximum_transfer",
+    "ThreeWeight.maximum_arbitrary_columns"
+  ],
+  "requires": [
+    "complete48",
+    "complement48"
+  ],
+  "modules": [
+    "AdjoinOnes",
+    "ComplementTransfer",
+    "SelfSharp"
+  ],
+  "parents": {
+    "complete48": "ec3ddaac141ed93affc94bc11d5424d33aea371cbbe431ee46602a51596c9106",
+    "complement48": "97e1a0851f9b417b80d3d73641b877f07493828f8b84c9d8204288239d017f2c"
+  },
+  "objects": "26fab411d0a57111206d845191960c82efb3527972e1a7f85272f040d9b48ebc"
+}
