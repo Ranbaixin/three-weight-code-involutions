@@ -1,5 +1,13 @@
 # A sharp dimension bound for binary codes of length 48 with weights 20, 24 and 28
 
+**Research branch for the unrestricted Lean theorem**
+
+[Proof and reproduction](LEAN48.md) · [Final statements](Arbitrary.lean) · [Comparison targets](complete-comparator.json)
+
+The main theorem allows zero and repeated columns, without any symmetry hypothesis. The sections below describe the earlier preprint and its computational checks. Use the linked reproduction instructions to verify the new Lean result.
+
+## Earlier version
+
 **Preprint v1 · Ranbaixin · 20 December 2026**
 
 [Read the paper](preprint/codes48-v1.pdf) · [Download the release](https://github.com/Ranbaixin/three-weight-code-involutions/releases/tag/preprint-48-v1) · [Reproduce the computations](preprint/README.md) · [Cite](preprint/citation.bib)

@@ -1,0 +1,33 @@
+{
+  "challenge_module": "CompleteChallenge",
+  "solution_module": "CompleteSolution",
+  "theorem_names": [
+    "ThreeWeight.maximum_arbitrary_columns",
+    "ThreeWeight.arbitrary_dimension_bound",
+    "ThreeWeight.maximum_arbitrary_three",
+    "ThreeWeight.Unrestricted.projective_eight",
+    "ThreeWeight.Unrestricted.no_finite_instance",
+    "ThreeWeight.Unrestricted.Repeat.reduction",
+    "ThreeWeight.Unrestricted.spectrum_covered",
+    "ThreeWeight.Unrestricted.no_columns",
+    "ThreeWeight.Unrestricted.model_excluded",
+    "ThreeWeight.Unrestricted.rank_two_exists",
+    "ThreeWeight.Unrestricted.coverage_of_rank_two",
+    "ThreeWeight.Unrestricted.Flats.aperiodic"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "con-ron": [
+      "con-ron",
+      "--verified",
+      "--jobs=1"
+    ],
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}

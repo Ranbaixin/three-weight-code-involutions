@@ -1,0 +1,771 @@
+{
+  "ThreeWeight.Example8.example_spec": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Example8.projective": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Example8.realizes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.ClassifyShape.plane": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.ClassifySlice.plane": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.Frame.fourth": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.Frame.uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.Framed.canonical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.Tableau.normal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.aligned": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.axes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.base_coord": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.canonical_model": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.compare": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.constrain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.different": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.fit_last": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.from_quad": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.get_frame": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Eight.side_coord": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.Mark.energy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.Mark.free_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.Mark.full_direction": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.Mark.impossible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.Mark.lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.Mark.shift": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.Mark.some_low": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.Mark.vanish": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.Mark.very_low": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.ac_onCoset": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.aperiodic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.big_quad": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.corr_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.cube_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.cube_value": [
+    "propext"
+  ],
+  "ThreeWeight.Unrestricted.Flats.dbl": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.dblH": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.high_pair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.large_of_flat": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.large_values": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.mass_square": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.mass_total": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.neq_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.pos_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Flats.shift_quad": [
+    "propext"
+  ],
+  "ThreeWeight.Unrestricted.Flats.upper_ac": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Anchor.catalogue_covers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.bank_ok": [
+    "propext"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.cell0.closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.cell1.closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.cell2.closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.cell3.closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.cell4.closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.cell5.closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.cell6.closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.cell7.closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.cell8.closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.check_sound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.four_impossible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.from_branches": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.limit_chart": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.lookup": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.pack_chart": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.safe_chart": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.sweep_sound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.two_impossible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Check.verify_sound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Grid.centred": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Grid.ordered": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Grid.project_long": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Grid.project_quad": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Grid.project_six": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Grid.two_shapes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Sym.preserve": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.Sym.transport": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Joint.get_prefix": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Lift.many": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Lift.spectrum_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.PlaneData.pairs_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Data.aperiodic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Data.changes_span": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Data.large_values": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Data.mark": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Data.no_opposite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Data.plane_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Data.rank_two_negative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Data.rank_two_plane": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Data.rank_two_radical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Plane.shift_off": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Plane.size": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Plane.small": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Plane.sum_off": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Square.bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Square.project": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Square.separate": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Square.shifted": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Square.spectrum_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.Square.toData": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.amp_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.both_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.both_positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.coset_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.either_mark": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.equal_positive_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.gain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.many": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.marked_amp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.missing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.no_two_zeros": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.pair_gain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.reduction": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Repeat.sum_on_radical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.SliceData.shape": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.SmallCubic.count_high": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.SmallCubic.cross": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.SmallCubic.direction_values": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.SmallCubic.intersections": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.SmallCubic.profile": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.SmallCubic.shape": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.SmallCubic.split_dirs": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Spectrum.changes_span": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Spectrum.marked_slice": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Spectrum.normalize": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Spectrum.plane_normal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Spectrum.rank_two_plane": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Spectrum.rank_two_radical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Spectrum.ten": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.classify_shape": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.coverage_of_rank_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.exists_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.finite_exclusion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.maximum_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.maximum_of_classes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.maximum_of_four": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.maximum_of_spectrum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.maximum_reduced": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.model_excluded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.nine_of_classes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.nine_of_four": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.nine_of_spectrum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.nine_reduced": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.no_columns": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.no_finite_instance": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.projective_eight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.rank_two_exists": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.reduce_classification": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.spectrum_covered": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.three_of_classes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.three_of_four": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.three_of_spectrum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.three_reduced": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.arbitrary_dimension_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.dimension_le_nine": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.maximum_arbitrary_columns": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.maximum_arbitrary_three": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
