@@ -1,0 +1,25 @@
+{
+  "challenge_module": "ExactChallenge",
+  "solution_module": "ExactSolution",
+  "theorem_names": [
+    "ThreeWeight.Unrestricted.Four.exact_classification",
+    "ThreeWeight.Unrestricted.Four.coverage",
+    "ThreeWeight.Unrestricted.Four.four_covered",
+    "ThreeWeight.Unrestricted.Four.separated"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "con-ron": [
+      "con-ron",
+      "--verified",
+      "--jobs=1"
+    ],
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}

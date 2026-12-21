@@ -1,0 +1,591 @@
+{
+  "ThreeWeight.Unrestricted.Four.exact_classification": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.coverage": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.four_covered": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.separated": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.parallel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.fourth": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.shear_affine": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.delta_polar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.shifted_polar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.absorb": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.factor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.normalized": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.matrix": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.normal_form": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.char_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.weighted_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.fibre_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.fibre_bias": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.form_ker": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.high_table": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.sum_at": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.five_types": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.unit_at": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.unit_away": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.frame": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.pair_frame": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.rank_two_basis": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.keep_pole": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.rank_two_template": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.rank_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.one_factor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.rank_one_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.eval3": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.rank_three": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.keep_axes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.keep_swap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.single": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.shape36": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.shape28": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.shape20": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.both_change": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.both_swap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.pair28": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.two28": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.six_triples": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.identify": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.from_chart": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.identified0": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.identified1": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.identified2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.identified3": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.identified4": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.identified5": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.all_identified": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.four_of_chart": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.covered_of_four": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.tri_equiv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.split_coords": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.first_basis": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.second_basis": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.positive_triple": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.tagged.flip": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.tagged.back": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.tagged.move": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.reorder": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.parity_tag": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.embed_bijective": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.embed_value": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.glue": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.low": [
+    "propext",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.upper_correct": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.short_correct": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.head_chr": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.tail_read": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.coeff_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.read_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.dual_right": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.dual_left": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.score_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.match_coeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.match_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.match_score": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.sign_diff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.cubic_sign": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.lin_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.degree4": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.good": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.good0": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.good1": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.good4": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.good5": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.score0": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.score1": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.score4": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.score5": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.catalog_mem": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.label_inj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.entries": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Four.carries_label": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.six_split": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.profiles_at": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.triples": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.bias": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.vprod": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.vanish_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.congruent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.sixteen": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.no_period": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.shift_plane": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.six_size": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.coordinates": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.cut_pair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.cut_quad": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.cut_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.zero_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.three_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ThreeWeight.Unrestricted.Twist.patterns": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
