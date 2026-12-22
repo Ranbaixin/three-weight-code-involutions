@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: A dimension transfer for complementary divisible binary codes
+abstract: Let q divide n and 0 < d ≤ n. A q-divisible binary linear code of length
+  n and dimension k with all nonzero weights in [d,n-d] exists exactly when a q-divisible
+  binary linear code of length n and dimension k+1 containing the all-one word exists
+  with minimum distance at least d. The dimension maxima differ by one.
+version: 5.2.0-rc.9a24f7704b
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for A dimension transfer for complementary divisible binary
+    codes
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/ca3007332d65a8ca0196421b19ac6a4f57dc2481
+  authors:
+  - family-names: Ranbaixin

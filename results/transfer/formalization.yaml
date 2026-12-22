@@ -1,0 +1,56 @@
+version: v0.4
+project:
+  name: A dimension transfer for complementary divisible binary codes
+  description: Let q divide n and 0 < d ≤ n. A q-divisible binary linear code of length
+    n and dimension k with all nonzero weights in [d,n-d] exists exactly when a q-divisible
+    binary linear code of length n and dimension k+1 containing the all-one word exists
+    with minimum distance at least d. The dimension maxima differ by one.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: Prior Lean development for A dimension transfer for complementary divisible
+    binary codes
+  type: other
+  relationship: adapts
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/ca3007332d65a8ca0196421b19ac6a4f57dc2481
+  authors:
+  - Ranbaixin
+  note: This standalone comparison project includes the substantive proofs. Its challenge
+    states the indicated results independently.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivations, formal verification and reproducible
+      finite certificates.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Earlier project-level mathematical investigations and checks.
+      No model output is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Independent Codex checks and local kernel replay. No human peer review is
+    claimed.
+fidelity:
+  divergences: A reusable formulation of the coordinate-kernel and all-one extension
+    construction.
+status:
+  notes: Compared roots are listed in comparator.json. This project includes the substantive
+    Lean development.

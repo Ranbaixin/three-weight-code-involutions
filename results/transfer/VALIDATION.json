@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "Lean compilation and replay",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa",
+    "axiom audit",
+    "negative controls"
+  ],
+  "con_ron_declarations": 13973,
+  "negative_control_count": 4,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs_sha256": "9a24f7704be3d2d077e2e18629a8c44c3c3cd9c91230dca2a2bd7f9b0bd30095",
+  "roots": [
+    "AdjoinOnes.dimension_iff",
+    "AdjoinOnes.maximum_transfer"
+  ],
+  "scope": "Let q divide n and 0 < d ≤ n. A q-divisible binary linear code of length n and dimension k with all nonzero weights in [d,n-d] exists exactly when a q-divisible binary linear code of length n and dimension k+1 containing the all-one word exists with minimum distance at least d. The dimension maxima differ by one.",
+  "scope_note": "Checks cover the proof inputs and listed declarations. Prior byte-identical proofs reuse existing evidence. No official registry outcome is implied."
+}

@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "Let q divide n and 0 < d ≤ n. A q-divisible binary linear code of length n and dimension k with all nonzero weights in [d,n-d] exists exactly when a q-divisible binary linear code of length n and dimension k+1 containing the all-one word exists with minimum distance at least d. The dimension maxima differ by one.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/ca3007332d65a8ca0196421b19ac6a4f57dc2481",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "A dimension transfer for complementary divisible binary codes",
+  "upload_type": "software",
+  "version": "5.2.0-rc.9a24f7704b"
+}
