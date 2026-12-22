@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "Lean compilation and replay",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa",
+    "axiom audit",
+    "negative controls"
+  ],
+  "con_ron_declarations": 18154,
+  "negative_control_count": 3,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs_sha256": "7c5124bb38dfe32fa8378263d0d156a23b10ace6c6ccc9832ee0c0156a533e86",
+  "roots": [
+    "ThreeWeight.maximum_self_complementary_arbitrary"
+  ],
+  "scope": "Among binary linear codes of length 48 containing the all-one word, with every weight divisible by four and minimum distance at least 20, the largest dimension is nine.",
+  "scope_note": "Checks cover the proof inputs and listed declarations. Prior byte-identical proofs reuse existing evidence. No official registry outcome is implied."
+}

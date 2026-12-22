@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "Among binary linear codes of length 48 containing the all-one word, with every weight divisible by four and minimum distance at least 20, the largest dimension is nine.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/a9cae104efbb084eecd798661539ed4724056f42",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "A sharp bound for doubly even self-complementary binary codes of length 48",
+  "upload_type": "software",
+  "version": "5.2.0-rc.7c5124bb38"
+}

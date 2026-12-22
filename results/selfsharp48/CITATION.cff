@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: A sharp bound for doubly even self-complementary binary codes of length 48
+abstract: Among binary linear codes of length 48 containing the all-one word, with
+  every weight divisible by four and minimum distance at least 20, the largest dimension
+  is nine.
+version: 5.2.0-rc.7c5124bb38
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for A sharp bound for doubly even self-complementary binary
+    codes of length 48
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a9cae104efbb084eecd798661539ed4724056f42
+  authors:
+  - family-names: Ranbaixin
