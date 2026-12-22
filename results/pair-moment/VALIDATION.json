@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "Lean compilation and replay",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa",
+    "axiom audit",
+    "negative controls"
+  ],
+  "con_ron_declarations": 13188,
+  "negative_control_count": 1,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs_sha256": "a019feffa3b5f5cffc424e95cb32d77c568139c037fdf9c14558bb19a7ee9512",
+  "roots": [
+    "ThreeWeight.General.Pairs.moments"
+  ],
+  "scope": "In a binary linear code of length n and dimension k assume each nonzero word x has n-2 wt(x) in {0,t,-t}. Write p for the number of equal coordinate pairs and M for n choose two. An integer Q satisfies 4·2^k Q = n^4 + t²(2^k(n+2p)-n²) - 2^k(n+2p)² and Q ≥ (2h+1)(M-p)-h(h+1)(2^k-1) for every integer h. The Lean root quantifies h before the witness. The identity fixes Q uniquely.",
+  "scope_note": "Checks cover the proof inputs and listed declarations. Prior byte-identical proofs reuse existing evidence. No official registry outcome is implied."
+}

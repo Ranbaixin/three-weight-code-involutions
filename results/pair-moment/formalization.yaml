@@ -1,0 +1,57 @@
+version: v0.4
+project:
+  name: A paired fourth moment identity and integer bounds for binary codes
+  description: In a binary linear code of length n and dimension k assume each nonzero
+    word x has n-2 wt(x) in {0,t,-t}. Write p for the number of equal coordinate pairs
+    and M for n choose two. An integer Q satisfies 4·2^k Q = n^4 + t²(2^k(n+2p)-n²)
+    - 2^k(n+2p)² and Q ≥ (2h+1)(M-p)-h(h+1)(2^k-1) for every integer h. The Lean root
+    quantifies h before the witness. The identity fixes Q uniquely.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: Prior Lean development for A paired fourth moment identity and integer bounds
+    for binary codes
+  type: other
+  relationship: adapts
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a5aa0a1e43f9f11ff7c0df18ec023b8891d8a46a
+  authors:
+  - Ranbaixin
+  note: This standalone comparison project includes the substantive proofs. Its challenge
+    states the indicated results independently.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivations, formal verification and reproducible
+      finite certificates.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Earlier project-level mathematical investigations and checks.
+      No model output is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Independent Codex checks and local kernel replay. No human peer review is
+    claimed.
+fidelity:
+  divergences: A reusable counting identity. No priority claim is made for moment
+    or tangent methods.
+status:
+  notes: Compared roots are listed in comparator.json. This project includes the substantive
+    Lean development.
