@@ -1,0 +1,27 @@
+{
+  "checks": [
+    "Lean compilation and replay",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa",
+    "axiom audit",
+    "negative controls"
+  ],
+  "con_ron_declarations": 14493,
+  "negative_control_count": 1,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs_sha256": "f52980086f02d22c03e8542a1c41120486257c68dd07b8b163372d92b9f54f00",
+  "roots": [
+    "SliceStatement.Unrestricted.Twist.six_split",
+    "SliceStatement.Unrestricted.Twist.profiles_at",
+    "SliceStatement.Unrestricted.Twist.triples",
+    "SliceStatement.Unrestricted.Twist.bias"
+  ],
+  "scope": "A nine-bit cubic sign of sum -184 admits a six-dimensional affine section of sum -36 with a split shape. At every nonzero direction with autocorrelation 256 and derivative radical of size 128, the three sections in the positive derivative region have sums (-36,-36,-20) or (-36,-28,-28) up to permutation. Additional roots treat quadratic twists and ordered triples. The compared roots do not assert attainability of both profiles.",
+  "scope_note": "Checks cover the proof inputs and listed declarations. Prior byte-identical proofs reuse existing evidence. No official registry outcome is implied."
+}

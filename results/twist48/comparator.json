@@ -1,0 +1,15 @@
+{
+  "challenge_module": "TwistChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "TwistSolution",
+  "theorem_names": [
+    "SliceStatement.Unrestricted.Twist.six_split",
+    "SliceStatement.Unrestricted.Twist.profiles_at",
+    "SliceStatement.Unrestricted.Twist.triples",
+    "SliceStatement.Unrestricted.Twist.bias"
+  ]
+}

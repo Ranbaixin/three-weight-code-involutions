@@ -1,0 +1,58 @@
+version: v0.4
+project:
+  name: Six-dimensional sections of cubic signs of sum -184
+  description: A nine-bit cubic sign of sum -184 admits a six-dimensional affine section
+    of sum -36 with a split shape. At every nonzero direction with autocorrelation
+    256 and derivative radical of size 128, the three sections in the positive derivative
+    region have sums (-36,-36,-20) or (-36,-28,-28) up to permutation. Additional
+    roots treat quadratic twists and ordered triples. The compared roots do not assert
+    attainability of both profiles.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: Prior Lean development for Six-dimensional sections of cubic signs of sum
+    -184
+  type: other
+  relationship: adapts
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/f2d92f751eff32636fd6ee32ed39d996ef1da53a
+  authors:
+  - Ranbaixin
+  note: This standalone comparison project includes the substantive proofs. Its challenge
+    states the indicated results independently.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivations, formal verification and reproducible
+      finite certificates.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Earlier project-level mathematical investigations and checks.
+      No model output is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Independent Codex checks and local kernel replay. No human peer review is
+    claimed.
+fidelity:
+  divergences: These are structural results used in the classification. The classification
+    itself has a separate comparison target.
+status:
+  notes: Compared roots are listed in comparator.json. This project includes the substantive
+    Lean development.

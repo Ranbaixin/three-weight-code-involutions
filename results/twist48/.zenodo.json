@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "A nine-bit cubic sign of sum -184 admits a six-dimensional affine section of sum -36 with a split shape. At every nonzero direction with autocorrelation 256 and derivative radical of size 128, the three sections in the positive derivative region have sums (-36,-36,-20) or (-36,-28,-28) up to permutation. Additional roots treat quadratic twists and ordered triples. The compared roots do not assert attainability of both profiles.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/f2d92f751eff32636fd6ee32ed39d996ef1da53a",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Six-dimensional sections of cubic signs of sum -184",
+  "upload_type": "software",
+  "version": "5.2.0-rc.f52980086f"
+}
