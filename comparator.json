@@ -1,0 +1,14 @@
+{
+  "challenge_module": "CompleteChallenge",
+  "solution_module": "CompleteSolution",
+  "theorem_names": [
+    "ThreeWeight.maximum_arbitrary_columns",
+    "ThreeWeight.arbitrary_dimension_bound",
+    "ThreeWeight.maximum_arbitrary_three"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

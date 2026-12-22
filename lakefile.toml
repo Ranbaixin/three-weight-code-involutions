@@ -1,0 +1,233 @@
+name = "ThreeWeightCodes"
+version = "1.0.0"
+defaultTargets = ["CompleteSolution"]
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+[[lean_lib]]
+name = "Alignment"
+[[lean_lib]]
+name = "Arbitrary"
+[[lean_lib]]
+name = "AxisBasis"
+[[lean_lib]]
+name = "BiSign"
+[[lean_lib]]
+name = "BlockMoves"
+[[lean_lib]]
+name = "Branch"
+[[lean_lib]]
+name = "Cell0"
+[[lean_lib]]
+name = "Cell1"
+[[lean_lib]]
+name = "Cell2"
+[[lean_lib]]
+name = "Cell3"
+[[lean_lib]]
+name = "Cell4"
+[[lean_lib]]
+name = "Cell5"
+[[lean_lib]]
+name = "Cell6"
+[[lean_lib]]
+name = "Cell7"
+[[lean_lib]]
+name = "Cell8"
+[[lean_lib]]
+name = "Centre"
+[[lean_lib]]
+name = "Certificate"
+[[lean_lib]]
+name = "CloseRoute"
+[[lean_lib]]
+name = "CodeSpec"
+[[lean_lib]]
+name = "Columns"
+[[lean_lib]]
+name = "CompleteChallenge"
+[[lean_lib]]
+name = "CompleteSolution"
+[[lean_lib]]
+name = "Correlation"
+[[lean_lib]]
+name = "Cubic64"
+[[lean_lib]]
+name = "Cycles"
+[[lean_lib]]
+name = "DirectionCount"
+[[lean_lib]]
+name = "DirectionSplit"
+[[lean_lib]]
+name = "Dispatch"
+[[lean_lib]]
+name = "DoubleAmp"
+[[lean_lib]]
+name = "DoubleGain"
+[[lean_lib]]
+name = "DoubleJoin"
+[[lean_lib]]
+name = "DoublePlane"
+[[lean_lib]]
+name = "DoubleRank"
+[[lean_lib]]
+name = "DoubleRaw"
+[[lean_lib]]
+name = "EightRows"
+[[lean_lib]]
+name = "EightWalsh"
+[[lean_lib]]
+name = "ExcludeEight"
+[[lean_lib]]
+name = "ExcludeTwo"
+[[lean_lib]]
+name = "FibreBasis"
+[[lean_lib]]
+name = "FibreSums"
+[[lean_lib]]
+name = "FilterLayer"
+[[lean_lib]]
+name = "Fixed"
+[[lean_lib]]
+name = "FourthSide"
+[[lean_lib]]
+name = "FrequencyCut"
+[[lean_lib]]
+name = "GetFrame"
+[[lean_lib]]
+name = "GridCover"
+[[lean_lib]]
+name = "GridFibre"
+[[lean_lib]]
+name = "GridFront"
+[[lean_lib]]
+name = "GridLaw"
+[[lean_lib]]
+name = "GridLink"
+[[lean_lib]]
+name = "GridMatch"
+[[lean_lib]]
+name = "GridPrune"
+[[lean_lib]]
+name = "Involutions"
+[[lean_lib]]
+name = "JointRows"
+[[lean_lib]]
+name = "LayerLists"
+[[lean_lib]]
+name = "Layers"
+[[lean_lib]]
+name = "LimitLayer"
+[[lean_lib]]
+name = "Maximum"
+[[lean_lib]]
+name = "ModelBasis"
+[[lean_lib]]
+name = "Moments"
+[[lean_lib]]
+name = "NormalForm"
+[[lean_lib]]
+name = "OriginFour"
+[[lean_lib]]
+name = "OriginTwo"
+[[lean_lib]]
+name = "Packet"
+[[lean_lib]]
+name = "PairAnchor"
+[[lean_lib]]
+name = "PairAtlas"
+[[lean_lib]]
+name = "PairCut"
+[[lean_lib]]
+name = "PlaneBound"
+[[lean_lib]]
+name = "PlaneClosed"
+[[lean_lib]]
+name = "PointCode"
+[[lean_lib]]
+name = "PrefixRows"
+[[lean_lib]]
+name = "Projective"
+[[lean_lib]]
+name = "ProjectiveClosed"
+[[lean_lib]]
+name = "QuadAnchor"
+[[lean_lib]]
+name = "QuadCatalogue"
+[[lean_lib]]
+name = "QuadPart0"
+[[lean_lib]]
+name = "QuadPart1"
+[[lean_lib]]
+name = "QuadPart2"
+[[lean_lib]]
+name = "QuadPart3"
+[[lean_lib]]
+name = "QuadPart4"
+[[lean_lib]]
+name = "QuadPart5"
+[[lean_lib]]
+name = "QuadPart6"
+[[lean_lib]]
+name = "QuadPart7"
+[[lean_lib]]
+name = "QuadProject"
+[[lean_lib]]
+name = "QuadTrial"
+[[lean_lib]]
+name = "Quadratic"
+[[lean_lib]]
+name = "Radical"
+[[lean_lib]]
+name = "RankRoute"
+[[lean_lib]]
+name = "RankTwo"
+[[lean_lib]]
+name = "Reduction"
+[[lean_lib]]
+name = "Residues"
+[[lean_lib]]
+name = "RowBank"
+[[lean_lib]]
+name = "RowKernel"
+[[lean_lib]]
+name = "SecondSlice"
+[[lean_lib]]
+name = "ShapeRoute"
+[[lean_lib]]
+name = "SideCoordinates"
+[[lean_lib]]
+name = "SliceBig"
+[[lean_lib]]
+name = "SliceCore"
+[[lean_lib]]
+name = "SliceEnergy"
+[[lean_lib]]
+name = "SliceFourier"
+[[lean_lib]]
+name = "SliceLocal"
+[[lean_lib]]
+name = "SlicePeriods"
+[[lean_lib]]
+name = "SliceRank"
+[[lean_lib]]
+name = "SliceRoute"
+[[lean_lib]]
+name = "SliceShape"
+[[lean_lib]]
+name = "Slices"
+[[lean_lib]]
+name = "Solution"
+[[lean_lib]]
+name = "SymRows"
+[[lean_lib]]
+name = "TableCentre"
+[[lean_lib]]
+name = "ThreeSides"
+[[lean_lib]]
+name = "Uniform"
+[[lean_lib]]
+name = "Unrestricted"
+[[lean_lib]]
+name = "Witness"
