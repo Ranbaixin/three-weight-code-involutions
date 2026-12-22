@@ -1,0 +1,84 @@
+version: v0.4
+project:
+  name: Six-dimensional sections of cubic signs of sum -184
+  description: A sign has values +1 and -1. Cubic and quadratic mean degree at most
+    three and two, respectively, in the binary exponent. Write D_v g(x) = g(x+v)g(x).
+    A nine-bit cubic sign g of sum -184 has an affine six-dimensional section of sum
+    -36. Its parameter space splits as a direct sum U + W of two three-dimensional
+    subspaces. There are distinguished points a in U and b in W. The sign at (r,s)
+    is positive exactly when exactly one of r = a and s = b holds. It is negative
+    at (a,b). For each nonzero direction v with autocorrelation 256 and radical of
+    D_v g of size 128, after translating g there exist independent linear forms A,B
+    vanishing on v for which D_v g is negative precisely at A=B=0. A third form L
+    satisfies L(v)=1. In the other three fibres of (A,B), there exist six-dimensional
+    sections parallel to the common kernel of A,B,L whose sums are (-36,-36,-20) or
+    (-36,-28,-28) up to permutation. For three six-bit cubic signs f,g,h with pointwise
+    products fg and fh quadratic, if their sums are in nondecreasing order and total
+    -92, the ordered sum triple is (-36,-36,-20) or (-36,-28,-28). Pointwise multiplication
+    of a six-bit cubic sign by a quadratic sign preserves its integer sign sum modulo
+    8.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: Prior Lean development for Six-dimensional sections of cubic signs of sum
+    -184
+  type: other
+  relationship: adapts
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/f2d92f751eff32636fd6ee32ed39d996ef1da53a
+  authors:
+  - Ranbaixin
+  note: The standalone project reuses the substantive Lean proofs of this pinned revision.
+    The comparison file independently defines the terms and states the four results.
+- title: Six-dimensional sections of cubic signs of sum -184
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/ffb20a1c2cfb8a62c14d3cd50e3ac0f2dba4f6c7/results/twist48
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Same project and proof inputs. This revision expands the mathematical descriptions
+    and reproduction checks.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivations, formal verification and reproducible
+      finite certificates.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Earlier project-level mathematical investigations and checks.
+      No model output is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Independent Codex checks and local kernel replay. No human peer review is
+    claimed.
+fidelity:
+  divergences: No claim of attainment of both profiles. The classification itself
+    has a separate target.
+status:
+  notes: Four comparison roots. The Lean inputs are unchanged from the earlier package.
+related_formalizations:
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/f2d92f751eff32636fd6ee32ed39d996ef1da53a
+  relationship: builds-on
+  note: The standalone project reuses the substantive Lean proofs of this pinned revision.
+    The comparison file independently defines the terms and states the four results.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/ffb20a1c2cfb8a62c14d3cd50e3ac0f2dba4f6c7/results/twist48
+  relationship: builds-on
+  note: Same project and proof inputs. This revision expands the mathematical descriptions
+    and reproduction checks.

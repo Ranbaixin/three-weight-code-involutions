@@ -1,0 +1,6 @@
+import TwistSolution
+open SliceStatement.Bias SliceStatement.Unrestricted SliceStatement.Unrestricted.Twist
+open scoped Classical
+example (g : V → ℤ) (s : IsSign g) (q : ∀ v, IsQuad (diff g v)) (total : ∑ i, g i = -182) :
+    ∃ (L : Six →ₗ[ZMod 2] V) (x : V), Function.Injective L ∧
+      SmallCubic (cut g L x) ∧ SmallCubic.Shape (cut g L x) := six_split g s q total
