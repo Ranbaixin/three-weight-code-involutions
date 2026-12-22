@@ -1,0 +1,63 @@
+{
+  "axioms": [
+    "'ThreeWeight.General.Pairs.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ThreeWeight.General.Pairs.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 20912,
+  "local_receipt_sha256": "178ace062338b6f3279733457800602d7cbc5209c081c78234b3e0ee0071c19e",
+  "modules": [
+    "CodeSpec",
+    "Moments",
+    "Universal",
+    "PairFamily",
+    "Rank",
+    "SharpBound",
+    "Parameter",
+    "Bilinear",
+    "Restrict",
+    "Family",
+    "FirstRank",
+    "ExactRange"
+  ],
+  "negative": "Four negative tests change the maximum, close the strict endpoint, remove the three-weight occurrence condition or change the length.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "Bilinear.lean": "eb756781fc671a6a4ea997755f95b4b0efcda877c234037f2e97d3c25f545831",
+    "CodeSpec.lean": "981148ebba2e3d541c961e3a9c316819fdb213d4e72573646add67e3c766777b",
+    "ExactRange.lean": "480b0c851dc92046cbb9d1647bc6b414a29c72e11662f4602b693713612e0628",
+    "Family.lean": "030bd8b5ebede2d31da6603219646934b9ccfd46ba46753c7ccfc028d8f09596",
+    "FamilyChallenge.lean": "e04ea2cf73f463b1005ee32869eff9a05db95d07f3fde846f4783a8221409697",
+    "FirstRank.lean": "001eab9bfc75dc87ea07eac97d2c8ecd2be40db0554ecd2dbac28cde2aa93ab4",
+    "Moments.lean": "a68ba4cbedf15e1296b09f955725202f30e4fa67e724bb9eb3559d5eab6f9fd7",
+    "PairFamily.lean": "d70f143e5e99d42c142b21c96205a3c119516251cc6c49c99381c1cc7f504a6a",
+    "Parameter.lean": "d8a3f8306647b92a4ab0b1ab7a93f6690db35a7b50339ea4e267d459dbfdda41",
+    "Rank.lean": "fad0e8b58bd1edfb05332007b83fa39dc1ad5f0df7445ab7a26607a4dd833e3c",
+    "Restrict.lean": "9b7e27732b934c8983ee73d58ac00cda5d6a36332e3b3c56863e57a79e6c7743",
+    "SharpBound.lean": "7be1318032fed0d7dbfe0afdc62109c4582765e90482a955fb99beec6b7614fc",
+    "Universal.lean": "0a74d898fe77bd291a9e1c33dc76da86ea0b7ddbb7e7d39b462405289e777e1a",
+    "comparator.json": "504ad69da2cbf8fd02cc366d6120e9b6954010e668f2c13150be38aa690eceb2",
+    "lake-manifest.json": "3f4f14c8438ea1d3b0a67cbe9e0b031eb0a6694874cbdef97e4bd780757a5b4d",
+    "lakefile.toml": "bff7073511711256dc90bd213300a1c752ea357bd01f62b0bb29ccdfeb484806",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "f6ca1f7448f777d209e4716692b02300504a3781c62b5046a50bcdacbccf8432",
+  "roots": [
+    "ThreeWeight.General.Pairs.maximum",
+    "ThreeWeight.General.Pairs.spectrum"
+  ],
+  "scope": "Let t = 2^u for u at least three and n = t(t-1). Binary linear codes of length n whose nonzero weights lie in {(n-t)/2, n/2, (n+t)/2} have maximum dimension 3u, even with zero or repeated columns. Under the additional requirements of projectivity and occurrence of all three weights, dimension k is attainable exactly for 2u < k <= 3u."
+}

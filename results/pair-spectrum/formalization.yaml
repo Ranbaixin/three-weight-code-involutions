@@ -1,0 +1,85 @@
+version: v0.4
+project:
+  name: Sharp dimensions of binary codes of length t(t-1) with three allowed weights
+  description: Let t = 2^u for u at least three and n = t(t-1). Binary linear codes
+    of length n whose nonzero weights lie in {(n-t)/2, n/2, (n+t)/2} have maximum
+    dimension 3u, even with zero or repeated columns. Under the additional requirements
+    of projectivity and occurrence of all three weights, dimension k is attainable
+    exactly for 2u < k <= 3u.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: A paired fourth moment identity and integer bounds for binary codes
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5d33504504a27df0b21a6fa13a81a6261f903bf/results/pair-moment
+  type: other
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Four Lean modules reused here establish the paired fourth moment and its integer
+    bound.
+- title: Prior Lean development for A paired fourth moment identity and integer bounds
+    for binary codes
+  type: other
+  relationship: adapts
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a5aa0a1e43f9f11ff7c0df18ec023b8891d8a46a
+  authors:
+  - Ranbaixin
+  note: The earlier binary code development underlying the paired moment modules.
+- title: On strongly walk regular graphs, triple sum sets and their codes
+  id: https://epub.uni-bayreuth.de/id/eprint/7176/1/s10623-022-01118-z.pdf
+  authors:
+  - Michael Kiermaier
+  - Sascha Kurz
+  - Patrick Solé
+  - Michael Stoll
+  - Alfred Wassermann
+  type: other
+  relationship: background
+  note: Table 1 includes length 56. Lemma 3.1(iii) gives another route to the upper
+    bound. The Lean proof uses an integer bound on pair counts.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Codex derived and formalized the inequalities and construction,
+      independently checked the claims and prepared this package.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Earlier project-level mathematical investigations and checks.
+      No model output is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Independent Codex checks and local kernel replay. No human peer review is
+    claimed.
+fidelity:
+  divergences: The two claims specify a power-of-two family. The upper bound allows
+    missing weights. Projectivity and all three weights are required together for
+    the spectrum. No assertion of current open status is based on a historical table.
+status:
+  notes: A sharp maximum and a full projective dimension spectrum, with a finite-field
+    construction. No priority claim.
+related_formalizations:
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5d33504504a27df0b21a6fa13a81a6261f903bf/results/pair-moment
+  relationship: builds-on
+  note: Four Lean modules reused here establish the paired fourth moment and its integer
+    bound.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a5aa0a1e43f9f11ff7c0df18ec023b8891d8a46a
+  relationship: builds-on
+  note: The earlier binary code development underlying the paired moment modules.

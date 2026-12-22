@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "Let t = 2^u for u at least three and n = t(t-1). Binary linear codes of length n whose nonzero weights lie in {(n-t)/2, n/2, (n+t)/2} have maximum dimension 3u, even with zero or repeated columns. Under the additional requirements of projectivity and occurrence of all three weights, dimension k is attainable exactly for 2u < k <= 3u.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5d33504504a27df0b21a6fa13a81a6261f903bf/results/pair-moment",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Sharp dimensions of binary codes of length t(t-1) with three allowed weights",
+  "upload_type": "software",
+  "version": "5.5.0-rc.a5ee3b589a"
+}

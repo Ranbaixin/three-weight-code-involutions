@@ -1,0 +1,13 @@
+import ExactRange
+open ThreeWeight.General.Pairs ThreeWeight.General
+variable (u t n : ℕ) (hu : 3 ≤ u) (ht : t = 2^u) (hn : n = t*(t-1)) (k : ℕ)
+
+example : IsGreatest {j | ∃ C : Space n, Module.finrank (ZMod 2) C = j ∧ profile t n C} (3*u+1) :=
+  ThreeWeight.General.Pairs.maximum u t n hu ht hn
+example : (∃ C : Space n, Module.finrank (ZMod 2) C = k ∧ profile t n C ∧
+    distinct C ∧ allThree t n C) ↔ 2*u ≤ k ∧ k ≤ 3*u := ThreeWeight.General.Pairs.spectrum u t n hu ht hn k
+example : (∃ C : Space n, Module.finrank (ZMod 2) C = k ∧ profile t n C ∧
+    distinct C) ↔ 2*u < k ∧ k ≤ 3*u := ThreeWeight.General.Pairs.spectrum u t n hu ht hn k
+example (wrong : n = t*(t+1)) :
+    IsGreatest {j | ∃ C : Space n, Module.finrank (ZMod 2) C = j ∧ profile t n C} (3*u) :=
+  ThreeWeight.General.Pairs.maximum u t n hu ht wrong

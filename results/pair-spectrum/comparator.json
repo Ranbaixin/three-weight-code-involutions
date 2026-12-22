@@ -1,0 +1,13 @@
+{
+  "challenge_module": "FamilyChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "ExactRange",
+  "theorem_names": [
+    "ThreeWeight.General.Pairs.maximum",
+    "ThreeWeight.General.Pairs.spectrum"
+  ]
+}

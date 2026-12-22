@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Sharp dimensions of binary codes of length t(t-1) with three allowed weights
+abstract: Let t = 2^u for u at least three and n = t(t-1). Binary linear codes of
+  length n whose nonzero weights lie in {(n-t)/2, n/2, (n+t)/2} have maximum dimension
+  3u, even with zero or repeated columns. Under the additional requirements of projectivity
+  and occurrence of all three weights, dimension k is attainable exactly for 2u <
+  k <= 3u.
+version: 5.5.0-rc.a5ee3b589a
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: A paired fourth moment identity and integer bounds for binary codes
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5d33504504a27df0b21a6fa13a81a6261f903bf/results/pair-moment
+  authors:
+  - family-names: Ranbaixin

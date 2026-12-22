@@ -1,0 +1,21 @@
+name: Sharp dimensions of binary codes of length t(t-1) with three allowed weights
+  preflight
+'on':
+  push:
+    branches:
+    - research/v55-preflight-pair-spectrum
+permissions:
+  contents: read
+jobs:
+  mechanical:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@44e9b92236abf993fa0e97c7d01046bd661a8d61
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 44e9b92236abf993fa0e97c7d01046bd661a8d61
+      request_id: 2bf7de514888
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"authorization_relationship": "I am a responsible author or maintainer",
+        "comparator_config_path": "results/pair-spectrum/comparator.json", "project_path":
+        "results/pair-spectrum"}'
