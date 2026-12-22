@@ -1,0 +1,24 @@
+import LineSharp
+open ThreeWeight Finset
+open scoped Classical
+
+example (C : Submodule (ZMod 2) (Fin 43 → ZMod 2))
+    (dim : Module.finrank (ZMod 2) C = 6)
+    (nz : ∀ i : Fin 43, ∃ x : C, x.val i ≠ 0)
+    (sep : ∀ i j : Fin 43, i ≠ j → ∃ x : C, x.val i ≠ x.val j)
+    (w : ∀ x : C, x ≠ 0 → let k := (univ.filter (fun i => x.val i ≠ 0)).card; k = 20 ∨ k = 24 ∨ k = 28) : False :=
+  noProjective43 C dim nz sep w
+
+example :
+    IsGreatest {k : ℕ | ∃ C : Code, Module.finrank (ZMod 2) C = 8 ∧ AllowedWeights C ∧
+      ∃ (a b : Position) (S : Finset Position), S.card = k ∧
+        ∀ x : C, x.val b = x.val a →
+          ∀ j ∈ S, x.val j = x.val a} 3 :=
+  lineMaximum
+
+example :
+    IsGreatest {k : ℕ | ∃ C : Code, Module.finrank (ZMod 2) C = 8 ∧ AllowedWeights C ∧
+      ∃ (a b : Position) (S : Finset Position), S.card = k ∧
+        ∀ x : C, x.val b = x.val a →
+          ∀ j ∈ S, x.val j = x.val a} 5 :=
+  lineMaximum
