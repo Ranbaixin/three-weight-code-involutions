@@ -1,0 +1,20 @@
+name: Minimum motion and coset switches on binary groups preflight
+'on':
+  push:
+    branches:
+    - research/v55-preflight-switch-motion
+permissions:
+  contents: read
+jobs:
+  mechanical:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@44e9b92236abf993fa0e97c7d01046bd661a8d61
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 44e9b92236abf993fa0e97c7d01046bd661a8d61
+      request_id: fa8186590fb1
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"authorization_relationship": "I am a responsible author or maintainer",
+        "comparator_config_path": "results/switch-motion/comparator.json", "project_path":
+        "results/switch-motion"}'

@@ -1,0 +1,18 @@
+{
+  "challenge_module": "GraphChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "AllMinima",
+  "theorem_names": [
+    "DiscreteTheory.Motion.criterion",
+    "DiscreteTheory.Motion.minimum",
+    "DiscreteTheory.Motion.minimizers",
+    "DiscreteTheory.Motion.quarter_switch",
+    "DiscreteTheory.Motion.lower",
+    "DiscreteTheory.Motion.classification",
+    "DiscreteTheory.Motion.exact_test"
+  ]
+}

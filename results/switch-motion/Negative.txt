@@ -1,0 +1,31 @@
+import AllMinima
+open DiscreteTheory.Motion
+open scoped Classical
+variable {G C : Type*} [AddCommGroup G] [Fintype G]
+
+example (binary : ∀ x : G, x+x=0) (A : G → ℤ) (r t : ℕ)
+    (sep : ∀ u, u ≠ 0 → t ≤ (disc A r u).card)
+    (π : G → G) (auto : Preserves A π) (live : ∃ x, π x ≠ x) :
+    t + 1 ≤ (moved π).card := lower binary A r t sep π auto live
+
+example (binary : ∀ x : G, x+x=0) (A : G → C) {u : G} (ne : u ≠ 0)
+    (f : G → Bool) (valid : Preserves A (flip u f)) (live : ∃ z, flip u f z ≠ z) :
+    (moved (flip u f)).card = Fintype.card (spanAt A u) ↔
+      f = onBlock (spanAt A u) 0 := minimizers binary A ne f valid live
+
+example (binary : ∀ x : G, x+x=0)
+    (g : G → ℤ) (sign : ∀ x, g x = 1 ∨ g x = -1)
+    {u : G} (ne : u ≠ 0) (H : AddSubgroup G)
+    (radical : ∀ v ∈ H, ∃ k : ℤ, ∀ z, g (z+v) * g (z+v+u) = g z * g (z+u) * k)
+    (index : Fintype.card G = 4 * Fintype.card H)
+    (sum : 2 * corr g u = (Fintype.card G : ℤ)) (p : ℤ → C) (a : G) :
+    let σ := flip u (onBlock H a)
+    Preserves (p ∘ corr g) σ ∧ 3 * (moved σ).card = Fintype.card G ∧ ¬Affine σ :=
+    quarter_switch binary g sign ne H radical index sum p a
+
+example (binary : ∀ x : G, x+x=0) (A : G → ℤ) (r t : ℕ) (pos : 0 < t)
+    (sep : ∀ u : G, u ≠ 0 → t ≤ (disc A r u).card) :
+    (∀ u, tight A r t u → Fintype.card (spanAt A u) = t + 1) ↔
+    (∀ π : G → G, Preserves A π ∧ (moved π).card = t ↔
+      ∃ u a, tight A r t u ∧ π = flip u (onBlock (spanAt A u) a)) :=
+    exact_test binary A r t pos sep
