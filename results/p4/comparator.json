@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ExactChallenge",
+  "solution_module": "ExactSolution",
+  "theorem_names": [
+    "collisionExtrema"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

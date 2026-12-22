@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Sharp column collision and central weight bounds at length 48
+abstract: For binary linear codes of length 48 and dimension eight with nonzero weights
+  in {20,24,28}, at most four unordered pairs of positions induce identical functionals
+  and at least 67 words have weight 24. A single full-support code attains both bounds.
+version: 5.2.0-rc.d84681ef31
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for Sharp column collision and central weight bounds at
+    length 48
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/1e3e96fdd80dfd161d61ff130e292514090de7be
+  authors:
+  - family-names: Ranbaixin

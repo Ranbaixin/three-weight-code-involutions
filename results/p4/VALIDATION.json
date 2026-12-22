@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "Lean compilation and replay",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa",
+    "axiom audit",
+    "negative controls"
+  ],
+  "con_ron_declarations": 13832,
+  "negative_control_count": 3,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs_sha256": "d84681ef31da7aa6a7f17d56cff930b1a556119dce8d51df1d025636da687e33",
+  "roots": [
+    "collisionExtrema"
+  ],
+  "scope": "For binary linear codes of length 48 and dimension eight with nonzero weights in {20,24,28}, at most four unordered pairs of positions induce identical functionals and at least 67 words have weight 24. A single full-support code attains both bounds.",
+  "scope_note": "Checks cover the proof inputs and listed declarations. Prior byte-identical proofs reuse existing evidence. No official registry outcome is implied."
+}
