@@ -1,0 +1,13 @@
+{
+  "challenge_module": "ComplementChallenge",
+  "solution_module": "ComplementSolution",
+  "theorem_names": [
+    "AdjoinOnes.dimension_iff",
+    "AdjoinOnes.maximum_transfer"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
