@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Six coordinate positions on an affine plane in the dual of a binary code
+abstract: For binary linear codes of length 48 and dimension eight with nonzero weights
+  in {20,24,28}, at most six coordinate positions map into one affine plane in the
+  dual. Positions are counted with multiplicity. An explicit code and plane attain
+  six.
+version: 5.2.0-rc.c515fff78b
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for Six coordinate positions on an affine plane in the
+    dual of a binary code
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/6e2c84dce9f99568d4f141eb1df0441d2fa9ca23
+  authors:
+  - family-names: Ranbaixin

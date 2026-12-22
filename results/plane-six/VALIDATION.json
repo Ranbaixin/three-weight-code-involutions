@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "Lean compilation and replay",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa",
+    "axiom audit",
+    "negative controls"
+  ],
+  "con_ron_declarations": 16157,
+  "negative_control_count": 2,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs_sha256": "c515fff78b612064d8aa139be7b43d9c8338d3f4fa5213ebfe3815cfb8101718",
+  "roots": [
+    "planeMaximum"
+  ],
+  "scope": "For binary linear codes of length 48 and dimension eight with nonzero weights in {20,24,28}, at most six coordinate positions map into one affine plane in the dual. Positions are counted with multiplicity. An explicit code and plane attain six.",
+  "scope_note": "Checks cover the proof inputs and listed declarations. Prior byte-identical proofs reuse existing evidence. No official registry outcome is implied."
+}
