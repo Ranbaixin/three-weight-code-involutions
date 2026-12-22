@@ -1,0 +1,12 @@
+{
+  "challenge_module": "SharpChallenge",
+  "solution_module": "SharpSolution",
+  "theorem_names": [
+    "ThreeWeight.maximum_self_complementary_arbitrary"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,60 @@
+version: v0.4
+project:
+  name: A sharp bound for doubly even self-complementary binary codes of length 48
+  description: Binary linear codes of length 48 containing the all-one vector, with
+    minimum distance at least 20 and all weights divisible by four, have maximum dimension
+    nine.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: A sharp dimension bound for binary codes of length 48 with weights 20, 24
+    and 28
+  type: paper
+  relationship: formalizes
+  note: The preprint used finite searches. This formal development replaces them by
+    kernel-checked proofs.
+  authors:
+  - Ranbaixin
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/blob/d77c51783cea07aff075c14ab306bf93992fb470/preprint/codes48-v1.pdf
+  location: Abstract and self-complementary corollary
+- title: A sharp bound for doubly even self-complementary binary codes of length 48
+  type: other
+  relationship: other
+  note: Companion mathematical account of this formal development.
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/blob/aaff8608232cf3344543c0606c5120ba8c73a06b/SELF48.md
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivations, formal verification and reproducible
+      finite certificates.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Auxiliary mathematical and statement reviews during the project.
+      No model opinion is a premise.
+review:
+  status: agent-reviewed
+  reviewers: []
+  notes: Codex assisted mathematical review and local kernel checks. No human peer
+    review is claimed.
+fidelity:
+  divergences: The transfer lemma is general. Only the length-48 application is a
+    comparison target in this candidate.
+status:
+  notes: Compared roots are listed in comparator.json. This project includes the substantive
+    Lean development.
