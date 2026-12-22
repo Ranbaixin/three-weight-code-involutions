@@ -1,0 +1,25 @@
+import Arity
+open DiscreteTheory.Motion
+open scoped Classical
+variable {G C : Type*} [AddCommGroup G] [Fintype G]
+
+example (two : ∀ x : G, x+x=0) (A : G → C)
+    {u : G} (nz : u ≠ 0) (f : G → Bool)
+    (good : Preserves A (flip u f)) (pointed : flip u f 0 = 0) (x y z : G) :
+    ∃ L : G → G, Preserves A L ∧ (∀ v w, L (v+w) = L v + L w) ∧
+      L x = flip u f x ∧ L y = flip u f y ∧ L z = flip u f z :=
+    linear_on_pairs two A nz f good pointed x y
+
+example (two : ∀ x : G, x+x=0) (A : G → C)
+    {u : G} (nz : u ≠ 0) (f : G → Bool)
+    (good : Preserves A (flip u f)) (pointed : flip u f 0 = 0) :
+    obstruction A (flip u f) ↔ 2 ≤ Fintype.card (spanAt A u) ∧
+      ¬ (∀ x y, flip u f (x+y) = flip u f x + flip u f y) :=
+    independent_test two A nz f good pointed
+
+example (two : ∀ x : G, x+x=0) (A : G → C) {u : G} (nz : u ≠ 0) :
+    let π := flip u (outside (spanAt A u))
+    Preserves A π ∧ π 0 = 0 ∧
+      (obstruction A π ↔ 2 < Fintype.card (spanAt A u) ∧
+        2 * Fintype.card (spanAt A u) ≤ Fintype.card G) :=
+    cutoff two A nz

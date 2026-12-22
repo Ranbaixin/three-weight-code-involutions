@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ArityChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Arity",
+  "theorem_names": [
+    "DiscreteTheory.Motion.linear_on_pairs",
+    "DiscreteTheory.Motion.independent_test",
+    "DiscreteTheory.Motion.cutoff"
+  ]
+}
