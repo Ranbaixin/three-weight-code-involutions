@@ -1,0 +1,57 @@
+version: v0.4
+project:
+  name: Compatible optimal flags of two binary codes at length 48
+  description: For a fixed binary code C of length 48 and dimension 8, and its all-one
+    extension D, the generalized Hamming weights are 20, 30, 35, 38, 40, 42, 46, 48
+    and 20, 30, 35, 38, 40, 42, 44, 46, 48 respectively. Nested minimizing flags can
+    be chosen to agree through dimension six.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: Generalized Hamming weights for linear codes
+  id: https://doi.org/10.1109/18.133259
+  type: other
+  relationship: background
+  authors:
+  - Victor K. Wei
+- title: Eight-row example for the repeated column bound
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/1e3e96fdd80dfd161d61ff130e292514090de7be
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: The generator is reused. The support minimization statements for both codes
+    and the common flag are separate results.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Development of the proof, Lean files, finite checks, literature
+      comparison and manuscript. Historical DeepSeek and MiMo work in the wider project
+      was auxiliary. No outside model output is a proof premise.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex sessions checked the theorem statements, Lean evidence and
+    distribution files. Local kernel checks are independent of these assessments.
+    No peer review is claimed.
+fidelity:
+  divergences: The theorem concerns one explicit pair. Its challenge fixes the complete
+    generator. The census of extremal flats and numbers of minimizers are separate
+    finite checks.
+status:
+  notes: One combined statement. Ranks one through the parent dimension are covered,
+    with rank zero included.

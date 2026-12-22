@@ -1,0 +1,12 @@
+title: Compatible optimal flags of two binary codes at length 48
+version: 5.3.1-rc.8660b4f17c
+authors:
+- family-names: Ranbaixin
+type: software
+license: MIT
+message: Please cite the software version and the accompanying paper separately.
+abstract: For a fixed binary code C of length 48 and dimension 8, and its all-one
+  extension D, the generalized Hamming weights are 20, 30, 35, 38, 40, 42, 46, 48
+  and 20, 30, 35, 38, 40, 42, 44, 46, 48 respectively. Nested minimizing flags can
+  be chosen to agree through dimension six.
+cff-version: 1.2.0

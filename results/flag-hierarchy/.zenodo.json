@@ -1,0 +1,20 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For a fixed binary code C of length 48 and dimension 8, and its all-one extension D, the generalized Hamming weights are 20, 30, 35, 38, 40, 42, 46, 48 and 20, 30, 35, 38, 40, 42, 44, 46, 48 respectively. Nested minimizing flags can be chosen to agree through dimension six.",
+  "keywords": [
+    "Lean 4",
+    "binary codes",
+    "generalized Hamming weights",
+    "chain condition"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "title": "Compatible optimal flags of two binary codes at length 48 (Lean proofs)",
+  "upload_type": "software",
+  "version": "5.3.1-rc.8660b4f17c"
+}

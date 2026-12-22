@@ -1,0 +1,11 @@
+module
+public import Solution
+@[expose] public section
+namespace Flag48
+open ThreeWeight Module
+example :
+    finrank (ZMod 2) C = 8 ∧ FullSupport C ∧ AllowedWeights C ∧
+    finrank (ZMod 2) D = 9 ∧
+    ∃ F G : ℕ → Code, Optimal C 8 false F ∧ Optimal D 9 true G ∧
+      ∀ r ≤ 7, F r = G r := two_flags
+end Flag48

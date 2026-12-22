@@ -1,0 +1,33 @@
+name = "FlagHierarchy"
+version = "1.0.0"
+defaultTargets = ["Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "CodeSpec"
+[[lean_lib]]
+name = "Moments"
+[[lean_lib]]
+name = "Energy"
+[[lean_lib]]
+name = "Flat"
+[[lean_lib]]
+name = "FrameExample"
+[[lean_lib]]
+name = "FlagBase"
+[[lean_lib]]
+name = "FlagCap"
+[[lean_lib]]
+name = "FlagChain"
+[[lean_lib]]
+name = "FlagFacts"
+[[lean_lib]]
+name = "FlagMass"
+[[lean_lib]]
+name = "Solution"
+[[lean_lib]]
+name = "Challenge"

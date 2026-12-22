@@ -1,0 +1,51 @@
+{
+  "audit": [
+    "'Flag48.two_flags' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "Lean 4.35.0",
+    "leanchecker",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa"
+  ],
+  "comparison_log_sha256": "37f3581550042d51915fb34bec39184f24f3125f60845b6b0e5a25eaca85d802",
+  "con_ron_declarations": 17031,
+  "local_receipt_sha256": "5415b6625acfec26a733653116067ee13515e6ec35b27e67366ace65527655a9",
+  "negative": "Replacing the shared range r <= 6 by r <= 7 fails. The optimal supports at rank seven differ.",
+  "proof_inputs": {
+    "Challenge.lean": "5a68330a50d7ec3fb17c75e23301bae5e318707caeb8435f150faef429d076a8",
+    "CodeSpec.lean": "981148ebba2e3d541c961e3a9c316819fdb213d4e72573646add67e3c766777b",
+    "Energy.lean": "a248a7ad3db3a088c9907d0272d85f271025b6aef8250885d83f3abf0dd1723a",
+    "FlagBase.lean": "2a1984b5e4e8b2eab063cddfbea1a24d92bc20fe7d39cfd113d0c2883df28553",
+    "FlagCap.lean": "d0900deec028ed17a621aacd75fec6260ddac2308da8cdb98b590ea5ed21d5e6",
+    "FlagChain.lean": "f6d2680a19ad2579c9be648bc6aee23ae42f9d88316af241bd3c173fc6b93174",
+    "FlagFacts.lean": "4b2f701ad649b95c45023222368016c6ad6bbaaeb38d6ad37a62e0de220ba2aa",
+    "FlagMass.lean": "cfdad7ebbe404e691509e17ff9900bb62c26942b3f98d3a629d76bce5f4ce3ce",
+    "Flat.lean": "21d17dcc10e9a90d845d916f0e515721d4130db870f54436ce33072f88114dc7",
+    "FrameExample.lean": "3599d760cac042a7affacfca4c0bf38e4a75dde8c6a2166714ca5cb1d6cda51c",
+    "Moments.lean": "a68ba4cbedf15e1296b09f955725202f30e4fa67e724bb9eb3559d5eab6f9fd7",
+    "Solution.lean": "69f5585783f048c3191c341ebd265721311e88eda1491dc1c31c09cc43557784",
+    "comparator.json": "769de438c0517b466276e6d3940fb37246e3adfb36624c069237ea82bd2b1983",
+    "lake-manifest.json": "6ca848405efc946594315fcf6949c965f3c83776a8609140086b4f587b1c7466",
+    "lakefile.toml": "62fa1d588ddc07ec0c0ebd4cca41e4a866d14eca7e104403d612e0dd6dc205d8",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "replay": [
+    "CodeSpec",
+    "Moments",
+    "Energy",
+    "Flat",
+    "FrameExample",
+    "FlagBase",
+    "FlagCap",
+    "FlagChain",
+    "FlagFacts",
+    "FlagMass",
+    "Solution"
+  ],
+  "roots": [
+    "Flag48.two_flags"
+  ]
+}
