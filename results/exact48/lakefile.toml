@@ -1,0 +1,183 @@
+name = "ThreeWeightCodes"
+version = "1.0.0"
+defaultTargets = ["ExactSolution"]
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+[[lean_lib]]
+name = "AxisShift"
+[[lean_lib]]
+name = "BiSign"
+[[lean_lib]]
+name = "Certificate"
+[[lean_lib]]
+name = "ChartMap"
+[[lean_lib]]
+name = "CodeSpec"
+[[lean_lib]]
+name = "Correlation"
+[[lean_lib]]
+name = "Count0"
+[[lean_lib]]
+name = "Count1"
+[[lean_lib]]
+name = "Count4"
+[[lean_lib]]
+name = "Count5"
+[[lean_lib]]
+name = "CubeParity"
+[[lean_lib]]
+name = "Cubic64"
+[[lean_lib]]
+name = "CubicSigns"
+[[lean_lib]]
+name = "Cycles"
+[[lean_lib]]
+name = "DirectionCount"
+[[lean_lib]]
+name = "DirectionSplit"
+[[lean_lib]]
+name = "EightRows"
+[[lean_lib]]
+name = "ExactChallenge"
+[[lean_lib]]
+name = "ExactFour"
+[[lean_lib]]
+name = "ExactIndices"
+[[lean_lib]]
+name = "ExactSolution"
+[[lean_lib]]
+name = "ExcludeEight"
+[[lean_lib]]
+name = "ExcludeTwo"
+[[lean_lib]]
+name = "FastWalsh"
+[[lean_lib]]
+name = "FiveTypes"
+[[lean_lib]]
+name = "Fixed"
+[[lean_lib]]
+name = "FrequencyCut"
+[[lean_lib]]
+name = "FullCoverage"
+[[lean_lib]]
+name = "GlueChart"
+[[lean_lib]]
+name = "Good0"
+[[lean_lib]]
+name = "Good1"
+[[lean_lib]]
+name = "Good4"
+[[lean_lib]]
+name = "Good5"
+[[lean_lib]]
+name = "HighBias"
+[[lean_lib]]
+name = "Invariant"
+[[lean_lib]]
+name = "Involutions"
+[[lean_lib]]
+name = "Layers"
+[[lean_lib]]
+name = "Match0"
+[[lean_lib]]
+name = "Match1"
+[[lean_lib]]
+name = "Match2"
+[[lean_lib]]
+name = "Match3"
+[[lean_lib]]
+name = "Match4"
+[[lean_lib]]
+name = "Match5"
+[[lean_lib]]
+name = "Maximum"
+[[lean_lib]]
+name = "MixedShift"
+[[lean_lib]]
+name = "Moments"
+[[lean_lib]]
+name = "NormalForm"
+[[lean_lib]]
+name = "OtherRanks"
+[[lean_lib]]
+name = "PairFrame"
+[[lean_lib]]
+name = "PlaneBound"
+[[lean_lib]]
+name = "Projective"
+[[lean_lib]]
+name = "Quadratic"
+[[lean_lib]]
+name = "Radical"
+[[lean_lib]]
+name = "RankRoute"
+[[lean_lib]]
+name = "RankTwo"
+[[lean_lib]]
+name = "RankTwoFrame"
+[[lean_lib]]
+name = "Reduction"
+[[lean_lib]]
+name = "SecondSlice"
+[[lean_lib]]
+name = "Shear"
+[[lean_lib]]
+name = "SignedShapes"
+[[lean_lib]]
+name = "SixForms"
+[[lean_lib]]
+name = "SixMaps"
+[[lean_lib]]
+name = "SliceBig"
+[[lean_lib]]
+name = "SliceCore"
+[[lean_lib]]
+name = "SliceEnergy"
+[[lean_lib]]
+name = "SliceFourier"
+[[lean_lib]]
+name = "SliceLocal"
+[[lean_lib]]
+name = "SlicePeriods"
+[[lean_lib]]
+name = "SliceRank"
+[[lean_lib]]
+name = "SliceShape"
+[[lean_lib]]
+name = "Slices"
+[[lean_lib]]
+name = "Solution"
+[[lean_lib]]
+name = "SplitCoords"
+[[lean_lib]]
+name = "TableCentre"
+[[lean_lib]]
+name = "TagChart"
+[[lean_lib]]
+name = "ThreeCuts"
+[[lean_lib]]
+name = "Twist20"
+[[lean_lib]]
+name = "Twist28"
+[[lean_lib]]
+name = "TwistBias"
+[[lean_lib]]
+name = "TwistFrame"
+[[lean_lib]]
+name = "TwistPlane"
+[[lean_lib]]
+name = "TwistSlices"
+[[lean_lib]]
+name = "TwistSum"
+[[lean_lib]]
+name = "TwistTriple"
+[[lean_lib]]
+name = "Unrestricted"
+[[lean_lib]]
+name = "WalshBlocks"
+[[lean_lib]]
+name = "WalshProof"
+[[lean_lib]]
+name = "Witness"

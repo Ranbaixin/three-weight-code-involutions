@@ -1,0 +1,56 @@
+version: v0.4
+project:
+  name: Four affine classes of cubic signs with 164 positive values in nine variables
+  description: On the nine-dimensional binary space, signs with total sum -184 and
+    quadratic multiplicative first differences fall into exactly four classes under
+    invertible affine changes of input. The four representatives are distinguished
+    by their Walsh spectra. For a sign g the weight-164 Boolean function is (1+g)/2.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: Prior Lean development for Four affine classes of cubic signs with 164 positive
+    values in nine variables
+  type: other
+  relationship: adapts
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/f2d92f751eff32636fd6ee32ed39d996ef1da53a
+  authors:
+  - Ranbaixin
+  note: This standalone comparison project includes the substantive proofs. Its challenge
+    states the indicated results independently.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivations, formal verification and reproducible
+      finite certificates.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Earlier project-level mathematical investigations and checks.
+      No model output is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Independent Codex checks and local kernel replay. No human peer review is
+    claimed.
+fidelity:
+  divergences: The compared scope is given in the project description and the complete
+    challenge declarations.
+status:
+  notes: Compared roots are listed in comparator.json. This project includes the substantive
+    Lean development.

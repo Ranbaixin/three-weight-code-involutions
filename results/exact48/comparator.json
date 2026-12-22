@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ExactChallenge",
+  "solution_module": "ExactSolution",
+  "theorem_names": [
+    "ThreeWeight.Unrestricted.Four.exact_classification"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
