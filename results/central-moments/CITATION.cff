@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Dimension and divisibility obstructions for binary central weight sets
+abstract: Write N=2^k and F=n-2w for a binary code of length n and dimension k. If
+  F=0 or F^2=2b on each nonzero word for a fixed integer b, then N(2n^2-(b+1)^2) <=
+  n^4-2bn^2. For even n, 2N divides n^3-2bn.
+version: 5.3.1-rc.542125a107
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for Dimension and divisibility obstructions for binary
+    central weight sets
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a5aa0a1e43f9f11ff7c0df18ec023b8891d8a46a
+  authors:
+  - family-names: Ranbaixin

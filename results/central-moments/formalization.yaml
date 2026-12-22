@@ -1,0 +1,63 @@
+version: v0.4
+project:
+  name: Dimension and divisibility obstructions for binary central weight sets
+  description: Write N=2^k and F=n-2w for a binary code of length n and dimension
+    k. If F=0 or F^2=2b on each nonzero word for a fixed integer b, then N(2n^2-(b+1)^2)
+    <= n^4-2bn^2. For even n, 2N divides n^3-2bn.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: Related Lean source for Dimension and divisibility obstructions for binary
+    central weight sets
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a5aa0a1e43f9f11ff7c0df18ec023b8891d8a46a
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Shares the fourth moment library. Adds a divisibility obstruction and parameter
+    corollaries.
+- title: On strongly walk regular graphs, triple sum sets and their codes
+  id: https://doi.org/10.1007/s10623-022-01118-z
+  type: other
+  relationship: background
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivations, formal verification and reproducible
+      finite certificates.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Historical exploration and checks across the project. No external
+      answer is an axiom. DeepSeek Flash suggested the index-swap parity idea. Codex
+      generalized it and verified the unordered-pair argument.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex sessions checked the theorem statements, Lean evidence and
+    distribution files. Local kernel checks are independent of these assessments.
+    No peer review is claimed.
+fidelity:
+  divergences: Write N=2^k and F=n-2w for a binary code of length n and dimension
+    k. If F=0 or F^2=2b on each nonzero word for a fixed integer b, then N(2n^2-(b+1)^2)
+    <= n^4-2bn^2. For even n, 2N divides n^3-2bn. The complete scope is specified
+    in the compared declarations.
+status:
+  notes: Compared roots are listed in comparator.json. This project includes the substantive
+    Lean development.

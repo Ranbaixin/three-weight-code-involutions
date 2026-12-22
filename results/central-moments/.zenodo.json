@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "Write N=2^k and F=n-2w for a binary code of length n and dimension k. If F=0 or F^2=2b on each nonzero word for a fixed integer b, then N(2n^2-(b+1)^2) <= n^4-2bn^2. For even n, 2N divides n^3-2bn.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/a5aa0a1e43f9f11ff7c0df18ec023b8891d8a46a",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Dimension and divisibility obstructions for binary central weight sets",
+  "upload_type": "software",
+  "version": "5.3.1-rc.542125a107"
+}

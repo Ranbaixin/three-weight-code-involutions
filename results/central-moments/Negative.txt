@@ -1,0 +1,5 @@
+import CentralSolution
+open ThreeWeight.General
+example (C : Space 32)
+    (hw : ∀ x : C, x ≠ 0 → wt x.val = 12 ∨ wt x.val = 16 ∨ wt x.val = 20) :
+    Module.finrank (ZMod 2) C ≤ 9 := length32 C hw
