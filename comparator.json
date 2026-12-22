@@ -1,0 +1,12 @@
+{
+  "challenge_module": "PlaneChallenge",
+  "solution_module": "PlaneSolution",
+  "theorem_names": [
+    "planeMaximum"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
