@@ -1,0 +1,57 @@
+{
+  "axioms": {
+    "Flat48.bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Flat48.sharp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "con_ron_declarations": 16154,
+  "external_status": "Local evidence only",
+  "kernels": [
+    "Lean",
+    "con-ron --verified",
+    "NanoDa"
+  ],
+  "leanchecker": "passed",
+  "mechanical_evidence_sha256": {
+    "axioms.log": "0c75f56720e4c29603f94918e5e01ac18105c4a02c7711f5bcc8687b861e4707",
+    "check.log": "37c014d0d66533d4d99e4783afd4542b58e0a3d1e57da0de81f2083ddb112214",
+    "negative.log": "0875d98da857d252e157e244e86c35038cdc6f04ad3a80db36a38363f1dc756a",
+    "wrapper.log": "100ce411b03b8feb9762ffa93859f9c9dea90b3f88b2c70d1796471f218b0055"
+  },
+  "modules": [
+    "CodeSpec",
+    "Moments",
+    "Energy",
+    "Flat",
+    "FrameExample",
+    "AffineSolution"
+  ],
+  "negative": "Tighten the universal bound to seven.",
+  "negative_result": "rejected for type mismatch",
+  "proof_inputs": {
+    "AffineChallenge.lean": "eb0b41a793bd8f0b05c2075d2dc3f8b38011ab5ed9eac1c7546549abfa34b8db",
+    "AffineSolution.lean": "b27ce054f515ae5fea3e82f62f7806c3007ff254ead519e527df819cf87e622e",
+    "CodeSpec.lean": "981148ebba2e3d541c961e3a9c316819fdb213d4e72573646add67e3c766777b",
+    "Energy.lean": "a248a7ad3db3a088c9907d0272d85f271025b6aef8250885d83f3abf0dd1723a",
+    "Flat.lean": "21d17dcc10e9a90d845d916f0e515721d4130db870f54436ce33072f88114dc7",
+    "FrameExample.lean": "3599d760cac042a7affacfca4c0bf38e4a75dde8c6a2166714ca5cb1d6cda51c",
+    "Moments.lean": "a68ba4cbedf15e1296b09f955725202f30e4fa67e724bb9eb3559d5eab6f9fd7",
+    "comparator.json": "2a8b9f4db719528f22e9663e5155560b776595d536c4dfd5a5bcc755743bd995",
+    "lake-manifest.json": "3f4f14c8438ea1d3b0a67cbe9e0b031eb0a6694874cbdef97e4bd780757a5b4d",
+    "lakefile.toml": "86c3c4271d04d89f59a480e081faff6e7d4699c5ce8b8f70a7136f20e45ef62a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "receipt_sha256": "55f3eba3967f7b94cb020c110251145a898f0c884c5e752c93518b0b6220209a",
+  "reuse": "new comparison project",
+  "roots": [
+    "Flat48.bound",
+    "Flat48.sharp"
+  ]
+}

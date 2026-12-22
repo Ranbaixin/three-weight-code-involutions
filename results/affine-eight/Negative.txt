@@ -1,0 +1,5 @@
+import AffineSolution
+open ThreeWeight Flat48 Module
+example (C : Code) (d : finrank (ZMod 2) C = 8) (hw : AllowedWeights C)
+    (a : C →ₗ[ZMod 2] ZMod 2) (f : Fin 3 → C →ₗ[ZMod 2] ZMod 2) (S : Finset Position)
+    (h : Covered C a f S) : S.card ≤ 7 := bound C d hw a f S h

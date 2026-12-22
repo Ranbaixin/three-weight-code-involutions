@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Eight positions on an affine three-flat in the dual of a binary code
+abstract: At length 48 and dimension eight, suppose all nonzero binary codewords have
+  weight 20, 24 or 28. At most eight coordinate positions have labels in any translate
+  of the span of three dual vectors. A full-support example attains eight.
+version: 5.3.1-rc.0393f63ec4
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for Eight positions on an affine three-flat in the dual
+    of a binary code
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/1e3e96fdd80dfd161d61ff130e292514090de7be
+  authors:
+  - family-names: Ranbaixin

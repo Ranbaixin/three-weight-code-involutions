@@ -1,0 +1,64 @@
+version: v0.4
+project:
+  name: Eight positions on an affine three-flat in the dual of a binary code
+  description: At length 48 and dimension eight, suppose all nonzero binary codewords
+    have weight 20, 24 or 28. At most eight coordinate positions have labels in any
+    translate of the span of three dual vectors. A full-support example attains eight.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: Related Lean source for Eight positions on an affine three-flat in the dual
+    of a binary code
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/1e3e96fdd80dfd161d61ff130e292514090de7be
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Reuses the full-support generator and its elementary verification. The two
+    new statements concern arbitrary three-direction covers and attainment.
+- title: Generalized Hamming weights for linear codes
+  id: https://doi.org/10.1109/18.133259
+  type: other
+  relationship: background
+  authors:
+  - Victor K. Wei
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivations, formal verification and reproducible
+      finite certificates.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Historical exploration and checks across the project. No external
+      answer is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex sessions checked the theorem statements, Lean evidence and
+    distribution files. Local kernel checks are independent of these assessments.
+    No peer review is claimed.
+fidelity:
+  divergences: At length 48 and dimension eight, suppose all nonzero binary codewords
+    have weight 20, 24 or 28. At most eight coordinate positions have labels in any
+    translate of the span of three dual vectors. A full-support example attains eight.
+    The complete scope is specified in the compared declarations.
+status:
+  notes: Compared roots are listed in comparator.json. This project includes the substantive
+    Lean development.

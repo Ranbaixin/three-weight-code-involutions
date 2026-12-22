@@ -1,0 +1,13 @@
+{
+  "challenge_module": "AffineChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "AffineSolution",
+  "theorem_names": [
+    "Flat48.bound",
+    "Flat48.sharp"
+  ]
+}

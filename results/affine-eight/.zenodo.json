@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "At length 48 and dimension eight, suppose all nonzero binary codewords have weight 20, 24 or 28. At most eight coordinate positions have labels in any translate of the span of three dual vectors. A full-support example attains eight.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/1e3e96fdd80dfd161d61ff130e292514090de7be",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Eight positions on an affine three-flat in the dual of a binary code",
+  "upload_type": "software",
+  "version": "5.3.1-rc.0393f63ec4"
+}
