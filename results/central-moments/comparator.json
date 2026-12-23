@@ -1,0 +1,17 @@
+{
+  "challenge_module": "CentralChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "CentralSolution",
+  "theorem_names": [
+    "ThreeWeight.General.dimension_obstruction",
+    "ThreeWeight.General.cubic_divisibility",
+    "ThreeWeight.General.length32",
+    "ThreeWeight.General.length40",
+    "ThreeWeight.General.length96",
+    "ThreeWeight.General.ruledOut"
+  ]
+}
