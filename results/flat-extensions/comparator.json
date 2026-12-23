@@ -1,0 +1,17 @@
+{
+  "challenge_module": "ExtensionChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "PlaneSpectrum",
+  "theorem_names": [
+    "FlatPlane.gap",
+    "FlatPlane.both",
+    "FlatGap.doubles",
+    "FlatGap.fano",
+    "FlatGap.all_matched",
+    "FlatPlane.spectrum"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "In an eight-dimensional binary length 48 code with nonzero weights in {20,24,28}, a plane of column mass six lies in at most five or exactly seven three-flats of mass eight. All seven possible counts occur in full-support examples. Both counts five and seven occur in one full-support example. The proof counts fibres, permits repeated and zero columns, and establishes multiplicity and incidence theorems for the full-support length 42 quotient with 64 messages.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/b9b6c9c6473792d1aa0aed3033596529a3e8e993/results/affine-eight",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "The extension spectrum of six-position planes in binary codes of length 48",
+  "upload_type": "software",
+  "version": "5.5.0-rc.c1ee516650"
+}

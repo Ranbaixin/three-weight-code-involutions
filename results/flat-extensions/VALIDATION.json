@@ -1,0 +1,67 @@
+{
+  "axioms": [
+    "'FlatPlane.gap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FlatPlane.both' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FlatGap.doubles' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FlatGap.fano' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FlatGap.all_matched' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FlatPlane.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 17832,
+  "local_receipt_sha256": "0af94c5df40e8aae0eed4bf231046b5625ffb4a0c8583bde186c76ee2854ccd5",
+  "modules": [
+    "FlatMoments",
+    "FlatOrth",
+    "PointSets",
+    "PointBound",
+    "FlatGap",
+    "PlaneDefs",
+    "PlaneReduction",
+    "PlaneSeven",
+    "PlaneSharp",
+    "PlaneSpectrum"
+  ],
+  "negative": "The six negative tests drop the endpoint seven, replace five by six in the example, demand distinct quotient labels, change dimension three to four, omit the unique weight-28 message in a double label's kernel and replace seven by six in the equivalence. Each statement fails the type check.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "ExtensionChallenge.lean": "5d83df2529497f036f3ed8ffe05563eac42b20b6725b076539c704ab38b05d69",
+    "FlatGap.lean": "e31f9fd00c76462e26f044915d23c37f1f41caf8572d9fc708fa0de9ed89be37",
+    "FlatMoments.lean": "0b83d94ec20f460bd503f53ab023cfa554c735705ac82315100bd18455f60095",
+    "FlatOrth.lean": "31c4e0863d32b5c84e2a25ff17b91c49349a28654be0c54b6be9cc77413e390c",
+    "PlaneDefs.lean": "8e9f5eb5a7c7e06fabf5033746572d7df301ce011510d3a4c620fa46de822360",
+    "PlaneReduction.lean": "fd9acabf15e013e28d51f2dec7f3eef466e278c69f841d9451fece1baaa0151d",
+    "PlaneSeven.lean": "37599b8b0587731a5a223b9989574065d525584d25ab38dc3f3400947d13b8fc",
+    "PlaneSharp.lean": "757d1838595642260988af60fd954ed1c6aa4aa484de6b6a79fdc29fee9013a7",
+    "PlaneSpectrum.lean": "856ff0ab86380eeeebb46abfec82079bba46e689ddd962df6b0c43a1de249ead",
+    "PointBound.lean": "c4bec42f1ecbad224cb44e5e6ff2d5832950dfc0cc26738e013472148d3b37ed",
+    "PointSets.lean": "091e129b7a733d0cf451fa87bdb42864686a56a1f10f02227c31c33fb6a54cfe",
+    "comparator.json": "b17c4a2d9c35fe003b305d2ee70133ab6f0c893389f8cda4e574f77ef9e0bf9a",
+    "lake-manifest.json": "8b7d21a136acd779afe07f11e525e316f23f11d1af4573c718a441692cc94e4b",
+    "lakefile.toml": "10cf0696e5fd970c897006e7f4e0267c7c15d9c20bece518ac1337087e1c1d35",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "f2ed26022de14ea51d5a768c21f5876d5e60b11ea718ae2b2af63fafb8aaf320",
+  "roots": [
+    "FlatPlane.gap",
+    "FlatPlane.both",
+    "FlatGap.doubles",
+    "FlatGap.fano",
+    "FlatGap.all_matched",
+    "FlatPlane.spectrum"
+  ],
+  "scope": "In an eight-dimensional binary length 48 code with nonzero weights in {20,24,28}, a plane of column mass six lies in at most five or exactly seven three-flats of mass eight. All seven possible counts occur in full-support examples. Both counts five and seven occur in one full-support example. The proof counts fibres, permits repeated and zero columns, and establishes multiplicity and incidence theorems for the full-support length 42 quotient with 64 messages."
+}

@@ -1,0 +1,39 @@
+import PlaneSpectrum
+open Finset FlatMoments FlatOrth FlatPlane
+open scoped Classical
+set_option pp.fullNames true
+
+example (c : Fin 48 → W)
+    (hw : ∀ x : W, x ≠ 0 → wt (fun j => eval8 (c j)) x = 20 ∨
+      wt (fun j => eval8 (c j)) x = 24 ∨ wt (fun j => eval8 (c j)) x = 28)
+    (t : ℕ) (ht : HasPlane c t) : t ≤ 5 :=
+  FlatPlane.gap c hw t ht
+
+example : ∃ c : Fin 48 → W, (∀ j, c j ≠ 0) ∧
+      (∀ x : W, x ≠ 0 → wt (fun j => eval8 (c j)) x = 20 ∨
+        wt (fun j => eval8 (c j)) x = 24 ∨ wt (fun j => eval8 (c j)) x = 28) ∧
+      HasPlane c 7 ∧ HasPlane c 6 := FlatPlane.both
+
+variable {V : Type} [AddCommGroup V] [Module (ZMod 2) V] [Fintype V]
+    (i : Fin 42 → (V →ₗ[ZMod 2] ZMod 2)) (hv : Fintype.card V = 64) (hn : ∀ j, i j ≠ 0)
+    (hw : ∀ v, v ≠ 0 → weight i v = 20 ∨ weight i v = 24 ∨ weight i v = 28)
+    (t : count i 28 = 7)
+
+example [Fintype (V →ₗ[ZMod 2] ZMod 2)] :
+    (∀ a, FlatMoments.multiplicity i a ≤ 1) ∧
+    (univ.filter fun a => FlatMoments.multiplicity i a = 2).card = count i 28 ∧
+    (count i 28 ≤ 5 ∨ count i 28 = 7) := FlatGap.doubles i hv hn hw
+
+example : ∃ L : Submodule (ZMod 2) V, Module.finrank (ZMod 2) L = 4 ∧
+    ∀ x, weight i x = 24 ↔ x ∈ L ∧ x ≠ 0 := FlatGap.fano i hv hn hw t
+
+example (a : V →ₗ[ZMod 2] ZMod 2) (ha : FlatMoments.multiplicity i a = 2) :
+    partialCount i a 24 = 3 ∧ partialCount i a 28 = 0 :=
+  FlatGap.all_matched i hv hn hw t a ha
+
+example (t : ℕ) :
+    (∃ c : Fin 48 → W, (∀ j, c j ≠ 0) ∧
+      (∀ x : W, x ≠ 0 → wt (fun j => eval8 (c j)) x = 20 ∨
+        wt (fun j => eval8 (c j)) x = 24 ∨ wt (fun j => eval8 (c j)) x = 28) ∧
+      HasPlane c t) ↔ t ≤ 5 ∨ t = 6 := 
+  FlatPlane.spectrum t
