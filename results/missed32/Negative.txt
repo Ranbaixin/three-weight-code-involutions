@@ -1,0 +1,75 @@
+import MissedSolution
+
+open ThreeWeight.Missed Relation
+open scoped Classical
+
+-- Each example deliberately changes one target.
+
+example :
+    ∀ r, Pattern r :=
+  classification
+
+example (C : Code 32) (d : far C) (k : ten C) (i : Fin 32) :
+    gap C i ↔ ∀ w ∈ C, w i = 0 ↔ wt w % 2 = 1 :=
+  gap_iff C d k i
+
+example (C : Code 32) (h : Family C) :
+    Nat.card {i : Fin 32 // gap C i} = if Repeated C then 3 else 1 :=
+  positions C h
+
+example (C : Code 32) (h : Family C) (i : Fin 32) (g : gap C i) :
+    ¬Triple C ↔ ∃! p, PairAt C i p :=
+  triple_test C h i g
+
+example :
+    Nat.card {C : Code 32 // Family C} * 155 = 2018 * Nat.factorial 32 :=
+  mass
+
+example :
+    Nat.card {C : Code 32 // Family C ∧ ZeroCol C} * 155 = 2 * Nat.factorial 32 ∧
+    Nat.card {C : Code 32 // Family C ∧ Repeated C} * 155 = 31 * Nat.factorial 32 ∧
+    Nat.card {C : Code 32 // Family C ∧ Projective C} * 155 = 1983 * Nat.factorial 32 :=
+  mass_by_type
+
+example :
+    Nat.card {C : Code 32 // Family C ∧ Triple C} * 155 = 930 * Nat.factorial 32 ∧
+    Nat.card {C : Code 32 // Family C ∧ Projective C ∧ ¬Triple C} * 155 =
+      1055 * Nat.factorial 32 :=
+  mass_by_triple
+
+example (C : Code 32) (h : Family C) (w : W 32) (hw : w ∈ C) :
+    wt w = 0 ∨ wt w = 12 ∨ wt w = 13 ∨ wt w = 16 ∨ wt w = 17 ∨
+    wt w = 20 ∨ wt w = 22 :=
+  weights C h w hw
+
+example (C : Code 32) (h : Family C) :
+    (ZeroCol C ∧ Counts C 310 0 527 0 186 0) ∨
+    (Repeated C ∧ Counts C 190 120 255 272 66 120) ∨
+    (Projective C ∧ Triple C ∧ Counts C 158 152 255 272 97 89) ∨
+    (Projective C ∧ ¬Triple C ∧ Counts C 150 160 271 256 90 96) :=
+  enumerator C h
+
+example (C : Code 32) (h : Family C) :
+    (∀ y : W 32, ∃ x : C, wt (x.val + y) ≤ R C) ∧ Exact C 0 (R C) :=
+  radius C h
+
+example (C : Code 32) (h : Family C) (y : W 32) :
+    AtLeast C y (R C) ↔ y + one ∉ C ∨
+      (¬ZeroCol C ∧ ∃ i, gap C i ∧ y + one + unit i ∈ C) :=
+  farthest C h y
+
+example (C : Code 32) (h : Family C) :
+    Nat.card {y : W 32 // AtLeast C y (R C)} ≠ N C * 1024 :=
+  farthest_count C h
+
+example (D : Code 31) (d : far D) (k : ten D) (y : W 31) :
+    AtLeast D y 11 ↔ ∃ x : D, wt (x.val + anti y) ≤ 1 :=
+  last_pair D d k y
+
+example (D : Code 31) (d : far D) (k : ten D) (y : W 31) :
+    Exact D y 9 ↔ ∃ x : D, wt (x.val + anti y) = 1 :=
+  penultimate D d k y
+
+example (D : Code 31) (d : far D) (k : ten D) :
+    Nat.card {y : W 31 // Exact D y 10} = 32 * 1024 :=
+  layer_count D d k

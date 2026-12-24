@@ -1,0 +1,103 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "Consider a binary linear code of length 32, dimension ten and minimum distance at least twelve. Suppose some position vanishes on every word of weight twelve. We obtain twenty classes up to arbitrary coordinate permutation, determine their automorphism orders, labelled counts and weight enumerators, and characterize the farthest cosets. At length 31 with the same dimension and distance bound we identify the entire distance-ten layer as the 31 one-bit neighbours of the all-one coset.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification",
+    "covering radius",
+    "code equivalence"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/70b018a91c5991613918af09e6b358010a866490/results/short31",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/3eb5be06fd4e2ea81170b77931e94f198c2d52e2/results/layers32",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://combinatorialpress.com/article/jcmcc/Volume%20059/vol-059-paper%203.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://neilsloane.com/doc/Me120.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10801-009-0179-y",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://www.moi.math.bas.bg/oc2009/a4.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2312.00885v3",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.333859",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.556607",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10623-026-01860-8",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0012-365X(99)00135-1",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://aeb.win.tue.nl/codes/tfci/tfci.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10623-022-01118-z",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://www.moi.math.bas.bg/~tsonka/nutable.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.55630/sjc.2007.1.157-170",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.ffa.2024.102401",
+      "relation": "references",
+      "resource_type": "publication"
+    }
+  ],
+  "title": "A missing position in the minimum supports of binary codes of length 32",
+  "upload_type": "software",
+  "version": "5.5.0-rc.4f74b596a3"
+}

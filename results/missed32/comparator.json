@@ -1,0 +1,26 @@
+{
+  "challenge_module": "MissedChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "MissedSolution",
+  "theorem_names": [
+    "ThreeWeight.Missed.classification",
+    "ThreeWeight.Missed.gap_iff",
+    "ThreeWeight.Missed.positions",
+    "ThreeWeight.Missed.triple_test",
+    "ThreeWeight.Missed.mass",
+    "ThreeWeight.Missed.mass_by_type",
+    "ThreeWeight.Missed.mass_by_triple",
+    "ThreeWeight.Missed.weights",
+    "ThreeWeight.Missed.enumerator",
+    "ThreeWeight.Missed.radius",
+    "ThreeWeight.Missed.farthest",
+    "ThreeWeight.Missed.farthest_count",
+    "ThreeWeight.Missed.last_pair",
+    "ThreeWeight.Missed.penultimate",
+    "ThreeWeight.Missed.layer_count"
+  ]
+}
