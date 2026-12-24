@@ -1,0 +1,31 @@
+{
+  "challenge_module": "AllChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Complete32",
+  "theorem_names": [
+    "ThreeWeight.General.square_bound",
+    "ThreeWeight.General.length32_pair_criterion",
+    "ThreeWeight.General.Sharp32.optimal",
+    "ThreeWeight.General.Sharp32.spectrum",
+    "ThreeWeight.General.Sharp32.extension_spec",
+    "ThreeWeight.General.Sharp32.selfComplementary",
+    "ThreeWeight.General.Sharp32.extended_spectrum",
+    "ThreeWeight.General.Sharp32.complement_iff",
+    "ThreeWeight.General.Sharp32.two_parents",
+    "ThreeWeight.General.Sharp32.equivalence_criterion",
+    "ThreeWeight.General.Sharp32.four_classes",
+    "ThreeWeight.General.Sharp32.class_size",
+    "ThreeWeight.General.Parent32.short_optimal",
+    "ThreeWeight.General.Parent32.forced",
+    "ThreeWeight.General.Parent32.optimal_parents",
+    "ThreeWeight.General.Group32.parent_automorphisms",
+    "ThreeWeight.General.Group32.complement_automorphisms",
+    "ThreeWeight.General.Group32.parent_count",
+    "ThreeWeight.General.Group32.complement_count",
+    "ThreeWeight.General.Group32.same_group"
+  ]
+}

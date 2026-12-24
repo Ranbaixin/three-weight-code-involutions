@@ -1,0 +1,195 @@
+version: v0.4
+project:
+  name: Four equivalence classes of extremal binary three-weight codes of length 32
+  description: Binary linear codes of length 32 with all nonzero weights in {12,16,20}
+    have dimension at most ten. At dimension ten there are precisely four classes
+    under permutations of all 32 positions. The class of the extension by the all-ones
+    word and the number of zero positions together form a complete invariant. Each
+    optimal parent contains 1024 complements in two orbits of sizes 992 and 32. The
+    solution also classifies binary [32,11] codes of minimum distance at least twelve
+    under that hypothesis alone, proves optimality and determines automorphism orders
+    and labelled counts. It includes a general square bound with an equality criterion
+    and a sharp dimension bound of nine in length 19 at minimum distance at least
+    six.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: Optimal binary linear codes of length ≤ 30
+  authors:
+  - D. B. Jaffe
+  id: https://doi.org/10.1016/S0012-365X(99)00135-1
+  type: paper
+  relationship: independently-proves
+  note: The publisher abstract reports the two binary [32,11,12] codes. We have used
+    the abstract for attribution only.
+- title: Minimum lengths for codes with given minimal primal and dual distance
+  authors:
+  - I. Bouyukliev
+  - E. Jacobsson
+  id: https://www.moi.math.bas.bg/oc2009/a4.pdf
+  type: paper
+  relationship: independently-proves
+  note: Page 23 gives the two parent classes, their enumerator and group orders, and
+    two length-31 classes. We prove the parent classification without a classification
+    table.
+- title: Weight distributions of cosets of two-error-correcting binary BCH codes,
+    extended or not
+  authors:
+  - P. Charpin
+  id: https://doi.org/10.1109/18.333859
+  type: paper
+  relationship: background
+  note: For the exponent-three parent, section III.C and Table V give the corresponding
+    coset counts and spectra. Our orbits concern actual complements in each of two
+    parents.
+- title: The permutation group of affine-invariant extended cyclic codes
+  authors:
+  - T. P. Berger
+  - P. Charpin
+  id: https://doi.org/10.1109/18.556607
+  type: paper
+  relationship: background
+  note: Proposition 5 at binary extension degree five implies the two parent groups
+    agree under the field labelling. We use six-position checks and finite permutation
+    actions.
+- title: Cyclic completely regular codes C₁,₅
+  authors:
+  - J. Rifà
+  - V. Zinoviev
+  id: https://doi.org/10.1007/s10623-026-01860-8
+  type: paper
+  relationship: background
+  note: Theorem 2.5 gives a related multiplier argument for inequivalence after parity
+    extension. Our comparison is on the duals at length 32.
+- title: The [32,10,12] TFCI code
+  authors:
+  - A. E. Brouwer
+  id: https://aeb.win.tue.nl/codes/tfci/tfci.pdf
+  type: paper
+  relationship: background
+  note: Deleting the final generator in the two arrays on page 3 gives examples matching
+    both complement orbits for the exponent-five parent. The TFCI code itself includes
+    the all-ones word.
+- title: On strongly walk regular graphs, triple sum sets and their codes
+  authors:
+  - M. Kiermaier
+  - S. Kurz
+  - P. Solé
+  - M. Stoll
+  - A. Wassermann
+  id: https://doi.org/10.1007/s10623-022-01118-z
+  type: paper
+  relationship: background
+  note: Table 3.1 and Appendix A of arXiv:2012.06160v3 give a full-support spectrum
+    and an example. The table gives a lower bound on the number of classes.
+- title: Divisible minimal codes
+  authors:
+  - V. Chubenko
+  - S. Kurz
+  id: https://arxiv.org/abs/2312.00885v3
+  type: paper
+  relationship: background
+  note: Page 10 gives representatives of both length-31 types obtained here on deleting
+    the zero position.
+- title: Bounds on the minimum distance of linear codes
+  authors:
+  - M. Grassl
+  id: https://www.codetables.de/
+  type: other
+  relationship: background
+  note: Known bounds for lengths 13, 19 and 32. The proof includes its own shortening
+    argument and attainment at length 19.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Codex developed the new length-32 arguments and Lean proofs,
+      computed witnesses, independently reviewed the mathematics and prepared the
+      comparison and documentation.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Historical assistance in the earlier project only. DeepSeek Flash
+      suggested an index-swap parity argument for the shared library. MiMo participated
+      in earlier checks. No answer from a model is a proof input.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex sessions checked the quantified statements, the projection
+    and pruning arguments, exhaustion, inequivalence, spectra and group orders. Independent
+    programs enumerated the compatible rows and all complements and compared published
+    examples. The project supervisor reviewed the proof and the verification evidence.
+    This is agent review. No human peer review is claimed.
+fidelity:
+  divergences: The ten-dimensional theorem assumes only the stated weight restriction.
+    It is not a classification of all [32,10,12] codes. The eleven-dimensional theorem
+    assumes only minimum distance at least 12. Coordinate equivalence permutes all
+    positions. Counts use subspaces rather than generating matrices. All finite data
+    used by the solution are checked in Lean. No literature classification is assumed.
+status:
+  notes: The twenty compared declarations form a single classification with its supporting
+    bounds. Their statements are in AllChallenge.lean. The solution includes a first-principles
+    proof of the two-parent classification and a separate calculation of the labelled
+    counts. The published examples and earlier classifications are credited without
+    a priority claim.
+related_formalizations:
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/44b33d1e9b5230174a4e00707aad2cefb03b4ff1/results/central-moments
+  relationship: builds-on
+  note: Dimension and divisibility obstructions for binary central weight sets. Reuses
+    CodeSpec, Moments, Universal and Cubic. That project gives a general obstruction
+    and applications. The present proof treats equality, classification and automorphisms
+    in length 32.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/e368355d573f711e98a7a564f0bb9a0509056634/results/central-moments
+  relationship: builds-on
+  note: Earlier version of the central weight obstructions. This is the earlier metadata
+    version of the same four input modules. It is not an additional proof of the four-class
+    result.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a5aa0a1e43f9f11ff7c0df18ec023b8891d8a46a
+  relationship: builds-on
+  note: Earlier fourth-moment library and central bounds. Contains the numerical upper
+    bound in length 32. The full equivalence criterion and exhaustion are outside
+    that result.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5d33504504a27df0b21a6fa13a81a6261f903bf/results/pair-moment
+  relationship: builds-on
+  note: A paired fourth moment identity and integer bounds for binary codes. The modules
+    CodeSpec, Moments and Universal are shared. We specialize the moment method and
+    analyze the equality case.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/07725e890628d3189b0e930a7cffec02674656d8
+  relationship: builds-on
+  note: A sharp dimension bound for binary codes of length 48 with weights 20, 24
+    and 28. Shares CodeSpec and Moments. No length-48 classification theorem is imported.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a66dafd2b0005ef0cb0522b60a2de4c78d5ffb5c/results/transfer
+  relationship: independent
+  note: Dimension transfer for complementary divisible binary codes. For n = 32, d
+    = 12 and q = 4 the earlier existence equivalence applies. We prove the extension
+    and complement properties directly and count all complements and their orbits
+    in each parent. No code is imported from the transfer project.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/blob/ca3007332d65a8ca0196421b19ac6a4f57dc2481/ComplementTransfer.lean
+  relationship: independent
+  note: Earlier source of the dimension transfer. The same ComplementTransfer.lean
+    as in the preceding project. It assumes the presence of the all-ones word and
+    divisibility on the parent side. Here those conditions also follow from distance
+    at dimension eleven.
+- id: https://github.com/cslib-community/cslib-frontier/blob/4ddd6bddd85bd2d68e9eca7b7c6779dd1e1fdb65/CslibFrontier/Foundations/Data/Code/Krawtchouk.lean
+  relationship: independent
+  note: Cslib Frontier binary Krawtchouk inequalities. Related general inequalities
+    with a different code interface. No source or proof is imported.
+- id: https://github.com/cslib-community/cslib-frontier/blob/4ddd6bddd85bd2d68e9eca7b7c6779dd1e1fdb65/CslibFrontier/Foundations/Data/Code/MacWilliams.lean
+  relationship: independent
+  note: Cslib Frontier binary MacWilliams identity. Independent background on weight
+    distributions. We count using unordered pairs and linear characters.

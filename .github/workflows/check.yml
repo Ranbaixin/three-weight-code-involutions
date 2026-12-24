@@ -1,0 +1,21 @@
+name: Four equivalence classes of extremal binary three-weight codes of length 32
+  preflight
+'on':
+  push:
+    branches:
+    - research/v55-preflight-all32
+permissions:
+  contents: read
+jobs:
+  mechanical:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@44e9b92236abf993fa0e97c7d01046bd661a8d61
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 44e9b92236abf993fa0e97c7d01046bd661a8d61
+      request_id: d20cc0ca1f4d
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"authorization_relationship": "I am a responsible author or maintainer",
+        "comparator_config_path": "results/all32/comparator.json", "project_path":
+        "results/all32"}'

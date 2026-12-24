@@ -1,0 +1,86 @@
+import Complete32
+open ThreeWeight.General ThreeWeight.General.Sharp32
+
+-- A mistaken count before quotienting by coordinate permutations.
+example (D : Space 32) (hd : ExtendedAllowed D) (hk : Module.finrank (ZMod 2) D = 11) :
+    Nat.card {E : Space 32 // IsComplement D E} = 1023 :=
+  (selfComplementary D hd hk).2.1
+
+-- The full-support orbit is the larger one.
+example (D : Space 32) (hd : ExtendedAllowed D) (hk : Module.finrank (ZMod 2) D = 11) :
+    Nat.card {E : Space 32 // IsComplement D E ∧ zeros E = 0} = 32 :=
+  (selfComplementary D hd hk).2.2.2
+
+-- The parent alone does not classify a complement.
+example (C E : Space 32) (hc : Allowed C) (kc : Module.finrank (ZMod 2) C = 10)
+    (he : Allowed E) (ke : Module.finrank (ZMod 2) E = 10) :
+    Equivalent C E ↔ Equivalent (extension C) (extension E) :=
+  equivalence_criterion C E hc kc he ke
+
+-- An incorrect number of coordinate-permutation classes at fixed length.
+example :
+    ∃ R : Fin 3 → Space 32,
+      (∀ i, Allowed (R i) ∧ Module.finrank (ZMod 2) (R i) = 10 ∧ zeros (R i) = i.val % 2) ∧
+      (∀ i j, Equivalent (R i) (R j) → i = j) ∧
+      ∀ C : Space 32, Allowed C → Module.finrank (ZMod 2) C = 10 →
+        ∃! i, Equivalent C (R i) :=
+  four_classes
+
+-- A shifted enumerator retaining 1024 words.
+example (C : Space 32) (hw : Allowed C) (hk : Module.finrank (ZMod 2) C = 10) :
+    Realizes C 0 246 527 250 ∨ Realizes C 1 309 527 187 :=
+  spectrum C hw hk
+
+-- Swap the orbit sizes inside the same parent.
+example (D : Space 32) (hd : ExtendedAllowed D)
+    (hk : Module.finrank (ZMod 2) D = 11) (C : Space 32) (hc : IsComplement D C) :
+    Nat.card {E : Space 32 // IsComplement D E ∧ Equivalent E C} =
+      if zeros C = 0 then 32 else 992 :=
+  class_size D hd hk C hc
+
+open ThreeWeight.General.Parent32
+
+-- The nine-row short witness refutes this stronger bound.
+example : ∀ C : Space 19, (∀ x : C, x ≠ 0 → 6 ≤ wt x.val) →
+    Module.finrank (ZMod 2) C ≤ 8 := short_optimal.1
+
+-- Reducing the distance assumption to eleven changes the statement.
+example : ∀ D : Space 32, (∀ x : D, x ≠ 0 → 11 ≤ wt x.val) →
+    Module.finrank (ZMod 2) D = 11 → ExtendedAllowed D := forced
+
+-- Confusing the three-weight maximum with the ordinary distance bound.
+example : ∀ D : Space 32, (∀ x : D, x ≠ 0 → 12 ≤ wt x.val) →
+    Module.finrank (ZMod 2) D ≤ 10 := optimal_parents.1
+
+open ThreeWeight.General.Group32
+
+-- A plausible proper subgroup order misses the coordinate translations.
+example (D : Space 32) (h : ∀ x : D, x ≠ 0 → 12 ≤ wt x.val)
+    (k : Module.finrank (ZMod 2) D = 11) : order D = 155 :=
+  parent_automorphisms D h k
+
+-- Swap the two stabilizer orders.
+example (C : Space 32) (h : Allowed C) (k : Module.finrank (ZMod 2) C = 10) :
+    order C = if zeros C = 0 then 155 else 5 := complement_automorphisms C h k
+
+-- Counting just one of the two parent orbits.
+example :
+    Nat.card {D : Space 32 // (∀ x : D, x ≠ 0 → 12 ≤ wt x.val) ∧
+      Module.finrank (ZMod 2) D = 11} * 4960 = 1 * Nat.factorial 32 := parent_count
+
+-- There are two classes in each stratum, not four in each stratum.
+example (z : Fin 2) :
+    Nat.card {C : Space 32 // Allowed C ∧ Module.finrank (ZMod 2) C = 10 ∧ zeros C = z.val} *
+      (if z.val = 0 then 5 else 155) = 4 * Nat.factorial 32 :=
+  complement_count z
+
+-- The identity permutation fixes D and cannot send any word of E outside E.
+example :
+    ∃ D E : Space 32,
+      (∀ x : D, x ≠ 0 → 12 ≤ wt x.val) ∧ Module.finrank (ZMod 2) D = 11 ∧
+      (∀ x : E, x ≠ 0 → 12 ≤ wt x.val) ∧ Module.finrank (ZMod 2) E = 11 ∧
+      ¬ Equivalent D E ∧
+      ∀ p : Equiv.Perm (Fin 32),
+        (∀ w : Fin 32 → ZMod 2, w ∈ D ↔ (fun i => w (p i)) ∈ D) ↔
+        (∃ w : Fin 32 → ZMod 2, w ∈ E ∧ (fun i => w (p i)) ∉ E) :=
+  same_group

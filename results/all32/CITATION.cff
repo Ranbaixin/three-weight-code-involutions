@@ -1,0 +1,101 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Four equivalence classes of extremal binary three-weight codes of length 32
+abstract: Binary linear codes of length 32 with all nonzero weights in {12,16,20}
+  have dimension at most ten. At dimension ten there are precisely four classes under
+  permutations of all 32 positions. The class of the extension by the all-ones word
+  and the number of zero positions together form a complete invariant. Each optimal
+  parent contains 1024 complements in two orbits of sizes 992 and 32. The solution
+  also classifies binary [32,11] codes of minimum distance at least twelve under that
+  hypothesis alone, proves optimality and determines automorphism orders and labelled
+  counts. It includes a general square bound with an equality criterion and a sharp
+  dimension bound of nine in length 19 at minimum distance at least six.
+version: 5.5.0-rc.e336632189
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+- binary linear codes
+- three-weight codes
+- automorphism groups
+- finite geometry
+references:
+- type: software
+  title: Dimension and divisibility obstructions for binary central weight sets
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/44b33d1e9b5230174a4e00707aad2cefb03b4ff1/results/central-moments
+  authors:
+  - family-names: Ranbaixin
+- type: software
+  title: A dimension transfer for complementary divisible binary codes
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a66dafd2b0005ef0cb0522b60a2de4c78d5ffb5c/results/transfer
+  authors:
+  - family-names: Ranbaixin
+- type: article
+  title: Optimal binary linear codes of length ≤ 30
+  url: https://doi.org/10.1016/S0012-365X(99)00135-1
+  authors:
+  - family-names: Jaffe
+    given-names: D. B.
+- type: article
+  title: Minimum lengths for codes with given minimal primal and dual distance
+  url: https://www.moi.math.bas.bg/oc2009/a4.pdf
+  authors:
+  - family-names: Bouyukliev
+    given-names: I.
+  - family-names: Jacobsson
+    given-names: E.
+- type: article
+  title: Weight distributions of cosets of two-error-correcting binary BCH codes,
+    extended or not
+  url: https://doi.org/10.1109/18.333859
+  authors:
+  - family-names: Charpin
+    given-names: P.
+- type: article
+  title: The permutation group of affine-invariant extended cyclic codes
+  url: https://doi.org/10.1109/18.556607
+  authors:
+  - family-names: Berger
+    given-names: T. P.
+  - family-names: Charpin
+    given-names: P.
+- type: article
+  title: Cyclic completely regular codes C₁,₅
+  url: https://doi.org/10.1007/s10623-026-01860-8
+  authors:
+  - family-names: Rifà
+    given-names: J.
+  - family-names: Zinoviev
+    given-names: V.
+- type: article
+  title: The [32,10,12] TFCI code
+  url: https://aeb.win.tue.nl/codes/tfci/tfci.pdf
+  authors:
+  - family-names: Brouwer
+    given-names: A. E.
+- type: article
+  title: On strongly walk regular graphs, triple sum sets and their codes
+  url: https://doi.org/10.1007/s10623-022-01118-z
+  authors:
+  - family-names: Kiermaier
+    given-names: M.
+  - family-names: Kurz
+    given-names: S.
+  - family-names: Solé
+    given-names: P.
+  - family-names: Stoll
+    given-names: M.
+  - family-names: Wassermann
+    given-names: A.
+- type: article
+  title: Divisible minimal codes
+  url: https://arxiv.org/abs/2312.00885v3
+  authors:
+  - family-names: Chubenko
+    given-names: V.
+  - family-names: Kurz
+    given-names: S.

@@ -1,0 +1,75 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "Binary linear codes of length 32 with all nonzero weights in {12,16,20} have dimension at most ten. At dimension ten there are precisely four classes under permutations of all 32 positions. The class of the extension by the all-ones word and the number of zero positions together form a complete invariant. Each optimal parent contains 1024 complements in two orbits of sizes 992 and 32. The solution also classifies binary [32,11] codes of minimum distance at least twelve under that hypothesis alone, proves optimality and determines automorphism orders and labelled counts. It includes a general square bound with an equality criterion and a sharp dimension bound of nine in length 19 at minimum distance at least six.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification",
+    "binary linear codes",
+    "three-weight codes",
+    "automorphism groups",
+    "finite geometry"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/44b33d1e9b5230174a4e00707aad2cefb03b4ff1/results/central-moments",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/a66dafd2b0005ef0cb0522b60a2de4c78d5ffb5c/results/transfer",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0012-365X(99)00135-1",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://www.moi.math.bas.bg/oc2009/a4.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.333859",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.556607",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10623-026-01860-8",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://aeb.win.tue.nl/codes/tfci/tfci.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10623-022-01118-z",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2312.00885v3",
+      "relation": "references",
+      "resource_type": "publication"
+    }
+  ],
+  "title": "Four equivalence classes of extremal binary three-weight codes of length 32",
+  "upload_type": "software",
+  "version": "5.5.0-rc.e336632189"
+}
