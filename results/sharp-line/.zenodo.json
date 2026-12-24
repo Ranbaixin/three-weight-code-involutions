@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "In a binary linear code of length 48 and dimension eight with all nonzero weights in {20,24,28}, at most four coordinate positions lie on one affine line in the dual. The count includes multiplicities, and four is attainable. The proof also excludes projective binary codes of length 43 and dimension seven with nonzero weights in the same set.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/bebc54f8fbc8b26e5ab3e537dbdce712a244a63e/results/plane-six",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Four coordinate positions on an affine line in a binary code of length 48",
+  "upload_type": "software",
+  "version": "5.5.0-rc.b1dbe5b7dd"
+}

@@ -1,0 +1,96 @@
+version: v0.4
+project:
+  name: Four coordinate positions on an affine line in a binary code of length 48
+  description: In a binary linear code of length 48 and dimension eight with all nonzero
+    weights in {20,24,28}, at most four coordinate positions lie on one affine line
+    in the dual. The count includes multiplicities, and four is attainable. The proof
+    also excludes projective binary codes of length 43 and dimension seven with nonzero
+    weights in the same set.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: Six coordinate positions on an affine plane in the dual of a binary code
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/bebc54f8fbc8b26e5ab3e537dbdce712a244a63e/results/plane-six
+  type: other
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Twelve modules are reused unchanged for the plane bound, its prerequisites
+    and a witness. The length-43 obstruction and the line theorem are proved here.
+- title: Prior Lean development for Six coordinate positions on an affine plane in
+    the dual of a binary code
+  type: other
+  relationship: adapts
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/6e2c84dce9f99568d4f141eb1df0441d2fa9ca23
+  authors:
+  - Ranbaixin
+  note: Original Lean development behind the plane theorem, used through the fixed
+    comparison package.
+- title: Optimal binary linear codes of dimension at most seven
+  id: https://www.sciencedirect.com/science/article/pii/S0012365X00001254
+  type: article
+  authors:
+  - Iliya Bouyukliev
+  - David B. Jaffe
+  relationship: background
+  note: Includes the classification at parameters [43,7,20]. No classification tables
+    are imported.
+- title: Optimum Subcodes of Self-Dual Codes and Their Optimum Distance Profiles
+  id: https://arxiv.org/abs/1203.1527v4
+  type: article
+  authors:
+  - Finley Freibert
+  - Jon-Lark Kim
+  relationship: independently-proves
+  note: The proof of Lemma 5.10 (p. 16) uses the classification to exclude a binary
+    [43,7,20] code with nonzero weights 20, 24 and 28. The Lean theorem noProjective43
+    assumes projectivity and proves this case independently of the classification.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex helped derive the direct proof, formalize the argument,
+      compare sources and prepare the checks.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Earlier project-level mathematical investigations and checks.
+      No model output is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Independent Codex checks of the mathematics and formal scope, with local
+    kernel replay. No claim of external peer review.
+fidelity:
+  divergences: The length-48 target allows repeated and zero columns, with no symmetry
+    condition. Two occupied coordinates specify the line by their common equality
+    kernel. The anchors may coincide. The separate length-43 target requires all labels
+    to be nonzero and distinct.
+status:
+  notes: Two compared theorems. The length-43 exclusion was already known from classification.
+    Its proof here uses elementary arguments internal to Lean. No classification of
+    the extremizers is asserted.
+related_formalizations:
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/bebc54f8fbc8b26e5ab3e537dbdce712a244a63e/results/plane-six
+  relationship: builds-on
+  note: Twelve modules are reused unchanged for the plane bound, its prerequisites
+    and a witness. The length-43 obstruction and the line theorem are proved here.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/6e2c84dce9f99568d4f141eb1df0441d2fa9ca23
+  relationship: builds-on
+  note: Original Lean development behind the plane theorem, used through the fixed
+    comparison package.
