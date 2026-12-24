@@ -1,0 +1,82 @@
+import ShortSolution
+
+open ThreeWeight.General ThreeWeight.General.Pad31 ThreeWeight.General.Distance31
+
+-- Each example intentionally changes a conclusion only.
+section
+variable (C : Space 31) (hd : far C) (hk : Module.finrank (ZMod 2) C = 10)
+include hd hk
+
+example (x : C) (hx : x ≠ 0) :
+    wt x.val = 12 ∨ wt x.val = 16 ∨ wt x.val = 22 :=
+  Base31.forced C hd hk x hx
+
+example : Module.finrank (ZMod 2) C ≤ 9 :=
+  Distance31.optimal.1 C hd
+
+example : countAt31 C 12 = 309 :=
+  (profile C hd hk).1
+
+example : ∃! D : Space 32, far D ∧ Module.finrank (ZMod 2) D = 12 ∧ pad C ≤ D :=
+  unique_extension C hd hk
+
+example : order31 C = 5 :=
+  (symmetry C hd hk).1
+
+example : Nat.card {D : Space 31 // Equivalent31 C D} * 156 = Nat.factorial 31 :=
+  Distance31.labelled_per_class C hd hk
+
+example : Nat.card {D : Space 31 // Equivalent31 C D ∧ Cyclic31 D} = 5 :=
+  CyclicMass.per_class C hd hk
+
+example : ∀ y : Word, ∃ x : C, wt (x.val + y) ≤ 10 :=
+  (radius hd hk).1
+
+example (y : Word) (hy : ∀ x : C, 11 ≤ wt (x.val + y)) : y ∈ C :=
+  (deepest_iff hd hk y).mp hy
+
+example (y : Word) (hy : ∀ x : C, 11 ≤ wt (x.val + y)) :
+    neighbours C y 11 = 155 :=
+  (outer_distances C hd hk y hy).1
+
+example : Nat.card {y : Word // ∀ x : C, 11 ≤ wt (x.val + y)} = 1023 :=
+  farthest_count hd hk
+
+example : BinaryDual.weightCount (BinaryDual.dual C) 5 = 187 :=
+  (BinaryDual.dual31 C hd hk).2.2
+
+example (T : Finset (Fin 31)) (ht : T.card = 2) :
+    (BinaryDual.blocksThrough C 5 T).card = 3 :=
+  BinaryDual.design31 C hd hk T ht
+
+example : ∀ y : Fin 31 → ZMod 2, ∃ x : BinaryDual.dual C, wt (x.val + y) ≤ 2 :=
+  (BinaryDual.radius31 C hd hk).1
+
+end
+
+example : Nat.card {C : Space 31 // far C ∧ Module.finrank (ZMod 2) C = 10} * 155 =
+    1 * Nat.factorial 31 :=
+  Distance31.labelled_count
+
+example : Nat.card {C : Space 31 // far C ∧ Module.finrank (ZMod 2) C = 10 ∧ Cyclic31 C} = 15 :=
+  CyclicMass.all_cyclic
+
+section
+variable (D : Space 32) (hd : far D) (hk : Module.finrank (ZMod 2) D = 11)
+include hd hk
+
+example : BinaryDual.weightCount (BinaryDual.dual D) 6 = 993 :=
+  (BinaryDual.dual32 D hd hk).2.2
+
+example (T : Finset (Fin 32)) (ht : T.card = 3) :
+    (BinaryDual.blocksThrough D 6 T).card = 5 :=
+  BinaryDual.design32 D hd hk T ht
+
+example : ∀ y : Fin 32 → ZMod 2, ∃ x : BinaryDual.dual D, wt (x.val + y) ≤ 3 :=
+  (BinaryDual.radius32 D hd hk).1
+
+example (y : Fin 32 → ZMod 2) (hy : ∀ x : BinaryDual.dual D, 4 ≤ wt (x.val + y)) :
+    BinaryDual.neighbours (BinaryDual.dual D) y 4 = 39 :=
+  (BinaryDual.radius32 D hd hk).2.2 y hy
+
+end
