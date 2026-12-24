@@ -1,0 +1,16 @@
+{
+  "challenge_module": "DistanceChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Distance42",
+  "theorem_names": [
+    "FlatGap.high_weight_four",
+    "FlatGap.four_attained",
+    "FlatGap.four_attained_six",
+    "FlatGap.rigidity",
+    "FlatGap.distance_spectrum"
+  ]
+}

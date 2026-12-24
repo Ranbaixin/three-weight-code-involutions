@@ -1,0 +1,166 @@
+version: v0.4
+project:
+  name: Weight 28 in binary codes of length 42 and minimum distance at least 20
+  description: Consider binary linear codes of length 42 and minimum distance at least
+    20. A word of weight at least 32 forces at most four words of weight 28, with
+    equality examples in dimensions five and six. In dimension six the possible counts
+    are zero through five and seven. A count of at least six forces full support and
+    exactly 49, 7 and 7 words of weights 20, 24 and 28. No divisibility, support,
+    projectivity or symmetry hypothesis is imposed.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: The extension spectrum of six-position planes in binary codes of length 48
+  type: other
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/bf874f1c308772527960d20506abfce3b35f74b4/results/flat-extensions
+  note: The first ten Lean modules give the restricted spectra, constructions and
+    counting tools. Here the weight restrictions are derived when the count is at
+    least six.
+- title: Eight positions on an affine three-flat in the dual of a binary code
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/b9b6c9c6473792d1aa0aed3033596529a3e8e993/results/affine-eight
+  authors:
+  - Ranbaixin
+  relationship: background
+  note: Earlier matrix used in the inherited length 48 witnesses. No classification
+    is assumed.
+- title: Six coordinate positions on an affine plane in the dual of a binary code
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/bebc54f8fbc8b26e5ab3e537dbdce712a244a63e/results/plane-six
+  authors:
+  - Ranbaixin
+  relationship: background
+  note: Explains the choice of plane mass. That extremal bound is not assumed.
+- title: Compatible optimal flags of two binary codes at length 48
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/5a26bf18f66075e6efeeed538b67d2afe33152e6/results/flag-hierarchy
+  authors:
+  - Ranbaixin
+  relationship: background
+  note: Earlier flag results provide context for the quotient construction.
+- title: Sharp column collision and central weight bounds at length 48
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/3934af210549baf2634fa865643a2f10c584e88f/results/p4
+  authors:
+  - Ranbaixin
+  relationship: background
+  note: Earlier collision and central weight bounds in length 48.
+- title: Earlier Lean source for the full-support generator
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/1e3e96fdd80dfd161d61ff130e292514090de7be
+  authors:
+  - Ranbaixin
+  relationship: background
+  note: Earlier formal verification of the example used in the three-flat result.
+- title: Computer classification of linear codes
+  type: paper
+  id: https://arxiv.org/abs/2002.07826
+  authors: &id001
+  - Iliya Bouyukliev
+  - Stefka Bouyuklieva
+  - Sascha Kurz
+  relationship: background
+  note: The length 21 class table is relevant through the message multiplicity transform.
+- title: Database with linear codes
+  type: other
+  id: https://zenodo.org/records/3957236
+  authors: *id001
+  relationship: background
+  note: Independent numerical comparison only. No data or classification results are
+    required for the proof.
+- title: On the Binary Projective Codes with Dimension 6
+  type: paper
+  id: https://www.moi.math.bas.bg/~iliya/q2_d6.pdf
+  authors:
+  - Iliya Bouyukliev
+  relationship: background
+  note: Appendix 2 includes the projective case t=0 of the length 42 problem.
+- title: Codes and Projective Multisets
+  type: paper
+  id: https://www.combinatorics.org/ojs/index.php/eljc/article/view/v5i1r37
+  authors:
+  - S. Dodunekov
+  - J. Simonis
+  relationship: background
+  note: Section 5 gives the general dual transform used to compare smaller codes.
+- title: The [46,9,20]2 code is unique
+  type: paper
+  id: https://arxiv.org/abs/1906.02621
+  authors:
+  - Sascha Kurz
+  relationship: background
+  note: Table 1 gives counts for restricted weights. Proposition 2.4 recalls a divisibility
+    criterion that can also shorten some exclusions.
+- title: Bounds on the minimum distance of locally recoverable codes
+  type: paper
+  id: https://arxiv.org/abs/2401.00418
+  authors:
+  - Sascha Kurz
+  relationship: background
+  note: Table 2 in Section 5 reports 35 classes for the binary [42,6,20] parameters
+    and groups them by locality. We do not require the list.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivations, formal verification and reproducible
+      finite certificates.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Historical exploration and checks across the project. No external
+      answer is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex sessions examined the message model, the heavy word proof
+    and the equality examples. The principal checked formal evidence, prior work and
+    the scope of the statement. Finite recalculation is supplementary. No human peer
+    review is claimed.
+fidelity:
+  divergences: Linear forms encode the columns. The minimum weight bound gives injectivity.
+    Cardinality 64 expresses dimension six. The count is of words, not quotient classes.
+    Neither a list of equivalence classes nor a lifting theorem is a root.
+status:
+  notes: Five roots in one project, including two explicit sharpness witnesses. No
+    external table is part of the proof.
+related_formalizations:
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/bf874f1c308772527960d20506abfce3b35f74b4/results/flat-extensions
+  relationship: builds-on
+  note: The first ten Lean modules give the restricted spectra, constructions and
+    counting tools. Here the weight restrictions are derived when the count is at
+    least six.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/b9b6c9c6473792d1aa0aed3033596529a3e8e993/results/affine-eight
+  relationship: builds-on
+  note: Earlier matrix used in the inherited length 48 witnesses. No classification
+    is assumed.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/bebc54f8fbc8b26e5ab3e537dbdce712a244a63e/results/plane-six
+  relationship: builds-on
+  note: Explains the choice of plane mass. That extremal bound is not assumed.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/5a26bf18f66075e6efeeed538b67d2afe33152e6/results/flag-hierarchy
+  relationship: builds-on
+  note: Earlier flag results provide context for the quotient construction.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/3934af210549baf2634fa865643a2f10c584e88f/results/p4
+  relationship: builds-on
+  note: Earlier collision and central weight bounds in length 48.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/1e3e96fdd80dfd161d61ff130e292514090de7be
+  relationship: builds-on
+  note: Earlier formal verification of the example used in the three-flat result.

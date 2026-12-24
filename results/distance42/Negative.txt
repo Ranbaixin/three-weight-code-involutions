@@ -1,0 +1,33 @@
+import Distance42
+open FlatMoments
+open scoped Classical
+set_option pp.fullNames true
+
+example {V : Type} [AddCommGroup V] [Module (ZMod 2) V] [Fintype V]
+    (i : Fin 42 → (V →ₗ[ZMod 2] ZMod 2))
+    (hw : ∀ x, x ≠ 0 → 20 ≤ weight i x) (u : V) (hu : 32 ≤ weight i u) :
+    count i 28 ≤ 3 :=
+  FlatGap.high_weight_four i hw u hu
+
+example :
+    ∃ i : Fin 42 → ((Fin 5 → ZMod 2) →ₗ[ZMod 2] ZMod 2),
+      (∀ x, x ≠ 0 → 20 ≤ weight i x) ∧ (∃ u, weight i u = 32) ∧ count i 28 = 5 :=
+  FlatGap.four_attained
+
+example :
+    ∃ i : Fin 42 → ((Fin 6 → ZMod 2) →ₗ[ZMod 2] ZMod 2),
+      (∀ x, x ≠ 0 → 20 ≤ weight i x) ∧ (∃ u, weight i u = 32) ∧ count i 28 = 5 :=
+  FlatGap.four_attained_six
+
+example {V : Type} [AddCommGroup V] [Module (ZMod 2) V] [Fintype V]
+    (i : Fin 42 → (V →ₗ[ZMod 2] ZMod 2))
+    (hd : Fintype.card V = 64) (hw : ∀ x, x ≠ 0 → 20 ≤ weight i x)
+    (ht : 6 ≤ count i 28) :
+    (∀ j, i j ≠ 0) ∧ count i 20 = 50 ∧ count i 24 = 7 ∧ count i 28 = 7 ∧
+    (∀ x, x ≠ 0 → weight i x = 20 ∨ weight i x = 24 ∨ weight i x = 28) :=
+  FlatGap.rigidity i hd hw ht
+
+example (t : ℕ) :
+    (∃ i : Fin 42 → ((Fin 6 → ZMod 2) →ₗ[ZMod 2] ZMod 2),
+      (∀ x, x ≠ 0 → 20 ≤ weight i x) ∧ count i 28 = t) ↔ t ≤ 5 ∨ t = 6 :=
+  FlatGap.distance_spectrum t

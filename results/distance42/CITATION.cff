@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Weight 28 in binary codes of length 42 and minimum distance at least 20
+abstract: Consider binary linear codes of length 42 and minimum distance at least
+  20. A word of weight at least 32 forces at most four words of weight 28, with equality
+  examples in dimensions five and six. In dimension six the possible counts are zero
+  through five and seven. A count of at least six forces full support and exactly
+  49, 7 and 7 words of weights 20, 24 and 28. No divisibility, support, projectivity
+  or symmetry hypothesis is imposed.
+version: 5.5.0-rc.36562f8bc1
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: The extension spectrum of six-position planes in binary codes of length 48
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/bf874f1c308772527960d20506abfce3b35f74b4/results/flat-extensions
+  authors:
+  - family-names: Ranbaixin
