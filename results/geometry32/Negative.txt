@@ -1,0 +1,104 @@
+import GeometrySolution
+
+open ThreeWeight.Geometry Relation
+open scoped Classical
+
+-- Each example deliberately changes one target.
+
+example :
+    ∃ D : Code, Across D D :=
+  inhabited_graph
+
+example (D E : Code) (d : Optimal D) :
+    Within D E ↔
+      ∃ i j : Fin 32, i = j ∧ Carries D E (Equiv.swap i j) :=
+  swap_criterion D E d
+
+example (D E : Code) (d : Optimal D) :
+    ReflTransGen Within D E ↔ ¬Equivalent D E :=
+  within_components D E d
+
+example (D E : Code) (d : Optimal D) (e : Optimal E) :
+    ReflTransGen Within D E :=
+  connected D E d e
+
+example :
+    ∃ f : Code → Bool, ∀ D E, Adj D E → f D = f E :=
+  bipartite
+
+example (D : Code) (d : Optimal D) :
+    ∃ p : Perm, ∀ w : W, w ∈ Core D ↔ (fun i => w (p i)) ∉ flat :=
+  core_chart D d
+
+example (D : Code) (d : Optimal D) :
+    Nat.card (Core D) = 32 :=
+  core_size D d
+
+example (D : Code) (d : Optimal D) (w : W) (h : w ∈ Core D)
+    (z : w ≠ 0) (o : w ≠ ones) :
+    wt w = 12 :=
+  core_weight D d w h z o
+
+example (D E : Code) (d : Optimal D) (e : Optimal E) :
+    Part D E ↔ Core D ≠ Core E :=
+  component_core D E d e
+
+example (D E : Code) (h : Within D E) :
+    Nat.card (Core D ∩ Core E : Set W) = 64 :=
+  core_within D E h
+
+example (D : Code) (d : Optimal D) :
+    Nat.card {E : Code // Part D E} = 64512 :=
+  part_count D d
+
+example (D E U V : Code) (a : Across D E) (b : Across U V) :
+    ∃ f : Equiv.Perm Code, f D = U ∧ f E ≠ V ∧ Symmetry f :=
+  arcs D E U V a b
+
+example (D E : Code) (d : Optimal D) (g : Part D E) :
+    ∃ n ≤ 6, Walk n D E :=
+  diameter_bound D E d g
+
+example (D : Code) (d : Optimal D) :
+    ∃! E, Shell 6 D E :=
+  opposite_vertex D d
+
+example (D E : Code) (d : Optimal D) (e : Optimal E) :
+    Shell 7 D E ↔ E ≠ D ∧ groupOf D ≠ groupOf E :=
+  opposite_iff D E d e
+
+example (D E : Code) (d : Optimal D) (h : Shell 7 D E) :
+    Optimal E ∧ Equivalent D E :=
+  opposite_across D E d h
+
+example (D E : Code) (d : Optimal D) (h : Shell 7 D E) :
+    ((D ⊓ E : Code) : Set W) ≠ Core D :=
+  meet_far D E d h
+
+example (D E U V : Code) (a : Across D E)
+    (u : Shell 7 D U) (v : Shell 7 E V) :
+    Module.finrank (ZMod 2) (U ⊓ V : Code) = 7 ∧ Shell 1 U V :=
+  reverse_edge D E U V a u v
+
+example (D : Code) (d : Optimal D) :
+    Nat.card {f : Equiv.Perm Code // Supported D f} = 9999360 :=
+  symmetry_count D d
+
+example (D : Code) (d : Optimal D) (f : Equiv.Perm Code) (s : Symmetry f) :
+    Equivalent D (f D) ↔ ∃ p : Perm, ∀ C, Part D C → Carries C D p :=
+  coordinate_iff D d f s
+
+example (D : Code) (d : Optimal D) :
+    level 0 D = 1 ∧ level 1 D = 31 ∧ level 2 D = 620 ∧ level 3 D = 8215 ∧
+      level 4 D = 46221 ∧ level 5 D = 56266 ∧ level 6 D = 17670 ∧ level 7 D = 1 :=
+  distance_profile D d
+
+example (D : Code) (d : Optimal D) :
+    Nat.card {E : Code // Shell 2 D E ∧ overlap D E = 1} = 311 ∧
+    Nat.card {E : Code // Shell 2 D E ∧ overlap D E = 2} = 310 ∧
+    ∀ E, Shell 2 D E → overlap D E = 1 ∨ overlap D E = 2 :=
+  second_split D d
+
+example (D : Code) (d : Optimal D) :
+    ∃ m : ℕ, ∀ E, Shell 2 D E → overlap D E = m :=
+  unequal_intersections D d

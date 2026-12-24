@@ -1,0 +1,116 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Intersections, antipodes and graph symmetries of binary codes of length 32
+abstract: Use labelled binary linear codes of length 32, dimension eleven and minimum
+  distance at least twelve as vertices. Join two when they meet in dimension ten.
+  The graph is connected and bipartite. On retaining only edges between inequivalent
+  codes, each component is determined by an intrinsic affine space and has 129024
+  vertices. We prove its distance distribution, characterize the unique vertex at
+  distance seven by the coordinate group and determine the full group of graph symmetries
+  of the component.
+version: 5.5.0-rc.3c10d478ce
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+- graph automorphisms
+- distance distribution
+references:
+- type: software
+  title: Extendible binary codes of length 32, their covering layers and their parents
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/3eb5be06fd4e2ea81170b77931e94f198c2d52e2/results/layers32
+  authors:
+  - family-names: Ranbaixin
+- type: article
+  title: Optimal binary linear codes of length ≤ 30
+  url: https://doi.org/10.1016/S0012-365X(99)00135-1
+  authors:
+  - family-names: Jaffe
+    given-names: D. B.
+- type: article
+  title: Minimum lengths for codes with given minimal primal and dual distance
+  url: https://www.moi.math.bas.bg/oc2009/a4.pdf
+  authors:
+  - family-names: Bouyukliev
+    given-names: I.
+  - family-names: Jacobsson
+    given-names: E.
+- type: article
+  title: Optimal Subcodes of Self-Dual Codes and Their Optimum Distance Profiles
+  url: https://arxiv.org/abs/1203.1527v4
+  authors:
+  - family-names: Freibert
+    given-names: F.
+  - family-names: Kim
+    given-names: J.-L.
+- type: article
+  title: Optimal Subcodes of Second Order Reed-Muller Codes and Maximal Linear Spaces
+    of Bivectors of Maximal Rank
+  url: https://doi.org/10.1023/A:1008343829143
+  authors:
+  - family-names: Maks
+    given-names: J.
+  - family-names: Simonis
+    given-names: J.
+- type: article
+  title: The classification of flats in PG(9,2) which are external to the Grassmannian
+    G1,4,2
+  url: https://doi.org/10.1007/s10623-004-4855-6
+  authors:
+  - family-names: Shaw
+    given-names: R.
+  - family-names: Maks
+    given-names: J. G.
+  - family-names: Gordon
+    given-names: N. A.
+- type: article
+  title: Classification of partial spreads in PG(4, 2)
+  url: https://webspace.maths.qmul.ac.uk/l.h.soicher/partialspreads/PG42new.pdf
+  authors:
+  - family-names: Gordon
+    given-names: N. A.
+  - family-names: Shaw
+    given-names: R.
+  - family-names: Soicher
+    given-names: L. H.
+- type: article
+  title: The permutation group of affine-invariant extended cyclic codes
+  url: https://doi.org/10.1109/18.556607
+  authors:
+  - family-names: Berger
+    given-names: T. P.
+  - family-names: Charpin
+    given-names: P.
+- type: article
+  title: Infinite families of 2-designs and 3-designs from linear codes
+  url: https://arxiv.org/abs/1607.04813v1
+  authors:
+  - family-names: Ding
+    given-names: C.
+  - family-names: Li
+    given-names: C.
+- type: article
+  title: Weight distributions of cosets of two-error-correcting binary BCH codes,
+    extended or not
+  url: https://doi.org/10.1109/18.333859
+  authors:
+  - family-names: Charpin
+    given-names: P.
+- type: article
+  title: Cyclic completely regular codes C₁,₅
+  url: https://doi.org/10.1007/s10623-026-01860-8
+  authors:
+  - family-names: Rifà
+    given-names: J.
+  - family-names: Zinoviev
+    given-names: V.
+- type: article
+  title: The [32,10,12] TFCI code
+  url: https://aeb.win.tue.nl/codes/tfci/tfci.pdf
+  authors:
+  - family-names: Brouwer
+    given-names: A. E.

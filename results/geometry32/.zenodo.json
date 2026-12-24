@@ -1,0 +1,83 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "Use labelled binary linear codes of length 32, dimension eleven and minimum distance at least twelve as vertices. Join two when they meet in dimension ten. The graph is connected and bipartite. On retaining only edges between inequivalent codes, each component is determined by an intrinsic affine space and has 129024 vertices. We prove its distance distribution, characterize the unique vertex at distance seven by the coordinate group and determine the full group of graph symmetries of the component.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification",
+    "graph automorphisms",
+    "distance distribution"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/3eb5be06fd4e2ea81170b77931e94f198c2d52e2/results/layers32",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0012-365X(99)00135-1",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://www.moi.math.bas.bg/oc2009/a4.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1203.1527v4",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1023/A:1008343829143",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10623-004-4855-6",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://webspace.maths.qmul.ac.uk/l.h.soicher/partialspreads/PG42new.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.556607",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1607.04813v1",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.333859",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10623-026-01860-8",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://aeb.win.tue.nl/codes/tfci/tfci.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    }
+  ],
+  "title": "Intersections, antipodes and graph symmetries of binary codes of length 32",
+  "upload_type": "software",
+  "version": "5.5.0-rc.3c10d478ce"
+}

@@ -1,0 +1,34 @@
+{
+  "challenge_module": "GeometryChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "GeometrySolution",
+  "theorem_names": [
+    "ThreeWeight.Geometry.inhabited_graph",
+    "ThreeWeight.Geometry.swap_criterion",
+    "ThreeWeight.Geometry.within_components",
+    "ThreeWeight.Geometry.connected",
+    "ThreeWeight.Geometry.bipartite",
+    "ThreeWeight.Geometry.core_chart",
+    "ThreeWeight.Geometry.core_size",
+    "ThreeWeight.Geometry.core_weight",
+    "ThreeWeight.Geometry.component_core",
+    "ThreeWeight.Geometry.core_within",
+    "ThreeWeight.Geometry.part_count",
+    "ThreeWeight.Geometry.arcs",
+    "ThreeWeight.Geometry.diameter_bound",
+    "ThreeWeight.Geometry.opposite_vertex",
+    "ThreeWeight.Geometry.opposite_iff",
+    "ThreeWeight.Geometry.opposite_across",
+    "ThreeWeight.Geometry.meet_far",
+    "ThreeWeight.Geometry.reverse_edge",
+    "ThreeWeight.Geometry.symmetry_count",
+    "ThreeWeight.Geometry.coordinate_iff",
+    "ThreeWeight.Geometry.distance_profile",
+    "ThreeWeight.Geometry.second_split",
+    "ThreeWeight.Geometry.unequal_intersections"
+  ]
+}
