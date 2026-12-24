@@ -1,0 +1,100 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "Every binary linear code of length 32, dimension ten and minimum distance at least twelve has covering radius at most twelve. Equality holds exactly when the code lies in an eleven-dimensional code of the same minimum distance on the same positions. There are nine permutation classes at equality, distinguished by the numbers of four-sets meeting every support of weight twenty. We count the parents, determine their distance layers and exhibit two codes with the same weight enumerator but different extendibility.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification",
+    "binary linear codes",
+    "covering radius",
+    "block designs",
+    "code equivalence"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5b03fa2e36fa4416cd42e3bd2340ebb8b403c24/results/all32",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1607.04813v1",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://neilsloane.com/doc/Me120.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://www.moi.math.bas.bg/~tsonka/nutable.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1203.1527v4",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.4236/am.2023.1410040",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10623-004-4855-6",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0012-365X(99)00135-1",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://www.moi.math.bas.bg/oc2009/a4.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.333859",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.556607",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10623-026-01860-8",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://aeb.win.tue.nl/codes/tfci/tfci.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10623-022-01118-z",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2312.00885v3",
+      "relation": "references",
+      "resource_type": "publication"
+    }
+  ],
+  "title": "Extendible binary codes of length 32, their covering layers and their parents",
+  "upload_type": "software",
+  "version": "5.5.0-rc.016373c75f"
+}

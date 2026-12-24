@@ -1,0 +1,41 @@
+{
+  "challenge_module": "LayersChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "LayersSolution",
+  "theorem_names": [
+    "ThreeWeight.Layers.Design32.point_design",
+    "ThreeWeight.Layers.Design32.pair_design",
+    "ThreeWeight.Layers.Design32.triple_design",
+    "ThreeWeight.Layers.Design32.intersection_numbers",
+    "ThreeWeight.Layers.Design32.split12_count",
+    "ThreeWeight.Layers.Design32.split16_count",
+    "ThreeWeight.Layers.Design32.split20_count",
+    "ThreeWeight.Layers.Design32.span_minimum",
+    "ThreeWeight.Layers.Mass32.nearest_counts",
+    "ThreeWeight.Layers.Odd32.all_odd",
+    "ThreeWeight.Layers.Deep32.distribution",
+    "ThreeWeight.Layers.Deep32.quotient_counts",
+    "ThreeWeight.Layers.Deep32.deepest",
+    "ThreeWeight.Layers.Deep32.deepest_count",
+    "ThreeWeight.Layers.Hit32.joint_count",
+    "ThreeWeight.Layers.Hit32.complete",
+    "ThreeWeight.Layers.Hit32.spectrum",
+    "ThreeWeight.Layers.Hit32.zero_criterion",
+    "ThreeWeight.Layers.Hyper32.all_hyperplanes",
+    "ThreeWeight.Layers.Hyper32.cover_bound",
+    "ThreeWeight.Layers.Hyper32.extendible",
+    "ThreeWeight.Layers.Hyper32.no_constant",
+    "ThreeWeight.Layers.Hyper32.one_or_two",
+    "ThreeWeight.Layers.Hyper32.five_classes",
+    "ThreeWeight.Layers.Hyper32.nine_classes",
+    "ThreeWeight.Layers.Hyper32.classification",
+    "ThreeWeight.Layers.Hyper32.catalogue",
+    "ThreeWeight.Layers.Hyper32.labelled",
+    "ThreeWeight.Layers.Hyper32.boundary",
+    "ThreeWeight.Layers.Peer32.degrees"
+  ]
+}
