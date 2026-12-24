@@ -1,0 +1,81 @@
+{
+  "axioms": {
+    "ThreeWeight.General.cubic_divisibility": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThreeWeight.General.dimension_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThreeWeight.General.length32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThreeWeight.General.length40": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThreeWeight.General.length96": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThreeWeight.General.ruledOut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "con_ron_declarations": 13312,
+  "external_status": "Local evidence only",
+  "kernels": [
+    "Lean",
+    "con-ron --verified",
+    "NanoDa"
+  ],
+  "leanchecker": "passed",
+  "mechanical_evidence_sha256": {
+    "axioms.log": "c79bac3f077f1e4d7335dcbf7f2abdc9d9d3f63d24f1f33a12ff0b9805466a8d",
+    "check.log": "af4eda48cc41dbb7fcfe4109e450d5c5283b043355fabf1cd4fc10e1930cc7c5",
+    "negative.log": "0aed7ed109c64d0bbb9b4c0ee19056a5c5cb39e15c617f831ef6572506c4a616",
+    "wrapper.log": "90067dbdf723227676665586a1df07adc07b0392c004e8d26b6364a99abc87fb"
+  },
+  "modules": [
+    "CodeSpec",
+    "Moments",
+    "Universal",
+    "Cubic",
+    "Vacuity",
+    "CentralSolution"
+  ],
+  "negative": "Replace the rank bound ten at length 32 by nine.",
+  "negative_result": "rejected for type mismatch",
+  "proof_inputs": {
+    "CentralChallenge.lean": "83d237d5865905fb60a5242b98c70b62f0dc66f6e6516f5eb5027767444b710e",
+    "CentralSolution.lean": "822dccb787cdf8f5aba1b83b5d9b41f8b18f1472d2a548dc9de6f29ee46135ae",
+    "CodeSpec.lean": "981148ebba2e3d541c961e3a9c316819fdb213d4e72573646add67e3c766777b",
+    "Cubic.lean": "f460a2839faa0e88654bf58ac1f9b3e437a5c4c7cb53fb19072bd41a4d01dcb4",
+    "Moments.lean": "a68ba4cbedf15e1296b09f955725202f30e4fa67e724bb9eb3559d5eab6f9fd7",
+    "Universal.lean": "0a74d898fe77bd291a9e1c33dc76da86ea0b7ddbb7e7d39b462405289e777e1a",
+    "Vacuity.lean": "57c3f59181d19906ba50cd2d363ae9158231016198ccbe4e0584dc61d7716774",
+    "comparator.json": "2c5f1df0581c15b8587f238bc9fe3468b3b9b3e18f41e50bc5bb250e75d99276",
+    "lake-manifest.json": "3f4f14c8438ea1d3b0a67cbe9e0b031eb0a6694874cbdef97e4bd780757a5b4d",
+    "lakefile.toml": "c49443d188532a451d3710fc23134f61d8ef86d1fc846f64202f349f488de23f",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "receipt_sha256": "a6c0665a0e0155c5a97028d2d61ebc35153e9cc567a59d2e43fc9267fe950a13",
+  "reuse": "new comparison project",
+  "roots": [
+    "ThreeWeight.General.dimension_obstruction",
+    "ThreeWeight.General.cubic_divisibility",
+    "ThreeWeight.General.length32",
+    "ThreeWeight.General.length40",
+    "ThreeWeight.General.length96",
+    "ThreeWeight.General.ruledOut"
+  ]
+}
