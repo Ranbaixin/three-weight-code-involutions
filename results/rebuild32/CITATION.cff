@@ -1,0 +1,130 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Reconstructing binary codes of length 32 from their minimum supports
+abstract: For binary linear codes of length 32, dimension ten and minimum distance
+  at least twelve, assume some position is missed by every word of weight twelve.
+  The twenty code types yield nineteen support systems on all 32 positions. Exactly
+  one admits two inequivalent codes. A single four-point count distinguishes all nineteen.
+  We determine labelled reconstruction numbers, stabilizers and deepest cosets of
+  the span of the minimum words. A character identity gives a recognition test and
+  its sharp boundaries.
+version: 5.5.0-rc.b4e378d6ae
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+- reconstruction
+- minimum supports
+- covering radius
+references:
+- type: software
+  title: A missing position in the minimum supports of binary codes of length 32
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a698599030e59dee7168becbcb9f56ae8c2a66da/results/missed32
+  authors: &id001
+  - family-names: Ranbaixin
+- type: software
+  title: Intersections, antipodes and graph symmetries of binary codes of length 32
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/71a6fc80472392de89286a99d0f87ee7c3a3ab7a/results/geometry32
+  authors: *id001
+- type: article
+  title: Classification of Optimal Binary Self-Orthogonal Codes
+  url: https://combinatorialpress.com/article/jcmcc/Volume%20059/vol-059-paper%203.pdf
+  authors:
+  - family-names: Bouyukliev
+    given-names: I.
+  - family-names: Bouyuklieva
+    given-names: S.
+  - family-names: Gulliver
+    given-names: T. A.
+  - family-names: Östergård
+    given-names: P. R. J.
+- type: article
+  title: Minimum lengths for codes with given minimal primal and dual distance
+  url: https://www.moi.math.bas.bg/oc2009/a4.pdf
+  authors:
+  - family-names: Bouyukliev
+    given-names: I.
+  - family-names: Jacobsson
+    given-names: E.
+- type: article
+  title: The Covering Radius of Cyclic Codes of Length up to 31
+  url: https://neilsloane.com/doc/Me120.pdf
+  authors:
+  - family-names: Downie
+    given-names: D. E.
+  - family-names: Sloane
+    given-names: N. J. A.
+- type: article
+  title: Automorphism groups of cyclic codes
+  url: https://doi.org/10.1007/s10801-009-0179-y
+  authors:
+  - family-names: Bienert
+    given-names: R.
+  - family-names: Klopsch
+    given-names: B.
+- type: article
+  title: Divisible minimal codes
+  url: https://arxiv.org/abs/2312.00885v3
+  authors:
+  - family-names: Chubenko
+    given-names: V.
+  - family-names: Kurz
+    given-names: S.
+- type: article
+  title: Optimal Subcodes of Self-Dual Codes and Their Optimum Distance Profiles
+  url: https://arxiv.org/abs/1203.1527v4
+  authors:
+  - family-names: Freibert
+    given-names: F.
+  - family-names: Kim
+    given-names: J.-L.
+- type: article
+  title: New Extremal Ternary Self-Dual Codes
+  url: https://ajc.maths.uq.edu.au/download/17/ocr-ajc-v17-p133.pdf
+  authors:
+  - family-names: Harada
+    given-names: M.
+- type: article
+  title: Shortened Linear Codes From APN and PN Functions
+  url: https://doi.org/10.1109/TIT.2022.3145519
+  authors:
+  - family-names: Xiang
+    given-names: C.
+  - family-names: Tang
+    given-names: C.
+  - family-names: Ding
+    given-names: C.
+- type: article
+  title: Optimal Linear Codes and Their Hulls
+  url: https://doi.org/10.3390/math13152491
+  authors:
+  - family-names: Bouyuklieva
+    given-names: S.
+  - family-names: Dzhumalieva-Stoeva
+    given-names: M.
+- type: article
+  title: Reconstructing Extended Perfect Binary One-Error-Correcting Codes from Their
+    Minimum Distance Graphs
+  url: https://arxiv.org/abs/0810.5633
+  authors:
+  - family-names: Mogilnykh
+    given-names: I. Yu.
+  - family-names: Östergård
+    given-names: P. R. J.
+  - family-names: Pottonen
+    given-names: O.
+  - family-names: Solov'eva
+    given-names: F. I.
+- type: data
+  title: Optimal linear codes and their hulls
+  authors:
+  - family-names: Bouyuklieva
+    given-names: Stefka
+  - family-names: Dzhumalieva-Stoeva
+    given-names: Mariya
+  year: 2025
+  url: https://doi.org/10.5281/zenodo.15771416

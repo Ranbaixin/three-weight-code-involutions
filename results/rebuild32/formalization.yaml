@@ -1,0 +1,234 @@
+version: v0.4
+project:
+  name: Reconstructing binary codes of length 32 from their minimum supports
+  description: For binary linear codes of length 32, dimension ten and minimum distance
+    at least twelve, assume some position is missed by every word of weight twelve.
+    The twenty code types yield nineteen support systems on all 32 positions. Exactly
+    one admits two inequivalent codes. A single four-point count distinguishes all
+    nineteen. We determine labelled reconstruction numbers, stabilizers and deepest
+    cosets of the span of the minimum words. A character identity gives a recognition
+    test and its sharp boundaries.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 94B65
+sources:
+- title: Classification of Optimal Binary Self-Orthogonal Codes
+  authors:
+  - I. Bouyukliev
+  - S. Bouyuklieva
+  - T. A. Gulliver
+  - P. R. J. Östergård
+  id: https://combinatorialpress.com/article/jcmcc/Volume%20059/vol-059-paper%203.pdf
+  type: paper
+  relationship: independently-proves
+  note: Section 19 reports double evenness in length 31. Table 2 includes the two
+    self-orthogonal classes. Here the weight restriction is deduced from distance
+    before applying any classification.
+- title: Minimum lengths for codes with given minimal primal and dual distance
+  authors:
+  - I. Bouyukliev
+  - E. Jacobsson
+  id: https://www.moi.math.bas.bg/oc2009/a4.pdf
+  type: paper
+  relationship: independently-proves
+  note: Page 23 lists both length-31 base types and both dimension-eleven parents.
+    The formal dependency contains the classifications used here.
+- title: The Covering Radius of Cyclic Codes of Length up to 31
+  authors:
+  - D. E. Downie
+  - N. J. A. Sloane
+  id: https://neilsloane.com/doc/Me120.pdf
+  type: paper
+  relationship: independently-proves
+  note: Table I includes the two cyclic length-31 base codes of radius eleven. We
+    also count deepest cosets for the spans of the minimum supports.
+- title: Automorphism groups of cyclic codes
+  authors:
+  - R. Bienert
+  - B. Klopsch
+  id: https://doi.org/10.1007/s10801-009-0179-y
+  type: paper
+  relationship: background
+  note: Table 2 relates to the coordinate groups of the base codes. The present stabilizers
+    act on the 32-point support systems.
+- title: Divisible minimal codes
+  authors:
+  - V. Chubenko
+  - S. Kurz
+  id: https://arxiv.org/abs/2312.00885v3
+  type: paper
+  relationship: background
+  note: Page 10 lists representatives for the two bases, their frequencies and their
+    common automorphism order.
+- title: Optimal Subcodes of Self-Dual Codes and Their Optimum Distance Profiles
+  authors:
+  - F. Freibert
+  - J.-L. Kim
+  id: https://arxiv.org/abs/1203.1527v4
+  type: paper
+  relationship: background
+  note: Section 5.4 constructs a pair of inequivalent parents meeting in dimension
+    ten. We recover labelled codes using parents of an extension of the even subcode.
+- title: New Extremal Ternary Self-Dual Codes
+  authors:
+  - M. Harada
+  id: https://ajc.maths.uq.edu.au/download/17/ocr-ajc-v17-p133.pdf
+  type: paper
+  relationship: background
+  note: Pages 136–137 use extrema of four-point incidences. Here a single frequency
+    suffices for a specific binary family.
+- title: Shortened Linear Codes From APN and PN Functions
+  authors:
+  - C. Xiang
+  - C. Tang
+  - C. Ding
+  id: https://doi.org/10.1109/TIT.2022.3145519
+  type: paper
+  relationship: background
+  note: See Theorem 16 and Examples 17–18 for shortened codes. We retain isolated
+    positions and consider reconstruction from the supports.
+- title: Optimal Linear Codes and Their Hulls
+  authors:
+  - S. Bouyuklieva
+  - M. Dzhumalieva-Stoeva
+  id: https://doi.org/10.3390/math13152491
+  type: paper
+  relationship: background
+  note: See Tables A7 and A8 for earlier counts. The nine-dimensional spans here have
+    effective length 30 or 31.
+- title: Optimal linear codes and their hulls (matrix data, version 1)
+  authors:
+  - S. Bouyuklieva
+  - M. Dzhumalieva-Stoeva
+  id: https://zenodo.org/records/15771416
+  type: other
+  relationship: background
+  note: Codes of effective length 31 can be matched to entries of the public table.
+    No archived matrix is distributed or used as a proof input.
+- title: Reconstructing Extended Perfect Binary One-Error-Correcting Codes from Their
+    Minimum Distance Graphs
+  authors:
+  - I. Yu. Mogilnykh
+  - P. R. J. Östergård
+  - O. Pottonen
+  - F. I. Solov'eva
+  id: https://arxiv.org/abs/0810.5633
+  type: paper
+  relationship: background
+  note: A different reconstruction problem involving a minimum distance graph. Here
+    the input is an incidence system on a fixed set of coordinates.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Codex developed the character, span, reconstruction and distance
+      arguments, implemented the four-point statistic and wrote the Lean proofs and
+      checks.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Historical assistance in the earlier project only. DeepSeek Flash
+      suggested an index-swap parity argument for the shared library. MiMo participated
+      in earlier checks. No answer from a model is a proof input.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex sessions checked the mathematics, definitions and Lean statements.
+    Independent programs recomputed the incidence counts, isomorphisms and coset distributions.
+    The supervising Codex session reviewed the proof and formal evidence. No human
+    peer review is claimed.
+fidelity:
+  divergences: The support system retains all 32 points, including the isolated ones.
+    Labelled reconstructions must have exactly the same set of weight-twelve words.
+    Isomorphism allows every permutation. The distance layers concern the span of
+    those words. No projectivity assumption is made on the original code.
+status:
+  notes: RecoveryChallenge.lean states twenty-three targets. The formal solution includes
+    the base classifications, coverage and arithmetic of the finite checks. The Python
+    check is supplementary. No priority claim is made.
+related_formalizations:
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a698599030e59dee7168becbcb9f56ae8c2a66da/results/missed32
+  relationship: builds-on
+  note: A missing position in the minimum supports of binary codes of length 32. We
+    include 113 identical proof modules from that project. It gives twenty code classes.
+    Here we recover codes from their minimum words.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/71a6fc80472392de89286a99d0f87ee7c3a3ab7a/results/geometry32
+  relationship: builds-on
+  note: Intersections, antipodes and graph symmetries of binary codes of length 32.
+    We include 48 further unchanged modules. Four concern the geometry of incident
+    parents and the rest come from the hyperplane library.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/70b018a91c5991613918af09e6b358010a866490/results/short31
+  relationship: builds-on
+  note: Base classification and coordinate groups used by the missed-position library.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/1c45b29f30202092f922d24073f77bcde37154f9/results/layers32
+  relationship: builds-on
+  note: Original formalization of covering layers, parents and hyperplanes. We use
+    the parent intersections to count reconstructions.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/3eb5be06fd4e2ea81170b77931e94f198c2d52e2/results/layers32
+  relationship: builds-on
+  note: Revised version of the covering library, with unchanged modules for the present
+    parent and distance arguments.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5b03fa2e36fa4416cd42e3bd2340ebb8b403c24/results/all32
+  relationship: builds-on
+  note: Length-32 three-weight classification and the coordinate groups of the parents.
+    These results enter through both libraries.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/44b33d1e9b5230174a4e00707aad2cefb03b4ff1/results/central-moments
+  relationship: builds-on
+  note: Shared through short31. Dimension and divisibility obstructions for binary
+    central weight sets. Reuses CodeSpec, Moments, Universal and Cubic. That project
+    gives a general obstruction and applications. The present proof treats equality,
+    classification and automorphisms in length 32.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/e368355d573f711e98a7a564f0bb9a0509056634/results/central-moments
+  relationship: builds-on
+  note: Shared through short31. Earlier version of the central weight obstructions.
+    This is the earlier metadata version of the same four input modules. It is not
+    an additional proof of the four-class result.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a5aa0a1e43f9f11ff7c0df18ec023b8891d8a46a
+  relationship: builds-on
+  note: Shared through short31. Earlier fourth-moment library and central bounds.
+    Contains the numerical upper bound in length 32. The full equivalence criterion
+    and exhaustion are outside that result.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5d33504504a27df0b21a6fa13a81a6261f903bf/results/pair-moment
+  relationship: builds-on
+  note: Shared through short31. A paired fourth moment identity and integer bounds
+    for binary codes. The modules CodeSpec, Moments and Universal are shared. We specialize
+    the moment method and analyze the equality case.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/07725e890628d3189b0e930a7cffec02674656d8
+  relationship: builds-on
+  note: Shared through short31. A sharp dimension bound for binary codes of length
+    48 with weights 20, 24 and 28. Shares CodeSpec and Moments. No length-48 classification
+    theorem is imported.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a66dafd2b0005ef0cb0522b60a2de4c78d5ffb5c/results/transfer
+  relationship: independent
+  note: Independent background. Dimension transfer for complementary divisible binary
+    codes. For n = 32, d = 12 and q = 4 the earlier existence equivalence applies.
+    We prove the extension and complement properties directly and count all complements
+    and their orbits in each parent. No code is imported from the transfer project.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/blob/ca3007332d65a8ca0196421b19ac6a4f57dc2481/ComplementTransfer.lean
+  relationship: independent
+  note: Independent background. Earlier source of the dimension transfer. The same
+    ComplementTransfer.lean as in the preceding project. It assumes the presence of
+    the all-ones word and divisibility on the parent side. Here those conditions also
+    follow from distance at dimension eleven.
+- id: https://github.com/cslib-community/cslib-frontier/blob/4ddd6bddd85bd2d68e9eca7b7c6779dd1e1fdb65/CslibFrontier/Foundations/Data/Code/Krawtchouk.lean
+  relationship: independent
+  note: Independent background. Cslib Frontier binary Krawtchouk inequalities. Related
+    general inequalities with a different code interface. No source or proof is imported.
+- id: https://github.com/cslib-community/cslib-frontier/blob/4ddd6bddd85bd2d68e9eca7b7c6779dd1e1fdb65/CslibFrontier/Foundations/Data/Code/MacWilliams.lean
+  relationship: independent
+  note: Cslib Frontier MacWilliams identity. The length-31 project contains separate
+    MacWilliams and design modules. They are not used here.

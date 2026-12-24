@@ -1,0 +1,34 @@
+{
+  "challenge_module": "RecoveryChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "RecoverySolution",
+  "theorem_names": [
+    "ThreeWeight.Recovery.character_test",
+    "ThreeWeight.Recovery.odd_failure",
+    "ThreeWeight.Recovery.criterion",
+    "ThreeWeight.Recovery.recognition",
+    "ThreeWeight.Recovery.strict_cutoff",
+    "ThreeWeight.Recovery.strict_distance",
+    "ThreeWeight.Recovery.span",
+    "ThreeWeight.Recovery.dimension",
+    "ThreeWeight.Recovery.classification",
+    "ThreeWeight.Recovery.scalar_test",
+    "ThreeWeight.Recovery.spectrum",
+    "ThreeWeight.Recovery.realization",
+    "ThreeWeight.Recovery.inequivalent",
+    "ThreeWeight.Recovery.multiplicity",
+    "ThreeWeight.Recovery.parent_count",
+    "ThreeWeight.Recovery.unique_mass",
+    "ThreeWeight.Recovery.ambiguous_mass",
+    "ThreeWeight.Recovery.span_cover",
+    "ThreeWeight.Recovery.deep_iff",
+    "ThreeWeight.Recovery.deep_counts",
+    "ThreeWeight.Recovery.leaders",
+    "ThreeWeight.Recovery.all_leaders",
+    "ThreeWeight.Recovery.zero_case"
+  ]
+}

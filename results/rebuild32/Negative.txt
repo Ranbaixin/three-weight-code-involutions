@@ -1,0 +1,110 @@
+import RecoverySolution
+
+open ThreeWeight.Recovery Relation
+open scoped Classical
+
+-- Each example deliberately changes one target.
+
+example (n : ℕ) (C : Code n) (h : n % 2 = 0) (k : ℕ) :
+    energy C = ((n : ℤ) - 1) * 2 ^ k ↔
+    Module.finrank (ZMod 2) C = k + 1 ∧ ∃ i, parity C i ∧ separated C i :=
+  ThreeWeight.Recovery.character_test n C h k
+
+example :
+    ∃ C D : Code 5, (∀ i : Fin 5, ∃ x : C, x.val i ≠ 0) ∧
+    (∀ i : Fin 5, ∃ x : D, x.val i ≠ 0) ∧
+    Module.finrank (ZMod 2) C = 1 ∧ Module.finrank (ZMod 2) D = 2 ∧
+    energy C = 32 ∧ energy D = 33 :=
+  ThreeWeight.Recovery.odd_failure
+
+example (C : Code 32) :
+    Family C ↔ far C ∧ energy C = 31745 :=
+  ThreeWeight.Recovery.criterion C
+
+example (C : Code 32) (d : far C) (k : ten C) :
+    ((∃ i, gap C i) ↔ Collapsed C) ∧ (Collapsed C ↔ energy C = 31744) ∧
+    (energy C = 31744 ↔ energy C < 33793) :=
+  ThreeWeight.Recovery.recognition C d k
+
+example :
+    ∃ C : Code 32, Projective C ∧ ten C ∧ far C ∧
+    (∃ x : C, wt x.val = 12) ∧ energy C = 33791 ∧ (∀ i, ¬gap C i) ∧ ¬Family C :=
+  ThreeWeight.Recovery.strict_cutoff
+
+example :
+    ∃ D : Code 32, Projective D ∧ ten D ∧ energy D = 31742 ∧
+    (∀ y : D, y ≠ 0 → 11 ≤ wt y.val) ∧ (∃ y : D, wt y.val = 11) ∧ ¬Collapsed D ∧ ¬Family D :=
+  ThreeWeight.Recovery.strict_distance
+
+example (C : Code 32) (h : Family C) :
+    ∀ w : W 32, w ∈ H C ↔ w ∈ C ∧ wt w % 2 = 1 :=
+  ThreeWeight.Recovery.span C h
+
+example (C : Code 32) (h : Family C) :
+    Module.finrank (ZMod 2) (H C) = if ZeroCol C then 10 else 8 :=
+  ThreeWeight.Recovery.dimension C h
+
+example :
+    ∃ r : Fin 18 → Code 32, (∀ i, Family (r i)) ∧
+    (∀ i j, Diagram (r i) (r j) → i = j) ∧ ∀ C, Family C → ∃ i, Diagram C (r i) :=
+  ThreeWeight.Recovery.classification
+
+example (C D : Code 32) (h : Family C) (k : Family D) :
+    Diagram C D ↔ q C ≠ q D :=
+  ThreeWeight.Recovery.scalar_test C D h k
+
+example (C : Code 32) (h : Family C) :
+    ∀ i, row i C :=
+  ThreeWeight.Recovery.spectrum C h
+
+example (i : Fin 19) :
+    ∀ C, row i C :=
+  ThreeWeight.Recovery.realization i
+
+example (C : Code 32) (h : Family C) :
+    (∃ D, Family D ∧ low C = low D ∧ ¬Equivalent C D) ↔ q C = 10051 :=
+  ThreeWeight.Recovery.inequivalent C h
+
+example (C : Code 32) (h : Family C) :
+    copies C = if Repeated C ∨ Triple C ∨ q C = 10050 then 3 else 1 :=
+  ThreeWeight.Recovery.multiplicity C h
+
+example (C : Code 32) (h : Family C) :
+    copies C ≠ parents C :=
+  ThreeWeight.Recovery.parent_count C h
+
+example :
+    mass 1 * 155 = 993 * Nat.factorial 32 :=
+  ThreeWeight.Recovery.unique_mass
+
+example :
+    mass 2 * 310 = 1024 * Nat.factorial 32 :=
+  ThreeWeight.Recovery.ambiguous_mass
+
+example (C : Code 32) (h : Family C) (z : ¬ ZeroCol C) :
+    (∀ y, ∃ x : H C, wt (x.val + y) ≤ 12) ∧ ∃ y, Exact (H C) y 13 :=
+  ThreeWeight.Recovery.span_cover C h z
+
+example (C : Code 32) (h : Family C) (z : ¬ ZeroCol C) (y : W 32) :
+    Exact (H C) y 13 ↔ Family (extend C y) ∧
+    low C = low (extend C y) ∧ y ∈ H C :=
+  ThreeWeight.Recovery.deep_iff C h z y
+
+example (C : Code 32) (h : Family C) (z : ¬ ZeroCol C) :
+    Nat.card (deepest C 13) = copies C ∧
+    Nat.card {y : W 32 // Exact (H C) y 13} = 513 * copies C :=
+  ThreeWeight.Recovery.deep_counts C h z
+
+example (C : Code 32) (h : Family C) (z : ¬ ZeroCol C) (y : W 32) (l : Exact (H C) y 13) :
+    Leaders C y = if Repeated C then 120 else if Triple C then 151 else 160 :=
+  ThreeWeight.Recovery.leaders C h z y l
+
+example (C : Code 32) (h : Family C) (z : ¬ ZeroCol C) :
+    Nat.card {y : W 32 // Exact (H C) y 13 ∧ wt y = 13} = copies C * countAt C 12 :=
+  ThreeWeight.Recovery.all_leaders C h z
+
+example (C : Code 32) (h : Family C) (z : ZeroCol C) :
+    H C = C ∧ (∀ y, ∃ x : H C, wt (x.val + y) ≤ 12) ∧
+    Exact (H C) (fun _ => 1) 12 ∧ Nat.card (deepest C 12) = 1 ∧
+    Nat.card {y : W 32 // Exact (H C) y 12} = 1023 :=
+  ThreeWeight.Recovery.zero_case C h z

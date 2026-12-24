@@ -1,0 +1,447 @@
+name = "ThreeWeightCodes"
+version = "1.0.0"
+defaultTargets = ["RecoverySolution"]
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+[[lean_lib]]
+name = "CodeSpec"
+[[lean_lib]]
+name = "Moments"
+[[lean_lib]]
+name = "Universal"
+[[lean_lib]]
+name = "Cubic"
+[[lean_lib]]
+name = "PairRigidity"
+[[lean_lib]]
+name = "Sharp32"
+[[lean_lib]]
+name = "Distribution32"
+[[lean_lib]]
+name = "Complement32Defs"
+[[lean_lib]]
+name = "Complement32Basic"
+[[lean_lib]]
+name = "Complement32Graph"
+[[lean_lib]]
+name = "Complement32Count"
+[[lean_lib]]
+name = "Complement32"
+[[lean_lib]]
+name = "Equiv32"
+[[lean_lib]]
+name = "Sep32Defs"
+[[lean_lib]]
+name = "Sep32Coset"
+[[lean_lib]]
+name = "Sep32Rotation"
+[[lean_lib]]
+name = "Sep32Normalize"
+[[lean_lib]]
+name = "Sep32"
+[[lean_lib]]
+name = "Orbit32Defs"
+[[lean_lib]]
+name = "Orbit32Span"
+[[lean_lib]]
+name = "Orbit32Weight"
+[[lean_lib]]
+name = "Orbit32Parent3"
+[[lean_lib]]
+name = "Orbit32Parent5"
+[[lean_lib]]
+name = "Orbit32Reduction"
+[[lean_lib]]
+name = "Orbit32Moves"
+[[lean_lib]]
+name = "Orbit32Action3"
+[[lean_lib]]
+name = "Orbit32Action5"
+[[lean_lib]]
+name = "Orbit32"
+[[lean_lib]]
+name = "Proj32Defs"
+[[lean_lib]]
+name = "Proj32Fourier"
+[[lean_lib]]
+name = "Proj32Spectrum"
+[[lean_lib]]
+name = "Proj32"
+[[lean_lib]]
+name = "Clique32Defs"
+[[lean_lib]]
+name = "Clique32Rows"
+[[lean_lib]]
+name = "Clique32"
+[[lean_lib]]
+name = "Anchor32"
+[[lean_lib]]
+name = "Split32"
+[[lean_lib]]
+name = "Frame32"
+[[lean_lib]]
+name = "Grid32"
+[[lean_lib]]
+name = "Inject32"
+[[lean_lib]]
+name = "Reframe32"
+[[lean_lib]]
+name = "Tail32"
+[[lean_lib]]
+name = "Masks32"
+[[lean_lib]]
+name = "Sort32"
+[[lean_lib]]
+name = "Reduce32"
+[[lean_lib]]
+name = "Fit32"
+[[lean_lib]]
+name = "Cells32"
+[[lean_lib]]
+name = "Four32"
+[[lean_lib]]
+name = "Residue19Moment"
+[[lean_lib]]
+name = "Puncture32Residual"
+[[lean_lib]]
+name = "Puncture32Parity"
+[[lean_lib]]
+name = "Puncture32"
+[[lean_lib]]
+name = "ClassSize32"
+[[lean_lib]]
+name = "ParentBound32"
+[[lean_lib]]
+name = "Example19"
+[[lean_lib]]
+name = "Short13"
+[[lean_lib]]
+name = "Shorten19"
+[[lean_lib]]
+name = "Short19Elementary"
+[[lean_lib]]
+name = "All32"
+[[lean_lib]]
+name = "Aut32Graph"
+[[lean_lib]]
+name = "Aut32Invariant"
+[[lean_lib]]
+name = "Aut32Table3"
+[[lean_lib]]
+name = "Aut32Table5"
+[[lean_lib]]
+name = "Aut32Moves"
+[[lean_lib]]
+name = "Aut32Group"
+[[lean_lib]]
+name = "Aut32GroupCommon"
+[[lean_lib]]
+name = "Aut32Transfer"
+[[lean_lib]]
+name = "Aut32Mass"
+[[lean_lib]]
+name = "Complete32"
+[[lean_lib]]
+name = "Puncture17Cut"
+[[lean_lib]]
+name = "Puncture17Moment"
+[[lean_lib]]
+name = "Puncture17"
+[[lean_lib]]
+name = "Pack31"
+[[lean_lib]]
+name = "Reset31"
+[[lean_lib]]
+name = "Coset31"
+[[lean_lib]]
+name = "Words31"
+[[lean_lib]]
+name = "Lift31"
+[[lean_lib]]
+name = "Lift4"
+[[lean_lib]]
+name = "Heavy31Core"
+[[lean_lib]]
+name = "Heavy31"
+[[lean_lib]]
+name = "Cubic31"
+[[lean_lib]]
+name = "Force31"
+[[lean_lib]]
+name = "Mass32Defs"
+[[lean_lib]]
+name = "Odd32Bits"
+[[lean_lib]]
+name = "Odd32Cover"
+[[lean_lib]]
+name = "Odd32Frame"
+[[lean_lib]]
+name = "Odd32Test"
+[[lean_lib]]
+name = "Deep32Base"
+[[lean_lib]]
+name = "Pin32Base"
+[[lean_lib]]
+name = "Pin32Align"
+[[lean_lib]]
+name = "Pin32Force"
+[[lean_lib]]
+name = "Pin32"
+[[lean_lib]]
+name = "Mark32Bits"
+[[lean_lib]]
+name = "Mark32Lift"
+[[lean_lib]]
+name = "Mark32Normal"
+[[lean_lib]]
+name = "Mark32Stabilizers"
+[[lean_lib]]
+name = "Pin32LiftBase"
+[[lean_lib]]
+name = "Pin32LiftOrbit"
+[[lean_lib]]
+name = "Pin32LiftBits"
+[[lean_lib]]
+name = "Pin32LiftLinear"
+[[lean_lib]]
+name = "Pin32LiftAut"
+[[lean_lib]]
+name = "Pin32Lift"
+[[lean_lib]]
+name = "Mark32Orbit"
+[[lean_lib]]
+name = "Mark32Classes"
+[[lean_lib]]
+name = "Mark32Mass"
+[[lean_lib]]
+name = "Mark32Kinds"
+[[lean_lib]]
+name = "Mark32Character"
+[[lean_lib]]
+name = "Mark32Enumerator"
+[[lean_lib]]
+name = "Mark32Paired"
+[[lean_lib]]
+name = "Mark32Table"
+[[lean_lib]]
+name = "Mark32Triple"
+[[lean_lib]]
+name = "Mark32Incident"
+[[lean_lib]]
+name = "Mark32Radius"
+[[lean_lib]]
+name = "Mass32Geometry"
+[[lean_lib]]
+name = "Design32"
+[[lean_lib]]
+name = "Deep32Fibres"
+[[lean_lib]]
+name = "Hyper32Defs"
+[[lean_lib]]
+name = "Hyper32Base"
+[[lean_lib]]
+name = "Hyper32Swap"
+[[lean_lib]]
+name = "Hyper32Iso"
+[[lean_lib]]
+name = "DesignSpan32"
+[[lean_lib]]
+name = "Deep32"
+[[lean_lib]]
+name = "Hyper32Rep"
+[[lean_lib]]
+name = "Hit32Defs"
+[[lean_lib]]
+name = "Hit32Words"
+[[lean_lib]]
+name = "Hit32Mask"
+[[lean_lib]]
+name = "Hit32Check0"
+[[lean_lib]]
+name = "Hit32Check1"
+[[lean_lib]]
+name = "Hit32Check2"
+[[lean_lib]]
+name = "Hit32Check3"
+[[lean_lib]]
+name = "Hit32Geometry"
+[[lean_lib]]
+name = "Hit32"
+[[lean_lib]]
+name = "Hyper32Encoder"
+[[lean_lib]]
+name = "Hyper32Sample0"
+[[lean_lib]]
+name = "Hyper32Sample1"
+[[lean_lib]]
+name = "Hyper32Sample2"
+[[lean_lib]]
+name = "Hyper32Sample3"
+[[lean_lib]]
+name = "Hyper32Sample4"
+[[lean_lib]]
+name = "Hyper32Values"
+[[lean_lib]]
+name = "Hyper32GraphBase"
+[[lean_lib]]
+name = "Hyper32GraphCount"
+[[lean_lib]]
+name = "Hyper32Graph310"
+[[lean_lib]]
+name = "Hyper32Graph311"
+[[lean_lib]]
+name = "Hyper32Graph510"
+[[lean_lib]]
+name = "Hyper32Graph511"
+[[lean_lib]]
+name = "Hyper32Graph301"
+[[lean_lib]]
+name = "Hyper32Graph"
+[[lean_lib]]
+name = "Hyper32MassFlags"
+[[lean_lib]]
+name = "Hyper32MassBound"
+[[lean_lib]]
+name = "Hyper32Mass"
+[[lean_lib]]
+name = "Hyper32MassTransfer"
+[[lean_lib]]
+name = "Hyper32Fill"
+[[lean_lib]]
+name = "Hyper32Class"
+[[lean_lib]]
+name = "Hyper32MassLayer"
+[[lean_lib]]
+name = "Hyper32Counts"
+[[lean_lib]]
+name = "Peer32Incidence"
+[[lean_lib]]
+name = "Peer32Degree"
+[[lean_lib]]
+name = "Peer32Generators"
+[[lean_lib]]
+name = "Peer32Action"
+[[lean_lib]]
+name = "Peer32Swap"
+[[lean_lib]]
+name = "Peer32Cross"
+[[lean_lib]]
+name = "Rebuild32SpanSlice"
+[[lean_lib]]
+name = "Rebuild32Span"
+[[lean_lib]]
+name = "Rebuild32FlagsMove"
+[[lean_lib]]
+name = "Rebuild32Flags"
+[[lean_lib]]
+name = "Rebuild32Across"
+[[lean_lib]]
+name = "Rebuild32AcrossMeet"
+[[lean_lib]]
+name = "Rebuild32Frame"
+[[lean_lib]]
+name = "Rebuild32Split"
+[[lean_lib]]
+name = "Rebuild32Edges"
+[[lean_lib]]
+name = "Rebuild32Diagram"
+[[lean_lib]]
+name = "Rebuild32Construct"
+[[lean_lib]]
+name = "Rebuild32Fibre"
+[[lean_lib]]
+name = "Rebuild32Switch"
+[[lean_lib]]
+name = "Rebuild32Number"
+[[lean_lib]]
+name = "Rebuild32Group"
+[[lean_lib]]
+name = "Rebuild32Designs"
+[[lean_lib]]
+name = "Rebuild32Two"
+[[lean_lib]]
+name = "Rebuild32Q2Bits"
+[[lean_lib]]
+name = "Rebuild32Tally"
+[[lean_lib]]
+name = "Rebuild32Invariant"
+[[lean_lib]]
+name = "Rebuild32Cells"
+[[lean_lib]]
+name = "Rebuild32Count"
+[[lean_lib]]
+name = "Rebuild32Q2Check30"
+[[lean_lib]]
+name = "Rebuild32Q2Check31"
+[[lean_lib]]
+name = "Rebuild32Q2Check32"
+[[lean_lib]]
+name = "Rebuild32Q2Check33"
+[[lean_lib]]
+name = "Rebuild32Q2Check34"
+[[lean_lib]]
+name = "Rebuild32Q2Check35"
+[[lean_lib]]
+name = "Rebuild32Q2Check36"
+[[lean_lib]]
+name = "Rebuild32Q2Check37"
+[[lean_lib]]
+name = "Rebuild32Q2Check38"
+[[lean_lib]]
+name = "Rebuild32Q2Check39"
+[[lean_lib]]
+name = "Rebuild32Q2Check50"
+[[lean_lib]]
+name = "Rebuild32Q2Check51"
+[[lean_lib]]
+name = "Rebuild32Q2Check52"
+[[lean_lib]]
+name = "Rebuild32Q2Check53"
+[[lean_lib]]
+name = "Rebuild32Q2Check54"
+[[lean_lib]]
+name = "Rebuild32Q2Check55"
+[[lean_lib]]
+name = "Rebuild32Q2Check56"
+[[lean_lib]]
+name = "Rebuild32Q2Check57"
+[[lean_lib]]
+name = "Rebuild32Q2Check58"
+[[lean_lib]]
+name = "Rebuild32Q2Check59"
+[[lean_lib]]
+name = "Rebuild32Four"
+[[lean_lib]]
+name = "Rebuild32CosetBase"
+[[lean_lib]]
+name = "Rebuild32CosetWeights"
+[[lean_lib]]
+name = "Rebuild32CosetCount"
+[[lean_lib]]
+name = "Rebuild32Coset"
+[[lean_lib]]
+name = "Fold32Moment"
+[[lean_lib]]
+name = "Fold32Rank"
+[[lean_lib]]
+name = "Fold32Boundary"
+[[lean_lib]]
+name = "Fold32Recognition"
+[[lean_lib]]
+name = "Fold32Counts"
+[[lean_lib]]
+name = "Fold32"
+[[lean_lib]]
+name = "Fold32Cross"
+[[lean_lib]]
+name = "Fold32Shear"
+[[lean_lib]]
+name = "Fold32Sharp"
+[[lean_lib]]
+name = "Fold32Odd"
+[[lean_lib]]
+name = "RecoverySolution"
+[[lean_lib]]
+name = "RecoveryChallenge"

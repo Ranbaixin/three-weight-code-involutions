@@ -1,0 +1,89 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For binary linear codes of length 32, dimension ten and minimum distance at least twelve, assume some position is missed by every word of weight twelve. The twenty code types yield nineteen support systems on all 32 positions. Exactly one admits two inequivalent codes. A single four-point count distinguishes all nineteen. We determine labelled reconstruction numbers, stabilizers and deepest cosets of the span of the minimum words. A character identity gives a recognition test and its sharp boundaries.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification",
+    "reconstruction",
+    "minimum supports",
+    "covering radius"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/a698599030e59dee7168becbcb9f56ae8c2a66da/results/missed32",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/71a6fc80472392de89286a99d0f87ee7c3a3ab7a/results/geometry32",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://combinatorialpress.com/article/jcmcc/Volume%20059/vol-059-paper%203.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://www.moi.math.bas.bg/oc2009/a4.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://neilsloane.com/doc/Me120.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10801-009-0179-y",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2312.00885v3",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1203.1527v4",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://ajc.maths.uq.edu.au/download/17/ocr-ajc-v17-p133.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/TIT.2022.3145519",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.3390/math13152491",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/0810.5633",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.15771416",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ],
+  "title": "Reconstructing binary codes of length 32 from their minimum supports",
+  "upload_type": "software",
+  "version": "5.5.0-rc.b4e378d6ae"
+}
