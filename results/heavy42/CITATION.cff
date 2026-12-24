@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: The joint spectrum of a heavy word and the positive weight-28 frequency in
+  length 42
+abstract: In a binary linear code of length 42 with minimum distance at least 20,
+  suppose there are t > 0 words of weight 28 and a word of weight h at least 32. The
+  latter is unique. The attainable triples (h,t,k), where k is the dimension, are
+  exactly h = 32 with 1 <= t <= 4 and t+1 <= k <= 6, or t = 1 with 2 <= k <= 5 for
+  h = 33 or 34, 2 <= k <= 4 for h = 35, or 2 <= k <= 6 for h = 36. Zero and repeated
+  columns are allowed.
+version: 5.5.0-rc.e7cfaed7d5
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Weight 28 in binary codes of length 42 and minimum distance at least 20
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/9751004c469015f77bfb67bb945adad39dc65884/results/distance42
+  authors:
+  - family-names: Ranbaixin

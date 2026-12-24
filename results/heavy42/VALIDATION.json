@@ -1,0 +1,63 @@
+{
+  "axioms": [
+    "'HeavySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'HeavySpectrum.projected' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'HeavySpectrum.unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 13616,
+  "local_receipt_sha256": "1a1d8b3ff079198bffa2c841cec82193352048f27f95a26a676c6faa282f62b2",
+  "modules": [
+    "FlatMoments",
+    "HighSupport",
+    "FourBound",
+    "FourSharp",
+    "SixSharp",
+    "Dimension42",
+    "HeavyLower",
+    "HeavyUpper",
+    "Heavy35",
+    "HeavyWitness",
+    "HeavySpectrum"
+  ],
+  "negative": "The negative tests allow (35,1,5), drop the pairs with t = 4, and reverse the equality of the two heavy words. Each changed type is rejected.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "Dimension42.lean": "e5a990a60f9af1fa46e69f6a1f189ece48783c30904e9189c195a9bef95f6a74",
+    "FlatMoments.lean": "0b83d94ec20f460bd503f53ab023cfa554c735705ac82315100bd18455f60095",
+    "FourBound.lean": "de38567e1b6e911779f9cd4883372b3d264ca91b63e6af16ee0a1088b1f1b747",
+    "FourSharp.lean": "ee8cfcb6b99bc4ca70fd8c95a4787cdd234b6a08b581ae0bafb006431e8ea92c",
+    "Heavy35.lean": "58a0f73d816937d19051e19a35ce90469eee1a8ece007f2b806fa0c8f62fd24a",
+    "HeavyChallenge.lean": "7df07cb528890d68ab6c6b900ea5136f09f3608e6186461bfab2cb44ce343659",
+    "HeavyLower.lean": "5032164a96f444ebf90b0522683330989a448ff92c1010c26dbd4988a23acfac",
+    "HeavySpectrum.lean": "74d599a73c7c602fdcb5ee18a916930d40b98ab218e67b808791f990427399ba",
+    "HeavyUpper.lean": "7edb65c5e76a238a868f32b734b5325f64e9ae5549a915950f20e6824ba8d82b",
+    "HeavyWitness.lean": "e731cd76dcdb58cbbc53f7c069510ae032ecb473c67f13643925c830367b4896",
+    "HighSupport.lean": "6eddd3270bc5d74dc8f23125ce023d1243c38d69046582bbaa76afbf9f21492a",
+    "SixSharp.lean": "2d0aa8c59232ed692438aabd04941ca67e4ea1284262bc8fa094cc7e79679bc4",
+    "comparator.json": "3a83fbe48266223eeef327fe78f14f09e6fa84730ec864ea47e6364125b938f1",
+    "lake-manifest.json": "062af06e1a0754f5b6ae24370d36a5d07aeaa7899fd6fbf1fe0dcfe0b9400a5b",
+    "lakefile.toml": "ec484ab73400dc6b620d606d4947c063c1895c01d15585bd103561fc69fc7b58",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "500bb3d5a1271bc196f4521cd4bfaa7bf4a17034dfb6fb9ee4146d4b4613ea2f",
+  "roots": [
+    "HeavySpectrum.spectrum",
+    "HeavySpectrum.projected",
+    "HeavySpectrum.unique"
+  ],
+  "scope": "In a binary linear code of length 42 with minimum distance at least 20, suppose there are t > 0 words of weight 28 and a word of weight h at least 32. The latter is unique. The attainable triples (h,t,k), where k is the dimension, are exactly h = 32 with 1 <= t <= 4 and t+1 <= k <= 6, or t = 1 with 2 <= k <= 5 for h = 33 or 34, 2 <= k <= 4 for h = 35, or 2 <= k <= 6 for h = 36. Zero and repeated columns are allowed."
+}

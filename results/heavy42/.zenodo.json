@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "In a binary linear code of length 42 with minimum distance at least 20, suppose there are t > 0 words of weight 28 and a word of weight h at least 32. The latter is unique. The attainable triples (h,t,k), where k is the dimension, are exactly h = 32 with 1 <= t <= 4 and t+1 <= k <= 6, or t = 1 with 2 <= k <= 5 for h = 33 or 34, 2 <= k <= 4 for h = 35, or 2 <= k <= 6 for h = 36. Zero and repeated columns are allowed.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/9751004c469015f77bfb67bb945adad39dc65884/results/distance42",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "The joint spectrum of a heavy word and the positive weight-28 frequency in length 42",
+  "upload_type": "software",
+  "version": "5.5.0-rc.e7cfaed7d5"
+}

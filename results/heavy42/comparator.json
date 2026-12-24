@@ -1,0 +1,14 @@
+{
+  "challenge_module": "HeavyChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "HeavySpectrum",
+  "theorem_names": [
+    "HeavySpectrum.spectrum",
+    "HeavySpectrum.projected",
+    "HeavySpectrum.unique"
+  ]
+}

@@ -1,0 +1,25 @@
+import HeavySpectrum
+open FlatMoments
+open scoped Classical
+set_option pp.fullNames true
+
+example (k t h : ℕ) (ht : 0 < t) (hh : 32 ≤ h) :
+    (∃ i : Fin 42 → ((Fin k → ZMod 2) →ₗ[ZMod 2] ZMod 2),
+      (∀ x, x ≠ 0 → 20 ≤ weight i x) ∧ (∃ u, weight i u = h) ∧ count i 28 = t) ↔
+    (h = 32 ∧ 1 ≤ t ∧ t ≤ 4 ∧ t + 1 ≤ k ∧ k ≤ 6) ∨
+    ((h = 33 ∨ h = 34) ∧ t = 1 ∧ 2 ≤ k ∧ k ≤ 5) ∨
+    (h = 35 ∧ t = 1 ∧ 2 ≤ k ∧ k ≤ 5) ∨
+    (h = 36 ∧ t = 1 ∧ 2 ≤ k ∧ k ≤ 6) :=
+  HeavySpectrum.spectrum k t h ht hh
+
+example (k t : ℕ) (ht : 0 < t) :
+    (∃ i : Fin 42 → ((Fin k → ZMod 2) →ₗ[ZMod 2] ZMod 2),
+      (∀ x, x ≠ 0 → 20 ≤ weight i x) ∧ (∃ u, 32 ≤ weight i u) ∧ count i 28 = t) ↔
+    t ≤ 3 ∧ t + 1 ≤ k ∧ k ≤ 6 :=
+  HeavySpectrum.projected k t ht
+
+example {V : Type} [AddCommGroup V] [Module (ZMod 2) V] [Fintype V]
+    (i : Fin 42 → (V →ₗ[ZMod 2] ZMod 2)) (hw : ∀ x, x ≠ 0 → 20 ≤ weight i x)
+    (ht : 0 < count i 28) (u v : V) (hu : 32 ≤ weight i u) (hv : 32 ≤ weight i v) :
+    u ≠ v :=
+  HeavySpectrum.unique i hw ht u v hu hv
