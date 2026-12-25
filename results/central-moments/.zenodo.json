@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "All six results concern binary linear codes. Let C be a subspace of the binary vector space of length n and let k be its dimension over the two-element field. Put N = 2^k and F(x) = n - 2 wt(x), where wt is Hamming weight. Suppose one integer b satisfies F(x) = 0 or F(x)^2 = 2b for every nonzero x in C. Then N(2n^2 - (b+1)^2) <= n^4 - 2bn^2. Under the same hypothesis, if n is even then 2N divides n^3 - 2bn.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/a5aa0a1e43f9f11ff7c0df18ec023b8891d8a46a",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Dimension and divisibility obstructions for binary central weight sets",
+  "upload_type": "software",
+  "version": "5.6.0-rc.b3d3fc236e"
+}
