@@ -1,0 +1,106 @@
+version: v0.4
+project:
+  name: Translated column triples in binary codes of length 48 and dimension eight
+  description: Let C be an eight-dimensional binary linear code of length 48. Every nonzero
+    word has weight in {20, 24, 28}. Label each coordinate position i by evaluation g_i on C.
+    For any u in the linear dual C*, including zero, let m count positions labelled u and let
+    p count pairs i < j with g_i = g_j. Count triples of positions satisfying g_i + g_j + g_k
+    = u in C*. There are 420 + 64m ordered triples, allowing repeated positions. If T_u counts
+    those with i < j < k and none of the three labels equal to u, then 6 T_u = 420 - 80m - 6mp
+    + 2m^3. Both counts retain coordinate multiplicities.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 05B25
+sources:
+- title: A sharp dimension bound for binary codes of length 48 with weights 20, 24 and 28
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/38ab7fa5e2b6672a8a1fb0cc45fc3fe16574b366
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: CodeSpec.lean and Moments.lean are reused byte for byte under MIT. They provide the
+    binary code definitions and character orthogonality. The older ordered_triples theorem concerns
+    full-support codes of dimension nine and target zero. It is not the target here.
+- title: Repeated columns in binary three-weight codes of length 48 and dimension eight
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/1e3e96fdd80dfd161d61ff130e292514090de7be
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Energy.lean is reused byte for byte under MIT for the dual labels and pair counts. This
+    source also contains the same CodeSpec.lean and Moments.lean. Each is included once.
+- title: On strongly walk regular graphs, triple sum sets and their codes
+  authors:
+  - Michael Kiermaier
+  - Sascha Kurz
+  - Patrick Solé
+  - Michael Stoll
+  - Alfred Wassermann
+  id: https://doi.org/10.1007/s10623-022-01118-z
+  type: article
+  relationship: background
+  note: Section 2.3 defines triple sum sets by counts at nonzero targets. Theorem 2.7 treats
+    the set and projective-code setting with exactly three nonzero weights. Here positions retain
+    their multiplicities, the zero target is included and the second identity excludes every
+    occurrence of the target label. See also https://arxiv.org/abs/2012.06160. No priority claim
+    is made.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivation, Lean implementation, verification, maintenance
+      and editing.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Historical exploration and checks across the project. No external answer
+      is an axiom.
+  notes: OpenAI Codex assisted with the mathematical derivation, Lean proofs, verification and
+    editing. DeepSeek Flash, MiMo V2.6 Flash and MiMo V2.6 Pro supported earlier exploration
+    and checks across the wider project. Model output is not a proof premise.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex reviews covered the mathematical statement and Lean evidence. The recorded
+    local kernel checks apply to the unchanged proof inputs. No human peer review or official
+    registration is claimed.
+fidelity:
+  divergences: The compared conjunction counts positions. The first count permits repeated positions.
+    The second requires increasing positions and excludes target labels in all slots. The target
+    may be the zero functional or an absent label. No full-support assumption or requirement
+    that all three weights occur is used. The affine bounds and optimal flags are outside this
+    comparison.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+  - declaration: Triple48.totals
+    sorry_count: 0
+  notes: Counts apply to the six solution modules. The independent challenge has one intentional
+    proof hole. This code appendix has a standalone comparison configuration.
+related_formalizations:
+- name: A sharp dimension bound for binary codes of length 48 with weights 20, 24 and 28
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/38ab7fa5e2b6672a8a1fb0cc45fc3fe16574b366
+  relationship: adapts
+  note: CodeSpec.lean and Moments.lean are reused byte for byte under MIT. They provide the
+    binary code definitions and character orthogonality. The older ordered_triples theorem concerns
+    full-support codes of dimension nine and target zero. It is not the target here.
+- name: Repeated columns in binary three-weight codes of length 48 and dimension eight
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/1e3e96fdd80dfd161d61ff130e292514090de7be
+  relationship: adapts
+  note: Energy.lean is reused byte for byte under MIT for the dual labels and pair counts. This
+    source also contains the same CodeSpec.lean and Moments.lean. Each is included once.

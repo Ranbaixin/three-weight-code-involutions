@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+type: software
+message: Cite the software version and the commit used for reproduction.
+title: Translated column triples in binary codes of length 48 and dimension eight
+abstract: Let C be an eight-dimensional binary linear code of length 48. Every nonzero word
+  has weight in {20, 24, 28}. Label each coordinate position i by evaluation g_i on C. For any
+  u in the linear dual C*, including zero, let m count positions labelled u and let p count
+  pairs i < j with g_i = g_j. Count triples of positions satisfying g_i + g_j + g_k = u in C*.
+  There are 420 + 64m ordered triples, allowing repeated positions. If T_u counts those with
+  i < j < k and none of the three labels equal to u, then 6 T_u = 420 - 80m - 6mp + 2m^3. Both
+  counts retain coordinate multiplicities.
+version: 5.7.0-rc.b9s.1
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- binary linear codes
+- three-weight codes
+- character sums
+- coordinate multiplicities
+- formal verification
+references:
+- type: software
+  title: A sharp dimension bound for binary codes of length 48 with weights 20, 24 and 28
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/38ab7fa5e2b6672a8a1fb0cc45fc3fe16574b366
+  authors:
+  - family-names: Ranbaixin
+- type: software
+  title: Repeated columns in binary three-weight codes of length 48 and dimension eight
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/1e3e96fdd80dfd161d61ff130e292514090de7be
+  authors:
+  - family-names: Ranbaixin
+- type: article
+  title: On strongly walk regular graphs, triple sum sets and their codes
+  doi: 10.1007/s10623-022-01118-z
+  journal: Designs, Codes and Cryptography
+  year: 2023
+  authors:
+  - given-names: Michael
+    family-names: Kiermaier
+  - given-names: Sascha
+    family-names: Kurz
+  - given-names: Patrick
+    family-names: Solé
+  - given-names: Michael
+    family-names: Stoll
+  - given-names: Alfred
+    family-names: Wassermann

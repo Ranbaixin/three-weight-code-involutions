@@ -1,0 +1,39 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "Let C be an eight-dimensional binary linear code of length 48. Every nonzero word has weight in {20, 24, 28}. Label each coordinate position i by evaluation g_i on C. For any u in the linear dual C*, including zero, let m count positions labelled u and let p count pairs i < j with g_i = g_j. Count triples of positions satisfying g_i + g_j + g_k = u in C*. There are 420 + 64m ordered triples, allowing repeated positions. If T_u counts those with i < j < k and none of the three labels equal to u, then 6 T_u = 420 - 80m - 6mp + 2m^3. Both counts retain coordinate multiplicities. OpenAI Codex assisted with the mathematical derivation, Lean proofs, verification and editing. DeepSeek Flash, MiMo V2.6 Flash and MiMo V2.6 Pro supported earlier exploration and checks across the wider project. Model output is not a proof premise.",
+  "keywords": [
+    "Lean 4",
+    "binary linear codes",
+    "three-weight codes",
+    "character sums",
+    "coordinate multiplicities",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/38ab7fa5e2b6672a8a1fb0cc45fc3fe16574b366",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/1e3e96fdd80dfd161d61ff130e292514090de7be",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.1007/s10623-022-01118-z",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "title": "Translated column triples in binary codes of length 48 and dimension eight",
+  "upload_type": "software",
+  "version": "5.7.0-rc.b9s.1"
+}

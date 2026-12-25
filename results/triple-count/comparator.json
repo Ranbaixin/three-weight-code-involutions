@@ -1,0 +1,12 @@
+{
+  "challenge_module": "TranslateChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "TranslateSolution",
+  "theorem_names": [
+    "Triple48.totals"
+  ]
+}

@@ -1,0 +1,20 @@
+name: Full preflight triple-count
+'on':
+  push:
+    branches:
+    - research/v57-preflight-triple-count
+permissions:
+  contents: read
+jobs:
+  mechanical:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@b3d78093e93301e243d36678236afbfa3bced66a
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: b3d78093e93301e243d36678236afbfa3bced66a
+      request_id: 244a5905ee50
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"authorization_relationship": "I am a responsible author or maintainer",
+        "comparator_config_path": "results/triple-count/comparator.json", "project_path":
+        "results/triple-count"}'

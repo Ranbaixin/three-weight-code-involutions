@@ -1,0 +1,51 @@
+{
+  "axioms": {
+    "Triple48.totals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "con_ron_declarations": 13174,
+  "external_status": "Local evidence only",
+  "kernels": [
+    "Lean",
+    "con-ron --verified",
+    "NanoDa"
+  ],
+  "leanchecker": "passed",
+  "mechanical_evidence_sha256": {
+    "axioms.log": "da5391d548135d4118b39b4c2e391365ec0c4ff1ed200eab4f92a8c95b0bb642",
+    "check.log": "6c7a641a00c90a96420b4727ea879e78179f2f18a100130f02cb23562d16cd90",
+    "negative.log": "89105afe8994a64c6534526b21501fd045493fd0d73936c80971e6abfb7ad4a7",
+    "wrapper.log": "eec728c71068ff331fe3a0a5287f7cdede5b8648f5becad96a3eb4c1e4458511"
+  },
+  "modules": [
+    "CodeSpec",
+    "Moments",
+    "Energy",
+    "Triples",
+    "Distinct",
+    "TranslateSolution"
+  ],
+  "negative": "Change the constant 420 to 421 in the ordered count.",
+  "negative_result": "rejected for type mismatch",
+  "proof_inputs": {
+    "CodeSpec.lean": "981148ebba2e3d541c961e3a9c316819fdb213d4e72573646add67e3c766777b",
+    "Distinct.lean": "97e52292e71216852115b8450862162c7779641c0146f9b181d6d00b7033e4e3",
+    "Energy.lean": "a248a7ad3db3a088c9907d0272d85f271025b6aef8250885d83f3abf0dd1723a",
+    "Moments.lean": "a68ba4cbedf15e1296b09f955725202f30e4fa67e724bb9eb3559d5eab6f9fd7",
+    "TranslateChallenge.lean": "a543684bad87220ab9861d9c8a1b5e23c389ab286e4851301350697c0988a4e9",
+    "TranslateSolution.lean": "f6e106fca2ff8ba842ba21f1804c3e23267b833dba66ddb80cb3ca05623b3975",
+    "Triples.lean": "fd87b94d4f30d67ffaa25a5735cdd379932125e586a5abdeb90cc3b4303a701f",
+    "comparator.json": "3e23e313c1bc27bedaa42daa31d54f558e2a3b00f0d64d572221431aa05af72a",
+    "lake-manifest.json": "3f4f14c8438ea1d3b0a67cbe9e0b031eb0a6694874cbdef97e4bd780757a5b4d",
+    "lakefile.toml": "dd9e6d128f583523df96bc9dbb86a4d200d63206a5121cc4b0ee507f111e6c8e",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "receipt_sha256": "117963b5d8b4d9a38d21b81b20badc960d5b76e7daa15f90f7deb42d329b92aa",
+  "reuse": "new comparison project",
+  "roots": [
+    "Triple48.totals"
+  ]
+}

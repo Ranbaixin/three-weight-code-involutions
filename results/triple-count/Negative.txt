@@ -1,0 +1,9 @@
+import TranslateSolution
+open ThreeWeight Triple48 Finset
+open scoped Classical
+example (C : Code) (u : C →+ ZMod 2) (d : Module.finrank (ZMod 2) C = 8)
+    (hw : AllowedWeights C) :
+    let m := ∑ i, if label C i = u then (1:ℤ) else 0
+    let p := ∑ i, ∑ j, if i < j ∧ label C i + label C j = 0 then (1:ℤ) else 0
+    let hit := fun i j k => if label C i + label C j + label C k = u then (1:ℤ) else 0
+    (∑ i, ∑ j, ∑ k, hit i j k) = 421+64*m := (totals C u d hw).1
