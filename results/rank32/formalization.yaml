@@ -1,0 +1,204 @@
+version: v0.4
+project:
+  name: Ranks of weight-twelve spans in subcodes of binary codes of lengths 31 and
+    32
+  description: For each ten-dimensional binary code of length 32 with nonzero weights
+    in {12,16,20}, determine every pair consisting of a subcode dimension and the
+    rank of the span of its weight-twelve words. There are 29 pairs in full support
+    and 26 with a zero coordinate. The latter spectrum holds for every binary code
+    of length 31, dimension ten and minimum distance at least twelve. We prove sharp
+    generation thresholds, an internal gap at dimension five, and general projection
+    and moment bounds.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 94B65
+sources:
+- title: Classification of Optimal Binary Self-Orthogonal Codes
+  authors:
+  - I. Bouyukliev
+  - S. Bouyuklieva
+  - T. A. Gulliver
+  - P. R. J. Östergård
+  id: https://combinatorialpress.com/article/jcmcc/Volume%20059/vol-059-paper%203.pdf
+  type: paper
+  relationship: independently-proves
+  note: Section 19 reports double evenness in length 31. Table 2 includes the two
+    self-orthogonal classes. Here the weight restriction is deduced from distance
+    before applying any classification.
+- title: Minimum lengths for codes with given minimal primal and dual distance
+  authors:
+  - I. Bouyukliev
+  - E. Jacobsson
+  id: https://www.moi.math.bas.bg/oc2009/a4.pdf
+  type: paper
+  relationship: independently-proves
+  note: Page 23 reports the two classes at length 31 and the two length-32 parents
+    of dimension eleven. The solution includes proofs of the classifications it uses.
+- title: Divisible minimal codes
+  authors:
+  - V. Chubenko
+  - S. Kurz
+  id: https://arxiv.org/abs/2312.00885v3
+  type: paper
+  relationship: background
+  note: Page 10 lists representatives for the two bases, their frequencies and their
+    common automorphism order.
+- title: On strongly walk regular graphs, triple sum sets and their codes
+  authors:
+  - M. Kiermaier
+  - S. Kurz
+  - P. Solé
+  - M. Stoll
+  - A. Wassermann
+  id: https://doi.org/10.1007/s10623-022-01118-z
+  type: paper
+  relationship: background
+  note: Table 3.1 of the preprint lists a projective length-32 code of dimension nine
+    and frequencies 118, 271, 122. This is an existence result for a related example.
+- title: Shortened Linear Codes From APN and PN Functions
+  authors:
+  - C. Xiang
+  - C. Tang
+  - C. Ding
+  id: https://doi.org/10.1109/TIT.2022.3145519
+  type: paper
+  relationship: background
+  note: Theorem 16 and Examples 17 and 18 describe coordinate shortenings including
+    length 31. Our subcodes are arbitrary subspaces.
+- title: Quadratic Forms, Generalized Hamming Weights of Codes and Curves with Many
+    Points
+  authors:
+  - G. van der Geer
+  - M. van der Vlugt
+  id: https://doi.org/10.1006/jnth.1996.0086
+  type: paper
+  relationship: background
+  note: Proposition 4.3 for m = 5 gives second generalized weight eighteen in the
+    dual BCH example. A two-dimensional subcode attaining this value has three weight-twelve
+    words.
+- title: Combinatorial t-designs from special functions
+  authors:
+  - C. Ding
+  - C. Tang
+  id: https://doi.org/10.1007/s12095-020-00442-2
+  type: paper
+  relationship: background
+  note: Conjecture 12 concerns generation for a different family containing the all-one
+    word. We do not claim to settle it.
+- title: Generalized Hamming weights for linear codes
+  authors:
+  - V. K. Wei
+  id: https://doi.org/10.1109/18.133259
+  type: paper
+  relationship: background
+  note: The classical statistic minimizes support size at a given dimension. Here
+    the rank is taken inside the subcode at a prescribed weight.
+- title: Power moment identities on weight distributions in error correcting codes
+  authors:
+  - V. Pless
+  id: https://doi.org/10.1016/S0019-9958(63)90189-X
+  type: paper
+  relationship: background
+  note: Classical moment framework. Here the character identities and restriction
+    estimates have internal proofs.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Codex developed the rank arguments, wrote the Lean proofs and
+      checked the finite witnesses and the reproducer.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Historical assistance in the earlier project only. DeepSeek Flash
+      suggested an index-swap parity argument for the shared library. MiMo participated
+      in earlier checks. No answer from a model is a proof input.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex sessions checked the mathematical argument and the Lean statements.
+    Independent computations checked the rank spectra in the four models and the coefficient
+    masks. The supervising Codex session reviewed the proof and formal evidence. No
+    human peer review is claimed.
+fidelity:
+  divergences: Ranks refer to words of weight exactly twelve, even if the set is empty.
+    The zero-coordinate count in the spectrum is that of the parent. The interval
+    bound at length 31 instead counts the span of all words of weight less than sixteen.
+    Witnesses for different pairs need not form a chain.
+status:
+  notes: RanksChallenge.lean states thirteen targets. The solution proves the classification
+    inputs and checks the attainment witnesses internally. The Python calculation
+    is supplementary. No priority claim is made.
+related_formalizations:
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a698599030e59dee7168becbcb9f56ae8c2a66da/results/missed32
+  relationship: builds-on
+  note: A missing position in the minimum supports of binary codes of length 32. We
+    share 93 proof modules (92 reused builds and one fresh build). Here we determine
+    the rank spectrum of subcodes in each of the four three-weight classes. No missed-position
+    hypothesis is imposed.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/70b018a91c5991613918af09e6b358010a866490/results/short31
+  relationship: builds-on
+  note: We use 83 proof files from the classification at length 31 including the proof
+    that the distance hypothesis forces the three weights.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/1c45b29f30202092f922d24073f77bcde37154f9/results/layers32
+  relationship: builds-on
+  note: Original version of the covering library. The common code includes the finite
+    binary-mask calculations.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/3eb5be06fd4e2ea81170b77931e94f198c2d52e2/results/layers32
+  relationship: builds-on
+  note: Revision of the covering library. The 74 proof files shared with this project
+    are unchanged.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5b03fa2e36fa4416cd42e3bd2340ebb8b403c24/results/all32
+  relationship: builds-on
+  note: The four-class theorem gives the length-32 parents for the attainment proof.
+    We include its 69 proof modules.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/44b33d1e9b5230174a4e00707aad2cefb03b4ff1/results/central-moments
+  relationship: builds-on
+  note: We use the same CodeSpec, Moments, Universal and Cubic through the four-class
+    proof. Our rank bounds concern subspaces of a given code.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/e368355d573f711e98a7a564f0bb9a0509056634/results/central-moments
+  relationship: builds-on
+  note: Earlier metadata version of the same four shared modules on central weights.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a5aa0a1e43f9f11ff7c0df18ec023b8891d8a46a
+  relationship: builds-on
+  note: Earlier central bounds include the dimension limit at length 32. We use the
+    equality classification to transport the witnesses.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5d33504504a27df0b21a6fa13a81a6261f903bf/results/pair-moment
+  relationship: builds-on
+  note: The paired fourth-moment library shares CodeSpec, Moments and Universal. Projection
+    and generation in subcodes are treated here.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/07725e890628d3189b0e930a7cffec02674656d8
+  relationship: builds-on
+  note: Shared through short31. A sharp dimension bound for binary codes of length
+    48 with weights 20, 24 and 28. Shares CodeSpec and Moments. No length-48 classification
+    theorem is imported.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a66dafd2b0005ef0cb0522b60a2de4c78d5ffb5c/results/transfer
+  relationship: independent
+  note: A dimension transfer for complementary divisible codes applies at length 32.
+    Its conclusion concerns existence. No proofs are imported from that project.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/blob/ca3007332d65a8ca0196421b19ac6a4f57dc2481/ComplementTransfer.lean
+  relationship: independent
+  note: Earlier version of the same transfer result. The present proof establishes
+    the classification inputs independently of the transfer file.
+- id: https://github.com/cslib-community/cslib-frontier/blob/4ddd6bddd85bd2d68e9eca7b7c6779dd1e1fdb65/CslibFrontier/Foundations/Data/Code/Krawtchouk.lean
+  relationship: independent
+  note: Independent background. Cslib Frontier binary Krawtchouk inequalities. Related
+    general inequalities with a different code interface. No source or proof is imported.
+- id: https://github.com/cslib-community/cslib-frontier/blob/4ddd6bddd85bd2d68e9eca7b7c6779dd1e1fdb65/CslibFrontier/Foundations/Data/Code/MacWilliams.lean
+  relationship: independent
+  note: Cslib Frontier MacWilliams identity. The length-31 project contains separate
+    MacWilliams and design modules. They are not used here.

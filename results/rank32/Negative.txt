@@ -1,0 +1,88 @@
+import RanksSolution
+
+open ThreeWeight.Ranks
+open scoped Classical
+
+-- Each example deliberately changes one target.
+
+example (n : ℕ) (C D : Code n) (h : D ≤ C) (f : Form D) (j : ℤ) :
+    2*j*mult D f + n ≤ collisions C + j*(j-1)*2^(Module.finrank F C - Module.finrank F D) :=
+  ThreeWeight.Ranks.projection n C D h f j
+
+example (n : ℕ) (C D : Code n) (h : D ≤ C) (l : light C D)
+    (b : ℤ) (hb : 0 ≤ b) (wide : ∀ x : D, x ≠ 0 → (n:ℤ) - 2 * wt x.val ≤ b)
+    (f : Form C) :
+    (2:ℤ)^Module.finrank F C * (mult C f + mult C 0) ≤
+    1 * ((2:ℤ)^Module.finrank F D * b + n - b) :=
+  ThreeWeight.Ranks.light_multiplicity n C D h l b hb wide f
+
+example (n : ℕ) (C D : Code n) (h : D ≤ C) (l : light C D)
+    (a b : ℤ) (wide : ∀ x : C, 2 * (wt x.val : ℤ) ≤ n+b)
+    (bound : ∀ x : D, x ≠ 0 → ((n:ℤ) - 2 * wt x.val)^2 ≤ a) :
+    (2:ℤ)^Module.finrank F C * (collisions C + b * mult C 0) ≤
+    (2:ℤ)^Module.finrank F D * (a + b * mult D 0) + n^2 - 2*a :=
+  ThreeWeight.Ranks.two_moments n C D h l a b wide bound
+
+example (n : ℕ) (C D : Code n) (h : D ≤ C) (l : light C D)
+    (a b j : ℤ) (hb : 0 ≤ b) (hj : 0 < j) (wide : ∀ x : C, 2 * (wt x.val : ℤ) ≤ n+b)
+    (bound : ∀ x : D, x ≠ 0 → ((n:ℤ) - 2 * wt x.val)^2 ≤ a)
+    (large : b ≤ 2*j*2^(Module.finrank F C - Module.finrank F D)) :
+    (2:ℤ)^Module.finrank F C * (2*(n+b*mult C 0)-b*(j-1)) ≤
+    2*(2^Module.finrank F D * a + n^2 - a) :=
+  ThreeWeight.Ranks.quotient n C D h l a b j hb hj wide bound large
+
+example (n : ℕ) (C D : Code n) (h : D ≤ C)
+    (r : ℕ) (rank : Module.finrank F C ≤ Module.finrank F D + r)
+    (s : uniquePairs C) (b : ℤ) (wide : ∀ x : D, 2*(wt x.val : ℤ) ≤ n+b)
+    (strict : (b+1)^2 < 4 * ((n : ℤ) - 2 * 2^r + b * mult D 0)) :
+    Submodule.span F {x : D | 2 * wt x.val < n-1} = ⊤ :=
+  ThreeWeight.Ranks.generate n C D h r rank s b wide strict
+
+example (C D : Code 32) (h : D ≤ C) (l : light C D)
+    (w : window C) (k : 6 ≤ Module.finrank F C)
+    (gap : Module.finrank F D + 2 ≤ Module.finrank F C) :
+    Module.finrank F C = 6 ∧ Module.finrank F D = 5 ∧ mult C 0 = 0 :=
+  ThreeWeight.Ranks.drop_two C D h l w k gap
+
+example (C : Code 31) (w : window C) (k : 6 ≤ Module.finrank F C) :
+    Module.finrank F C ≤ Module.finrank F (Submodule.span F {x | x ∈ C ∧ wt x < 16}) + 0 :=
+  ThreeWeight.Ranks.interval31 C w k
+
+example (D : Code 32) (w : weights D) (z : 0 < mult D 0) (h : Module.finrank F D = 5) :
+    Module.finrank F (twelves D) ≠ 2 :=
+  ThreeWeight.Ranks.gap_at_five D w z h
+
+example (K V : Type) [Field K] [AddCommGroup V] [Module K V] [Module.Finite K V]
+    (S : Set V) (D : Submodule K V) (hs : S ⊆ D) (u v : ℕ)
+    (hu : u ≤ Module.finrank K (Submodule.span K S))
+    (hv : v + Module.finrank K (Submodule.span K S) ≤ Module.finrank K D) :
+    ∃ E : Submodule K V, E ≤ D ∧ Module.finrank K E = u + v + 1 ∧
+      Module.finrank K (Submodule.span K (S ∩ (E : Set V))) = u :=
+  ThreeWeight.Ranks.restrict_rank K V S D hs u v hu hv
+
+example (C : Code 32) (w : weights C) (h : Module.finrank F C = 10) (k r : ℕ) :
+    attained C k r ↔
+    k ≤ 10 ∧ r ≤ k ∧ (k = 5 → zeros C = 1 → r ≠ 0) ∧
+    (k = 6 → 4 + zeros C ≤ r) ∧ (k = 7 → 6 + zeros C ≤ r) ∧
+    (8 ≤ k → r = k) :=
+  ThreeWeight.Ranks.spectrum32 C w h k r
+
+example (C : Code 32) (w : weights C) (h : Module.finrank F C = 10) :
+    (∀ D : Code 32, D ≤ C → 7 ≤ Module.finrank F D + zeros C → twelves D = D) ∧
+    ∃ D : Code 32, D ≤ C ∧ Module.finrank F D + zeros C = 7 ∧ twelves D < D :=
+  ThreeWeight.Ranks.threshold32 C w h
+
+example (C : Code 31) (d : ∀ x : C, x ≠ 0 → 12 ≤ wt x.val)
+    (h : Module.finrank F C = 10) (k r : ℕ) :
+    attained C k r ↔
+    k ≤ 10 ∧ r ≤ k ∧ (k = 5 → r ≠ 1) ∧ (k = 6 → 4 ≤ r) ∧
+    (7 ≤ k → r = k) :=
+  ThreeWeight.Ranks.spectrum31 C d h k r
+
+example (D : Code 31) (d : ∀ x : D, x ≠ 0 → 12 ≤ wt x.val)
+    (h : Module.finrank F D = 10) :
+    ∃ C : Code 31, C ≤ D ∧ Module.finrank F C = 6 ∧
+    Nat.card {x : C // wt x.val = 12} = 22 ∧ Nat.card {x : C // wt x.val = 16} = 25 ∧
+    Nat.card {x : C // wt x.val = 20} = 17 ∧
+    Module.finrank F (twelves C) = 5 ∧ twelves C < C :=
+  ThreeWeight.Ranks.extremal31 D d h

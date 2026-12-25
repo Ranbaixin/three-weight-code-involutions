@@ -1,0 +1,24 @@
+{
+  "challenge_module": "RanksChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "RanksSolution",
+  "theorem_names": [
+    "ThreeWeight.Ranks.projection",
+    "ThreeWeight.Ranks.light_multiplicity",
+    "ThreeWeight.Ranks.two_moments",
+    "ThreeWeight.Ranks.quotient",
+    "ThreeWeight.Ranks.generate",
+    "ThreeWeight.Ranks.drop_two",
+    "ThreeWeight.Ranks.interval31",
+    "ThreeWeight.Ranks.gap_at_five",
+    "ThreeWeight.Ranks.restrict_rank",
+    "ThreeWeight.Ranks.spectrum32",
+    "ThreeWeight.Ranks.threshold32",
+    "ThreeWeight.Ranks.spectrum31",
+    "ThreeWeight.Ranks.extremal31"
+  ]
+}

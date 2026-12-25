@@ -1,0 +1,110 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Ranks of weight-twelve spans in subcodes of binary codes of lengths 31 and
+  32
+abstract: For each ten-dimensional binary code of length 32 with nonzero weights in
+  {12,16,20}, determine every pair consisting of a subcode dimension and the rank
+  of the span of its weight-twelve words. There are 29 pairs in full support and 26
+  with a zero coordinate. The latter spectrum holds for every binary code of length
+  31, dimension ten and minimum distance at least twelve. We prove sharp generation
+  thresholds, an internal gap at dimension five, and general projection and moment
+  bounds.
+version: 5.5.0-rc.8543ca80f1
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+- subcodes
+- generation
+- weight distributions
+references:
+- type: software
+  title: A missing position in the minimum supports of binary codes of length 32
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a698599030e59dee7168becbcb9f56ae8c2a66da/results/missed32
+  authors:
+  - family-names: Ranbaixin
+- type: article
+  title: Classification of Optimal Binary Self-Orthogonal Codes
+  url: https://combinatorialpress.com/article/jcmcc/Volume%20059/vol-059-paper%203.pdf
+  authors:
+  - family-names: Bouyukliev
+    given-names: I.
+  - family-names: Bouyuklieva
+    given-names: S.
+  - family-names: Gulliver
+    given-names: T. A.
+  - family-names: Östergård
+    given-names: P. R. J.
+- type: article
+  title: Minimum lengths for codes with given minimal primal and dual distance
+  url: https://www.moi.math.bas.bg/oc2009/a4.pdf
+  authors:
+  - family-names: Bouyukliev
+    given-names: I.
+  - family-names: Jacobsson
+    given-names: E.
+- type: article
+  title: Divisible minimal codes
+  url: https://arxiv.org/abs/2312.00885v3
+  authors:
+  - family-names: Chubenko
+    given-names: V.
+  - family-names: Kurz
+    given-names: S.
+- type: article
+  title: On strongly walk regular graphs, triple sum sets and their codes
+  url: https://doi.org/10.1007/s10623-022-01118-z
+  authors:
+  - family-names: Kiermaier
+    given-names: M.
+  - family-names: Kurz
+    given-names: S.
+  - family-names: Solé
+    given-names: P.
+  - family-names: Stoll
+    given-names: M.
+  - family-names: Wassermann
+    given-names: A.
+- type: article
+  title: Shortened Linear Codes From APN and PN Functions
+  url: https://doi.org/10.1109/TIT.2022.3145519
+  authors:
+  - family-names: Xiang
+    given-names: C.
+  - family-names: Tang
+    given-names: C.
+  - family-names: Ding
+    given-names: C.
+- type: article
+  title: Quadratic Forms, Generalized Hamming Weights of Codes and Curves with Many
+    Points
+  url: https://doi.org/10.1006/jnth.1996.0086
+  authors:
+  - family-names: van der Geer
+    given-names: Gerard
+  - family-names: van der Vlugt
+    given-names: Marcel
+- type: article
+  title: Combinatorial t-designs from special functions
+  url: https://doi.org/10.1007/s12095-020-00442-2
+  authors:
+  - family-names: Ding
+    given-names: C.
+  - family-names: Tang
+    given-names: C.
+- type: article
+  title: Generalized Hamming weights for linear codes
+  url: https://doi.org/10.1109/18.133259
+  authors:
+  - family-names: Wei
+    given-names: V. K.
+- type: article
+  title: Power moment identities on weight distributions in error correcting codes
+  url: https://doi.org/10.1016/S0019-9958(63)90189-X
+  authors:
+  - family-names: Pless
+    given-names: V.
