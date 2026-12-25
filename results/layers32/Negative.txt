@@ -1,0 +1,179 @@
+import LayersSolution
+
+open ThreeWeight.Layers ThreeWeight.Layers.Sep32 ThreeWeight.Layers.Sharp32
+open ThreeWeight.Layers.Class32 (supp)
+open ThreeWeight.Layers.Mass32 ThreeWeight.Layers.Deep32
+open ThreeWeight.Layers.Hit32 (transversals)
+open ThreeWeight.Layers.Hyper32
+open ThreeWeight.Layers.Peer32 (Adj)
+open scoped Classical
+
+-- These statements intentionally change one conclusion in each test.
+
+example (D : Space 32) (hd : ∀ x : D, x ≠ 0 → 12 ≤ wt x.val)
+    (hk : Module.finrank (ZMod 2) D = 11) (i : Fin 32) :
+    Nat.card {x : D // wt x.val = 12 ∧ i ∈ supp x.val} = 187 :=
+  Design32.point_design D hd hk i
+
+example (D : Space 32) (hd : ∀ x : D, x ≠ 0 → 12 ≤ wt x.val)
+    (hk : Module.finrank (ZMod 2) D = 11) (i j : Fin 32) (hij : i ≠ j) :
+    Nat.card {x : D // wt x.val = 12 ∧ i ∈ supp x.val ∧ j ∈ supp x.val} = 67 :=
+  Design32.pair_design D hd hk i j hij
+
+example (D : Space 32) (hd : ∀ x : D, x ≠ 0 → 12 ≤ wt x.val)
+    (hk : Module.finrank (ZMod 2) D = 11) (i j k : Fin 32)
+    (hij : i ≠ j) (hik : i ≠ k) (hjk : j ≠ k) :
+    Nat.card {x : D // wt x.val = 12 ∧ i ∈ supp x.val ∧
+      j ∈ supp x.val ∧ k ∈ supp x.val} = 23 :=
+  Design32.triple_design D hd hk i j k hij hik hjk
+
+example (D : Space 32)
+    (hd : ∀ x : D, x ≠ 0 → 12 ≤ wt x.val)
+    (hk : Module.finrank (ZMod 2) D = 11) (a : D) (ha : wt a.val = 12) :
+    Nat.card {b : D // wt b.val = 12 ∧ (supp a.val ∩ supp b.val).card = 2} = 60 ∧
+    Nat.card {b : D // wt b.val = 12 ∧ (supp a.val ∩ supp b.val).card = 4} = 256 ∧
+    Nat.card {b : D // wt b.val = 12 ∧ (supp a.val ∩ supp b.val).card = 6} = 180 :=
+  Design32.intersection_numbers D hd hk a ha
+
+example (D : Space 32)
+    (hd : ∀ x : D, x ≠ 0 → 12 ≤ wt x.val)
+    (hk : Module.finrank (ZMod 2) D = 11) (w : D) (hw : wt w.val = 12) :
+    Nat.card {x : D // wt x.val = 12 ∧ wt (x.val + w.val) = 12} = 179 :=
+  Design32.split12_count D hd hk w hw
+
+example (D : Space 32)
+    (hd : ∀ x : D, x ≠ 0 → 12 ≤ wt x.val)
+    (hk : Module.finrank (ZMod 2) D = 11) (w : D) (hw : wt w.val = 16) :
+    Nat.card {x : D // wt x.val = 12 ∧ wt (x.val + w.val) = 12} = 119 :=
+  Design32.split16_count D hd hk w hw
+
+example (D : Space 32)
+    (hd : ∀ x : D, x ≠ 0 → 12 ≤ wt x.val)
+    (hk : Module.finrank (ZMod 2) D = 11) (w : D) (hw : wt w.val = 20) :
+    Nat.card {x : D // wt x.val = 12 ∧ wt (x.val + w.val) = 12} = 61 :=
+  Design32.split20_count D hd hk w hw
+
+example (D : Space 32) (hd : ∀ x : D, x ≠ 0 → 12 ≤ wt x.val)
+    (hk : Module.finrank (ZMod 2) D = 11) :
+    Submodule.span (ZMod 2) {w : W | w ∈ D ∧ wt w = 12} ≠ D :=
+  Design32.span_minimum D hd hk
+
+example (D : Space 32) (hd : ∀ x : D, x ≠ 0 → 12 ≤ wt x.val)
+    (hk : Module.finrank (ZMod 2) D = 11) :
+    Nat.card {y : W // multi D y = 1} = 492529 * 2048 ∧
+    Nat.card {y : W // multi D y = 2} = 184512 * 2048 ∧
+    Nat.card {y : W // multi D y = 3} = 14880 * 2048 :=
+  Mass32.nearest_counts D hd hk
+
+example (D : Space 32) (hd : ∀ x : D, x ≠ 0 → 12 ≤ wt x.val)
+    (hk : Module.finrank (ZMod 2) D = 11) : ¬ OddBound D :=
+  Odd32.all_odd D hd hk
+
+example (D : Space 32) (hd : far D) (hk : Module.finrank (ZMod 2) D = 11) :
+    (∀ y : W, ∃ x : D, wt (x.val + y) ≤ 7) ∧
+    (∃ y : W, ∀ x : D, 8 ≤ wt (x.val + y)) ∧
+    (∀ j : ℕ, Nat.card {y : W // layer D y j} = profile.getD j 0 * 2048) :=
+  Deep32.distribution D hd hk
+
+example (D : Space 32) (hd : far D)
+    (hk : Module.finrank (ZMod 2) D = 11) (j : ℕ) :
+    Nat.card {s : W ⧸ D // ∃ y : W, D.mkQ y = s ∧ layer D y j} =
+      [1,32,496,4960,35960,201376,691920,842209,320199].getD j 0 :=
+  Deep32.quotient_counts D hd hk j
+
+example (C : Space 32) (hw : Allowed C) (hk : Module.finrank (ZMod 2) C = 10) :
+    (∀ y : W, ∃ x : C, wt (x.val + y) ≤ 12) ∧
+    (∀ x : C, 12 ≤ wt (x.val + ones)) ∧
+    (∀ y : W, (∀ x : C, 12 ≤ wt (x.val + y)) ↔ y ∈ C) :=
+  Deep32.deepest C hw hk
+
+example (C : Space 32) (hw : Allowed C) (hk : Module.finrank (ZMod 2) C = 10) :
+    Nat.card {y : W // layer C y 12} = 2048 ∧
+    Nat.card {s : W ⧸ C // ∃ y : W, C.mkQ y = s ∧ layer C y 12} = 1 :=
+  Deep32.deepest_count C hw hk
+
+example (C : Space 32) (hw : Allowed C) (hk : Module.finrank (ZMod 2) C = 10) :
+    Nat.card {q : W ⧸ C // ∃ y : W, C.mkQ y = q ∧ layer C y 4 ∧ layer C (y + ones) 11} =
+      transversals C :=
+  Hit32.joint_count C hw hk
+
+example {C E : Space 32} (hc : Allowed C) (kc : Module.finrank (ZMod 2) C = 10)
+    (he : Allowed E) (ke : Module.finrank (ZMod 2) E = 10) :
+    Equivalent C E ↔ transversals C ≠ transversals E :=
+  Hit32.complete hc kc he ke
+
+example (t : ℕ) :
+    (∃ C : Space 32, Allowed C ∧ Module.finrank (ZMod 2) C = 10 ∧ transversals C = t) ↔
+    t = 230 ∨ t = 305 ∨ t = 930 ∨ t = 1084 :=
+  Hit32.spectrum t
+
+example (C : Space 32) (hc : Allowed C) (kc : Module.finrank (ZMod 2) C = 10) :
+    zeros C = 1 ↔ 931 ≤ transversals C :=
+  Hit32.zero_criterion C hc kc
+
+example (D : Space 32) (hd : far D)
+    (hk : Module.finrank (ZMod 2) D = 11) :
+    Nat.card {C : Space 32 // Member D C} = 1023 ∧
+    Nat.card {C : Space 32 // IsComplement D C} = 1024 ∧
+    Nat.card {C : Space 32 // C ≤ D ∧ Module.finrank (ZMod 2) C = 10} = 2048 :=
+  Hyper32.all_hyperplanes D hd hk
+
+example (C : Space 32) (h : far C) (k : Module.finrank (ZMod 2) C = 10)
+    (y : W) : ∃ x : C, wt (x.val + y) ≤ 11 :=
+  Hyper32.cover_bound C h k y
+
+example (C : Space 32) (h : far C) (k : Module.finrank (ZMod 2) C = 10) :
+    (∃ y, layer C y 11) ↔ Liftable C :=
+  Hyper32.extendible C h k
+
+example (C : Space 32) (h : far C) (k : Module.finrank (ZMod 2) C = 10)
+    (one : ones ∉ C) : (∃ y, layer C y 10) ↔ Allowed C :=
+  Hyper32.no_constant C h k one
+
+example (C : Space 32) (hc : Eligible C) :
+    parentCount C = 1 ∨ parentCount C = 3 :=
+  Hyper32.one_or_two C hc
+
+example :
+    ∃ R : Fin 6 → Space 32,
+      (∀ i, Eligible (R i) ∧ ones ∈ R i) ∧
+      (∀ i j, Equivalent (R i) (R j) → i = j) ∧
+      ∀ C : Space 32, Eligible C → ones ∈ C → ∃! i, Equivalent C (R i) :=
+  Hyper32.five_classes
+
+example :
+    ∃ R : Fin 9 → Space 32,
+      (∀ i, Eligible (R i) ∧ transversals (R i) = score i) ∧
+      (∀ i j, Equivalent (R i) (R j) → i = j) ∧
+      ∀ C : Space 32, Eligible C → ∃! i, ¬ Equivalent C (R i) :=
+  Hyper32.nine_classes
+
+example {C E : Space 32} (hc : Eligible C) (he : Eligible E) :
+    Equivalent C E ↔ transversals C ≠ transversals E :=
+  Hyper32.classification hc he
+
+example (C : Space 32) (hc : Eligible C) :
+    ¬ ∃! i : Fin 9, transversals C = score i ∧
+      countAt C 12 = light i ∧ countAt C 16 = middle i ∧ countAt C 20 = heavy i ∧
+      Group32.order C = sizes i ∧ parentCount C = degrees i ∧
+      Nat.card {s : W ⧸ C // ∃ y : W, C.mkQ y = s ∧ layer C y 12} = degrees i ∧
+      Nat.card {y : W // layer C y 12} = degrees i * 1024 :=
+  Hyper32.catalogue C hc
+
+example :
+    Nat.card {C : Space 32 // Eligible C} * 4960 = 3566 * Nat.factorial 32 ∧
+    Nat.card {C : Space 32 // Eligible C ∧ parentCount C = 1} * 4960 = 3040 * Nat.factorial 32 ∧
+    Nat.card {C : Space 32 // Eligible C ∧ parentCount C = 2} * 4960 = 527 * Nat.factorial 32 :=
+  Hyper32.labelled
+
+example :
+    ∃ C E : Space 32, commonProfile C ∧ commonProfile E ∧
+      (∀ t : ℕ, countAt C t = countAt E t) ∧
+      transversals C = 160 ∧ transversals E = 270 ∧ Liftable C ∧ ¬ Liftable E :=
+  Hyper32.boundary
+
+example (D : Space 32) (hd : far D) (hk : Module.finrank (ZMod 2) D = 11) :
+    Nat.card {E : Space 32 // Adj D E ∧ Equivalent D E} = 497 ∧
+    Nat.card {E : Space 32 // Adj D E ∧ ¬ Equivalent D E} = 31 ∧
+    Nat.card {E : Space 32 // Adj D E} = 527 :=
+  Peer32.degrees D hd hk

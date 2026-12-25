@@ -1,0 +1,148 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Extendible binary codes of length 32, their covering layers and their parents
+abstract: Every binary linear code of length 32, dimension ten and minimum distance at least
+  12 has covering radius at most 12. Equality holds exactly when an
+  eleven-dimensional code of minimum distance at least 12 contains it on the same
+  coordinates. The number of four-sets meeting every weight-20 support
+  distinguishes the nine equality classes. Equal weight enumerators need not imply
+  equal extendibility. We count labelled parents and determine the distance
+  layers. In each parent, the minimum-weight supports form a 3-(32,12,22) design.
+  Each block meets 60, 255 and 180 other blocks in 2, 4 and 6 points,
+  respectively. Each labelled parent intersects 496 other parents of its own
+  permutation type and 31 of the other type in dimension ten.
+version: 5.6.0-rc.47639db4eb
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+- binary linear codes
+- covering radius
+- block designs
+- code equivalence
+references:
+- type: software
+  title: Four equivalence classes of extremal binary three-weight codes of length
+    32
+  url: https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5b03fa2e36fa4416cd42e3bd2340ebb8b403c24/results/all32
+  authors:
+  - family-names: Ranbaixin
+- type: article
+  title: Infinite families of 2-designs and 3-designs from linear codes
+  url: https://arxiv.org/abs/1607.04813v1
+  authors:
+  - family-names: Ding
+    given-names: C.
+  - family-names: Li
+    given-names: C.
+- type: article
+  title: The Covering Radius of Cyclic Codes of Length up to 31
+  url: https://neilsloane.com/doc/Me120.pdf
+  authors:
+  - family-names: Downie
+    given-names: D. E.
+  - family-names: Sloane
+    given-names: N. J. A.
+- type: article
+  title: The Newton radius and covering radius of some binary and ternary linear codes
+  url: https://www.moi.math.bas.bg/~tsonka/nutable.pdf
+  authors:
+  - family-names: Baicheva
+    given-names: T.
+- type: article
+  title: Optimal Subcodes of Self-Dual Codes and Their Optimum Distance Profiles
+  url: https://arxiv.org/abs/1203.1527v4
+  authors:
+  - family-names: Freibert
+    given-names: F.
+  - family-names: Kim
+    given-names: J.-L.
+- type: article
+  title: Construction and Weight Distributions of Binary Linear Codes Based on Deep
+    Holes
+  url: https://doi.org/10.4236/am.2023.1410040
+  authors:
+  - family-names: Yang
+    given-names: Y.
+  - family-names: Qiu
+    given-names: W.
+- type: article
+  title: The classification of flats in PG(9,2) which are external to the Grassmannian
+    G1,4,2
+  url: https://doi.org/10.1007/s10623-004-4855-6
+  authors:
+  - family-names: Shaw
+    given-names: R.
+  - family-names: Maks
+    given-names: J. G.
+  - family-names: Gordon
+    given-names: N. A.
+- type: article
+  title: Optimal binary linear codes of length ≤ 30
+  url: https://doi.org/10.1016/S0012-365X(99)00135-1
+  authors:
+  - family-names: Jaffe
+    given-names: D. B.
+- type: article
+  title: Minimum lengths for codes with given minimal primal and dual distance
+  url: https://www.moi.math.bas.bg/oc2009/a4.pdf
+  authors:
+  - family-names: Bouyukliev
+    given-names: I.
+  - family-names: Jacobsson
+    given-names: E.
+- type: article
+  title: Weight distributions of cosets of two-error-correcting binary BCH codes,
+    extended or not
+  url: https://doi.org/10.1109/18.333859
+  authors:
+  - family-names: Charpin
+    given-names: P.
+- type: article
+  title: The permutation group of affine-invariant extended cyclic codes
+  url: https://doi.org/10.1109/18.556607
+  authors:
+  - family-names: Berger
+    given-names: T. P.
+  - family-names: Charpin
+    given-names: P.
+- type: article
+  title: Cyclic completely regular codes C₁,₅
+  url: https://doi.org/10.1007/s10623-026-01860-8
+  authors:
+  - family-names: Rifà
+    given-names: J.
+  - family-names: Zinoviev
+    given-names: V.
+- type: article
+  title: The [32,10,12] TFCI code
+  url: https://aeb.win.tue.nl/codes/tfci/tfci.pdf
+  authors:
+  - family-names: Brouwer
+    given-names: A. E.
+- type: article
+  title: On strongly walk regular graphs, triple sum sets and their codes
+  url: https://doi.org/10.1007/s10623-022-01118-z
+  authors:
+  - family-names: Kiermaier
+    given-names: M.
+  - family-names: Kurz
+    given-names: S.
+  - family-names: Solé
+    given-names: P.
+  - family-names: Stoll
+    given-names: M.
+  - family-names: Wassermann
+    given-names: A.
+- type: article
+  title: Divisible minimal codes
+  url: https://arxiv.org/abs/2312.00885v3
+  authors:
+  - family-names: Chubenko
+    given-names: V.
+  - family-names: Kurz
+    given-names: S.

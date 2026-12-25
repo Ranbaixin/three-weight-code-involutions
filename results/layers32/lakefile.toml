@@ -1,0 +1,287 @@
+name = "ThreeWeightCodes"
+version = "1.0.0"
+defaultTargets = ["LayersSolution"]
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+[[lean_lib]]
+name = "CodeSpec"
+[[lean_lib]]
+name = "Moments"
+[[lean_lib]]
+name = "Universal"
+[[lean_lib]]
+name = "Cubic"
+[[lean_lib]]
+name = "PairRigidity"
+[[lean_lib]]
+name = "Sharp32"
+[[lean_lib]]
+name = "Distribution32"
+[[lean_lib]]
+name = "Complement32Defs"
+[[lean_lib]]
+name = "Complement32Basic"
+[[lean_lib]]
+name = "Complement32Graph"
+[[lean_lib]]
+name = "Complement32Count"
+[[lean_lib]]
+name = "Complement32"
+[[lean_lib]]
+name = "Equiv32"
+[[lean_lib]]
+name = "Sep32Defs"
+[[lean_lib]]
+name = "Sep32Coset"
+[[lean_lib]]
+name = "Sep32Rotation"
+[[lean_lib]]
+name = "Sep32Normalize"
+[[lean_lib]]
+name = "Sep32"
+[[lean_lib]]
+name = "Orbit32Defs"
+[[lean_lib]]
+name = "Orbit32Span"
+[[lean_lib]]
+name = "Orbit32Weight"
+[[lean_lib]]
+name = "Orbit32Parent3"
+[[lean_lib]]
+name = "Orbit32Parent5"
+[[lean_lib]]
+name = "Orbit32Reduction"
+[[lean_lib]]
+name = "Orbit32Moves"
+[[lean_lib]]
+name = "Orbit32Action3"
+[[lean_lib]]
+name = "Orbit32Action5"
+[[lean_lib]]
+name = "Orbit32"
+[[lean_lib]]
+name = "Proj32Defs"
+[[lean_lib]]
+name = "Proj32Fourier"
+[[lean_lib]]
+name = "Proj32Spectrum"
+[[lean_lib]]
+name = "Proj32"
+[[lean_lib]]
+name = "Clique32Defs"
+[[lean_lib]]
+name = "Clique32Rows"
+[[lean_lib]]
+name = "Clique32"
+[[lean_lib]]
+name = "Anchor32"
+[[lean_lib]]
+name = "Split32"
+[[lean_lib]]
+name = "Frame32"
+[[lean_lib]]
+name = "Grid32"
+[[lean_lib]]
+name = "Inject32"
+[[lean_lib]]
+name = "Reframe32"
+[[lean_lib]]
+name = "Tail32"
+[[lean_lib]]
+name = "Masks32"
+[[lean_lib]]
+name = "Sort32"
+[[lean_lib]]
+name = "Reduce32"
+[[lean_lib]]
+name = "Fit32"
+[[lean_lib]]
+name = "Cells32"
+[[lean_lib]]
+name = "Four32"
+[[lean_lib]]
+name = "Residue19Moment"
+[[lean_lib]]
+name = "Puncture32Residual"
+[[lean_lib]]
+name = "Puncture32Parity"
+[[lean_lib]]
+name = "Puncture32"
+[[lean_lib]]
+name = "ClassSize32"
+[[lean_lib]]
+name = "ParentBound32"
+[[lean_lib]]
+name = "Example19"
+[[lean_lib]]
+name = "Short13"
+[[lean_lib]]
+name = "Shorten19"
+[[lean_lib]]
+name = "Short19Elementary"
+[[lean_lib]]
+name = "All32"
+[[lean_lib]]
+name = "Aut32Graph"
+[[lean_lib]]
+name = "Aut32Invariant"
+[[lean_lib]]
+name = "Aut32Table3"
+[[lean_lib]]
+name = "Aut32Table5"
+[[lean_lib]]
+name = "Aut32Moves"
+[[lean_lib]]
+name = "Aut32Group"
+[[lean_lib]]
+name = "Aut32GroupCommon"
+[[lean_lib]]
+name = "Aut32Transfer"
+[[lean_lib]]
+name = "Aut32Mass"
+[[lean_lib]]
+name = "Complete32"
+[[lean_lib]]
+name = "Mass32Defs"
+[[lean_lib]]
+name = "Mass32Geometry"
+[[lean_lib]]
+name = "Mass32Rooted"
+[[lean_lib]]
+name = "Mass32Incidence"
+[[lean_lib]]
+name = "Mass32Moments"
+[[lean_lib]]
+name = "Mass32Parity"
+[[lean_lib]]
+name = "Mass32Layers"
+[[lean_lib]]
+name = "Mass32Tuples"
+[[lean_lib]]
+name = "Design32"
+[[lean_lib]]
+name = "Mass32"
+[[lean_lib]]
+name = "Odd32Bits"
+[[lean_lib]]
+name = "Odd32Cover"
+[[lean_lib]]
+name = "Odd32Frame"
+[[lean_lib]]
+name = "Odd32Test"
+[[lean_lib]]
+name = "Odd32Check3"
+[[lean_lib]]
+name = "Odd32Check5"
+[[lean_lib]]
+name = "Odd32"
+[[lean_lib]]
+name = "Deep32Fibres"
+[[lean_lib]]
+name = "Deep32Profile"
+[[lean_lib]]
+name = "Deep32Base"
+[[lean_lib]]
+name = "Hyper32Defs"
+[[lean_lib]]
+name = "Hyper32Base"
+[[lean_lib]]
+name = "Hyper32Swap"
+[[lean_lib]]
+name = "Hyper32Iso"
+[[lean_lib]]
+name = "DesignSpan32"
+[[lean_lib]]
+name = "Deep32"
+[[lean_lib]]
+name = "Hyper32Rep"
+[[lean_lib]]
+name = "Hit32Defs"
+[[lean_lib]]
+name = "Hit32Words"
+[[lean_lib]]
+name = "Hit32Mask"
+[[lean_lib]]
+name = "Hit32Check0"
+[[lean_lib]]
+name = "Hit32Check1"
+[[lean_lib]]
+name = "Hit32Check2"
+[[lean_lib]]
+name = "Hit32Check3"
+[[lean_lib]]
+name = "Hit32Geometry"
+[[lean_lib]]
+name = "Hit32"
+[[lean_lib]]
+name = "Hyper32Encoder"
+[[lean_lib]]
+name = "Hyper32Sample0"
+[[lean_lib]]
+name = "Hyper32Sample1"
+[[lean_lib]]
+name = "Hyper32Sample2"
+[[lean_lib]]
+name = "Hyper32Sample3"
+[[lean_lib]]
+name = "Hyper32Sample4"
+[[lean_lib]]
+name = "Hyper32Values"
+[[lean_lib]]
+name = "Hyper32GraphBase"
+[[lean_lib]]
+name = "Hyper32GraphCount"
+[[lean_lib]]
+name = "Hyper32Graph310"
+[[lean_lib]]
+name = "Hyper32Graph311"
+[[lean_lib]]
+name = "Hyper32Graph510"
+[[lean_lib]]
+name = "Hyper32Graph511"
+[[lean_lib]]
+name = "Hyper32Graph301"
+[[lean_lib]]
+name = "Hyper32Graph"
+[[lean_lib]]
+name = "Hyper32MassFlags"
+[[lean_lib]]
+name = "Hyper32MassBound"
+[[lean_lib]]
+name = "Hyper32Mass"
+[[lean_lib]]
+name = "Hyper32MassTransfer"
+[[lean_lib]]
+name = "Hyper32Fill"
+[[lean_lib]]
+name = "Hyper32Class"
+[[lean_lib]]
+name = "Hyper32Sample5"
+[[lean_lib]]
+name = "Hyper32Edge"
+[[lean_lib]]
+name = "Hyper32MassLayer"
+[[lean_lib]]
+name = "Hyper32Counts"
+[[lean_lib]]
+name = "Hyper32MassLabels"
+[[lean_lib]]
+name = "Hyper32MassMove"
+[[lean_lib]]
+name = "Hyper32MassJoint"
+[[lean_lib]]
+name = "Hyper32MassAll"
+[[lean_lib]]
+name = "Hyper32Catalogue"
+[[lean_lib]]
+name = "LayersEnvelope"
+[[lean_lib]]
+name = "Peer32Incidence"
+[[lean_lib]]
+name = "Peer32Degree"
+[[lean_lib]]
+name = "LayersSolution"
+[[lean_lib]]
+name = "LayersChallenge"
