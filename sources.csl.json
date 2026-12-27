@@ -1,0 +1,324 @@
+[
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/07725e890628d3189b0e930a7cffec02674656d8",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin07725e890628",
+    "note": "Lean 4 formalization. Git revision 07725e890628d3189b0e930a7cffec02674656d8",
+    "publisher": "GitHub",
+    "title": "A sharp dimension bound for binary codes of length 48 with weights 20, 24 and 28",
+    "type": "software",
+    "version": "07725e890628d3189b0e930a7cffec02674656d8"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/1564bbd9686c0a7440ae3596ec4eedbd840dfe96/results/selfsharp48",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin1564bbd9686c",
+    "note": "Lean 4 formalization. Git revision 1564bbd9686c0a7440ae3596ec4eedbd840dfe96",
+    "publisher": "GitHub",
+    "title": "A sharp bound for doubly even self-complementary binary codes of length 48",
+    "type": "software",
+    "version": "5.2.0-rc.7c5124bb38"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/3934af210549baf2634fa865643a2f10c584e88f/results/p4",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin3934af210549",
+    "note": "Lean 4 formalization. Git revision 3934af210549baf2634fa865643a2f10c584e88f",
+    "publisher": "GitHub",
+    "title": "Sharp column collision and central weight bounds at length 48",
+    "type": "software",
+    "version": "5.2.0-rc.d84681ef31"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/6bf7ca0d2693bb620a53fc97b361f1eb0d81df24/results/sharp-line",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin6bf7ca0d2693",
+    "note": "Lean 4 formalization. Git revision 6bf7ca0d2693bb620a53fc97b361f1eb0d81df24",
+    "publisher": "GitHub",
+    "title": "Four coordinate positions on an affine line in a binary code of length 48",
+    "type": "software",
+    "version": "5.5.0-rc.b1dbe5b7dd"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/bebc54f8fbc8b26e5ab3e537dbdce712a244a63e/results/plane-six",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixinbebc54f8fbc8",
+    "note": "Lean 4 formalization. Git revision bebc54f8fbc8b26e5ab3e537dbdce712a244a63e",
+    "publisher": "GitHub",
+    "title": "Six coordinate positions on an affine plane in the dual of a binary code",
+    "type": "software",
+    "version": "5.2.0-rc.c515fff78b"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/bf874f1c308772527960d20506abfce3b35f74b4/results/flat-extensions",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixinbf874f1c3087",
+    "note": "Lean 4 formalization. Git revision bf874f1c308772527960d20506abfce3b35f74b4",
+    "publisher": "GitHub",
+    "title": "The extension spectrum of six-position planes in binary codes of length 48",
+    "type": "software",
+    "version": "5.5.0-rc.c1ee516650"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/5a26bf18f66075e6efeeed538b67d2afe33152e6/results/flag-hierarchy",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin5a26bf18f660",
+    "note": "Lean 4 formalization. Git revision 5a26bf18f66075e6efeeed538b67d2afe33152e6",
+    "publisher": "GitHub",
+    "title": "Compatible optimal flags of two binary codes at length 48",
+    "type": "software",
+    "version": "5.3.1-rc.8660b4f17c"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/a9e42d8936228455bd95b872dfe47c54418d71a0/results/triple-count",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixina9e42d893622",
+    "note": "Lean 4 formalization. Git revision a9e42d8936228455bd95b872dfe47c54418d71a0",
+    "publisher": "GitHub",
+    "title": "Translated column triples in binary codes of length 48 and dimension eight",
+    "type": "software",
+    "version": "5.7.0-rc.b9s.1"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5b03fa2e36fa4416cd42e3bd2340ebb8b403c24/results/all32",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixinb5b03fa2e36f",
+    "note": "Lean 4 formalization. Git revision b5b03fa2e36fa4416cd42e3bd2340ebb8b403c24",
+    "publisher": "GitHub",
+    "title": "Four equivalence classes of extremal binary three-weight codes of length 32",
+    "type": "software",
+    "version": "5.5.0-rc.e336632189"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/70b018a91c5991613918af09e6b358010a866490/results/short31",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin70b018a91c59",
+    "note": "Lean 4 formalization. Git revision 70b018a91c5991613918af09e6b358010a866490",
+    "publisher": "GitHub",
+    "title": "Optimal binary linear codes of length 31, their extensions and duals",
+    "type": "software",
+    "version": "5.5.0-rc.20fe3b123f"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/091ed00cb3a73479eff9cb6dc79dedcc3e699905/results/layers32",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin091ed00cb3a7",
+    "note": "Lean 4 formalization. Git revision 091ed00cb3a73479eff9cb6dc79dedcc3e699905",
+    "publisher": "GitHub",
+    "title": "Extendible binary codes of length 32, their covering layers and their parents",
+    "type": "software",
+    "version": "5.6.0-rc.47639db4eb"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/71a6fc80472392de89286a99d0f87ee7c3a3ab7a/results/geometry32",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin71a6fc804723",
+    "note": "Lean 4 formalization. Git revision 71a6fc80472392de89286a99d0f87ee7c3a3ab7a",
+    "publisher": "GitHub",
+    "title": "Intersections, antipodes and graph symmetries of binary codes of length 32",
+    "type": "software",
+    "version": "5.5.0-rc.3c10d478ce"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/a698599030e59dee7168becbcb9f56ae8c2a66da/results/missed32",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixina698599030e5",
+    "note": "Lean 4 formalization. Git revision a698599030e59dee7168becbcb9f56ae8c2a66da",
+    "publisher": "GitHub",
+    "title": "A missing position in the minimum supports of binary codes of length 32",
+    "type": "software",
+    "version": "5.5.0-rc.4f74b596a3"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/db890ac47b84a4d1ed8899e8f895e06d86dad8e1/results/rebuild32",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixindb890ac47b84",
+    "note": "Lean 4 formalization. Git revision db890ac47b84a4d1ed8899e8f895e06d86dad8e1",
+    "publisher": "GitHub",
+    "title": "Reconstructing binary codes of length 32 from their minimum supports",
+    "type": "software",
+    "version": "5.5.0-rc.b4e378d6ae"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/25b8b64c79877e19a6fe0eb375bc4f3728d39cf3/results/rank32",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin25b8b64c7987",
+    "note": "Lean 4 formalization. Git revision 25b8b64c79877e19a6fe0eb375bc4f3728d39cf3",
+    "publisher": "GitHub",
+    "title": "Ranks of weight-twelve spans in subcodes of binary codes of lengths 31 and 32",
+    "type": "software",
+    "version": "5.5.0-rc.8543ca80f1"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/20f65804df4f29a3df11abf5afcaf6beea2726ee/results/exact48",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin20f65804df4f",
+    "note": "Lean 4 formalization. Git revision 20f65804df4f29a3df11abf5afcaf6beea2726ee",
+    "publisher": "GitHub",
+    "title": "Four affine classes of cubic signs with 164 positive values in nine variables",
+    "type": "software",
+    "version": "5.2.0-rc.7e695a1f4a"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/eb1a92e5d3e83e8ee8245fb05d8d3264d148740d/results/twist48",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixineb1a92e5d3e8",
+    "note": "Lean 4 formalization. Git revision eb1a92e5d3e83e8ee8245fb05d8d3264d148740d",
+    "publisher": "GitHub",
+    "title": "Six-dimensional sections of cubic signs of sum -184",
+    "type": "software",
+    "version": "5.5.0-rc.a18d6c4c45"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/9751004c469015f77bfb67bb945adad39dc65884/results/distance42",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin9751004c4690",
+    "note": "Lean 4 formalization. Git revision 9751004c469015f77bfb67bb945adad39dc65884",
+    "publisher": "GitHub",
+    "title": "Weight 28 in binary codes of length 42 and minimum distance at least 20",
+    "type": "software",
+    "version": "5.5.0-rc.36562f8bc1"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/251a294fe87b3eaf2bb4e3abfbe304702c2e404d/results/heavy42",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin251a294fe87b",
+    "note": "Lean 4 formalization. Git revision 251a294fe87b3eaf2bb4e3abfbe304702c2e404d",
+    "publisher": "GitHub",
+    "title": "The joint spectrum of a heavy word and the positive weight-28 frequency in length 42",
+    "type": "software",
+    "version": "5.5.0-rc.e7cfaed7d5"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/b3d9404e59256f296b92d05609049e7417ad46c5/results/central-moments",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixinb3d9404e5925",
+    "note": "Lean 4 formalization. Git revision b3d9404e59256f296b92d05609049e7417ad46c5",
+    "publisher": "GitHub",
+    "title": "Dimension and divisibility obstructions for binary central weight sets",
+    "type": "software",
+    "version": "5.6.0-rc.b3d3fc236e"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/5b32b9dbdf925235100af43c76c2f71bd57337f9/results/pair-spectrum",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin5b32b9dbdf92",
+    "note": "Lean 4 formalization. Git revision 5b32b9dbdf925235100af43c76c2f71bd57337f9",
+    "publisher": "GitHub",
+    "title": "Sharp dimensions of binary codes of length t(t-1) with three allowed weights",
+    "type": "software",
+    "version": "5.5.0-rc.a5ee3b589a"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/13e2b7fdbfef9f06c5801627ee7016cc14a3825e/results/switch-motion",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin13e2b7fdbfef",
+    "note": "Lean 4 formalization. Git revision 13e2b7fdbfef9f06c5801627ee7016cc14a3825e",
+    "publisher": "GitHub",
+    "title": "Minimum motion and coset switches on binary groups",
+    "type": "software",
+    "version": "5.5.0-rc.5bf16dfcfb"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/three-weight-code-involutions/tree/0bf846eaf0b831ebd86f49e3dc311b6c182b1764/results/switch-arity",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin0bf846eaf0b8",
+    "note": "Lean 4 formalization. Git revision 0bf846eaf0b831ebd86f49e3dc311b6c182b1764",
+    "publisher": "GitHub",
+    "title": "Pair interpolation and independent triples for switches on binary groups",
+    "type": "software",
+    "version": "5.5.0-rc.dea5e1386f"
+  }
+]
