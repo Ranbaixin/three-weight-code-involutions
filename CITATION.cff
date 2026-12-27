@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite the commit of this software and the relevant proof sources listed in SOURCES.md."
+title: "Finite checks for binary codes of lengths 31 and 32"
+type: software
+authors:
+  - family-names: "Ranbaixin"
+license: MIT
+keywords:
+  - binary linear codes
+  - finite geometry
+  - reproducible computation

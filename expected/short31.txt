@@ -1,0 +1,19 @@
+13,17,18,31 Krawtchouk identities OK
+dual spectrum, packing identities OK 31 2097152
+dual spectrum, packing identities OK 32 2097152
+generators by class under coordinate multipliers (full equivalence uses Lean)
+3 ['1000111010000101110001', '1011110010110100111101', '1110010101111010100111'] {0: 1, 10: 31, 12: 155, 14: 310, 16: 217, 18: 155, 20: 155}
+6 ['1001010010011110101011', '1001101010010000111111', '1100101110100010101011', '1101010100010111010011', '1101010111100100101001', '1111110000100101011001'] {0: 1, 12: 310, 16: 527, 20: 186}
+independent dual coset leaders (min distance, multiplicity) and design incidences 31 {(0, 1): 1, (1, 1): 31, (2, 1): 465, (3, 5): 527} 465
+independent dual coset leaders (min distance, multiplicity) and design incidences 32 {(0, 1): 1, (2, 1): 496, (4, 40): 527, (1, 1): 32, (3, 5): 992} 4960
+6 ['1010010010101101001111', '1011001010111010100011', '1100010101110101001101', '1110100110101101111111', '1111001011010100100101', '1111111011010110010111'] {0: 1, 12: 310, 16: 527, 20: 186}
+independent dual coset leaders (min distance, multiplicity) and design incidences 31 {(0, 1): 1, (1, 1): 31, (2, 1): 465, (3, 5): 527} 465
+independent dual coset leaders (min distance, multiplicity) and design incidences 32 {(0, 1): 1, (2, 1): 496, (4, 40): 527, (1, 1): 32, (3, 5): 992} 4960
+Baicheva table 4.1.1 rows 64-66 OK
+labelled count per class and total conditional on 155 and 2 53050571962438211727261696000000 106101143924876423454523392000000
+weight 12 blocks, four-coordinate through count histogram 1100010101110101001101 [(2, 310), (3, 2480), (4, 9610), (5, 9920), (6, 6665), (7, 2480)]
+refinement candidates, rounds, valid images for 1 fixing zero, group order ([1, 2, 4, 8, 15, 16, 23, 27, 29, 30], 2, [1, 2, 4, 8, 16], 155)
+weight 12 blocks, four-coordinate through count histogram 1111110000100101011001 [(2, 155), (3, 3255), (4, 8060), (5, 11470), (6, 5890), (7, 2635)]
+refinement candidates, rounds, valid images for 1 fixing zero, group order ([1, 2, 4, 8, 15, 16, 23, 27, 29, 30], 2, [1, 2, 4, 8, 16], 155)
+primal syndrome distance counts 1100010101110101001101 (1, 31, 465, 4495, 31465, 169911, 599571, 863226, 417043, 10912, 31, 1)
+primal syndrome distance counts 1111110000100101011001 (1, 31, 465, 4495, 31465, 169911, 599571, 863474, 417043, 10664, 31, 1)

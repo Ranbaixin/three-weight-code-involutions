@@ -1,0 +1,4 @@
+e=3 c=0 A12,A16,A20=(310, 527, 186) orbit=32 stabilizer=155
+e=3 c=1 A12,A16,A20=(246, 527, 250) orbit=992 stabilizer=5
+e=5 c=0 A12,A16,A20=(310, 527, 186) orbit=32 stabilizer=155
+e=5 c=1 A12,A16,A20=(246, 527, 250) orbit=992 stabilizer=5

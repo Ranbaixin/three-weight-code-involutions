@@ -1,0 +1,12 @@
+Parent 3 verified all 2097152 cosets
+Parent 5 verified all 2097152 cosets
+t=230 levels 10,11,12 = 2235,38,1
+t=930 levels 10,11,12 = 10695,32,1
+t=305 levels 10,11,12 = 2312,39,1
+t=1085 levels 10,11,12 = 10943,32,1
+t=270 levels 10,11,12 = 1844,32,1
+t=240 levels 10,11,12 = 4168,62,2
+t=390 levels 10,11,12 = 1784,32,1
+t=280 levels 10,11,12 = 4208,62,2
+t=160 levels 10,11,12 = 1904,64,2
+t=272 levels 10,11,12 = 856,0,0

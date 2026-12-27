@@ -1,0 +1,20 @@
+e=3 c=0 k=5 r=2 A12=3 max-low-index=3
+e=3 c=0 k=5 r=3 A12=7 max-low-index=7
+e=3 c=0 k=6 r=5 A12=21 max-low-index=30
+punctured subcode A0 A12 A16 A20 1 21 25 17
+attainable pairs 26
+e=3 c=1 k=5 r=1 A12=1 max-low-index=1
+e=3 c=1 k=5 r=2 A12=3 max-low-index=3
+e=3 c=1 k=6 r=4 A12=13 max-low-index=15
+e=3 c=1 k=7 r=6 A12=34 max-low-index=59
+attainable pairs 29
+e=5 c=0 k=5 r=2 A12=3 max-low-index=3
+e=5 c=0 k=5 r=3 A12=7 max-low-index=7
+e=5 c=0 k=6 r=5 A12=21 max-low-index=31
+punctured subcode A0 A12 A16 A20 1 21 25 17
+attainable pairs 26
+e=5 c=1 k=5 r=1 A12=1 max-low-index=1
+e=5 c=1 k=5 r=2 A12=3 max-low-index=3
+e=5 c=1 k=6 r=4 A12=13 max-low-index=15
+e=5 c=1 k=7 r=6 A12=34 max-low-index=63
+attainable pairs 29
