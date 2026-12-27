@@ -1,0 +1,20 @@
+name: Full preflight simplex-cosets
+'on':
+  push:
+    branches:
+    - research/v58-preflight-simplex-cosets
+permissions:
+  contents: read
+jobs:
+  mechanical:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: 440f90e4081c
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"authorization_relationship": "I am a responsible author or maintainer",
+        "comparator_config_path": "results/simplex-cosets/comparator.json", "project_path":
+        "results/simplex-cosets"}'

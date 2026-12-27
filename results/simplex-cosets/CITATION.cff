@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+title: Farthest cosets of punctured binary simplex codes
+message: Cite the formalization by its title, author and the full commit you used.
+authors:
+- family-names: Ranbaixin
+license: MIT
+abstract: Let C be a binary linear code of dimension r at least 15 and length N - k, where N =
+  2^r and 1 <= k <= r. Its coordinate functionals must be nonzero and pairwise distinct. Its covering
+  radius is N/2 - k. If k < r, there is one farthest coset. If k = r, let T be the missing nonzero
+  functionals. The count is 1 + 5(N/4) if T is linearly independent, 1 + 3(N/4)^2 if T has rank
+  r - 2 and sum zero, and 1 otherwise. Each farthest coset contributes N words. All three counts
+  at k = r occur by deleting r - 1 nonzero points in any given r-dimensional binary vector space
+  and evaluating its dual on the remaining nonzero points.
+repository-code: https://github.com/Ranbaixin/three-weight-code-involutions
+keywords:
+- binary simplex codes
+- covering radius
+- coset leaders
+- Lean 4

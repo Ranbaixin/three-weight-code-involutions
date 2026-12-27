@@ -1,0 +1,97 @@
+name = "ThreeWeightCodes"
+version = "1.0.0"
+defaultTargets = ["Solution"]
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+[[lean_lib]]
+name = "IntegralWalshDefs"
+[[lean_lib]]
+name = "SimplexSpin"
+[[lean_lib]]
+name = "SimplexTrace"
+[[lean_lib]]
+name = "SimplexClique"
+[[lean_lib]]
+name = "FinitePalette"
+[[lean_lib]]
+name = "SimplexPalette"
+[[lean_lib]]
+name = "SimplexPeak"
+[[lean_lib]]
+name = "SimplexDistance"
+[[lean_lib]]
+name = "SimplexSupport"
+[[lean_lib]]
+name = "SimplexFar"
+[[lean_lib]]
+name = "SimplexTop"
+[[lean_lib]]
+name = "SimplexFlips"
+[[lean_lib]]
+name = "SimplexFlipGeometry"
+[[lean_lib]]
+name = "SimplexFlipRank"
+[[lean_lib]]
+name = "SimplexFifteenDetect"
+[[lean_lib]]
+name = "SimplexFifteenRooms"
+[[lean_lib]]
+name = "SimplexFifteenSavings"
+[[lean_lib]]
+name = "SimplexFifteenPigeon"
+[[lean_lib]]
+name = "SimplexRepeat"
+[[lean_lib]]
+name = "SimplexCode"
+[[lean_lib]]
+name = "SimplexConvolve"
+[[lean_lib]]
+name = "SimplexCubic"
+[[lean_lib]]
+name = "SimplexCharge"
+[[lean_lib]]
+name = "SimplexFifteenTrace"
+[[lean_lib]]
+name = "SimplexFifteenPeak"
+[[lean_lib]]
+name = "SimplexSpread"
+[[lean_lib]]
+name = "SimplexFifteenExclude"
+[[lean_lib]]
+name = "SimplexLinear"
+[[lean_lib]]
+name = "SimplexFlipBoundary"
+[[lean_lib]]
+name = "SimplexFlipUniqueness"
+[[lean_lib]]
+name = "SimplexCosetMasks"
+[[lean_lib]]
+name = "SimplexCosetIndex"
+[[lean_lib]]
+name = "SimplexCosetIncidence"
+[[lean_lib]]
+name = "SimplexCosetHyperplane"
+[[lean_lib]]
+name = "SimplexCosetCodimTwo"
+[[lean_lib]]
+name = "SimplexCosetCount"
+[[lean_lib]]
+name = "SimplexCosetIntrinsic"
+[[lean_lib]]
+name = "SimplexCosetPunctures"
+[[lean_lib]]
+name = "SimplexCosetWitness"
+[[lean_lib]]
+name = "SimplexCosetCanonical"
+[[lean_lib]]
+name = "SimplexCosetSpectrum"
+[[lean_lib]]
+name = "SimplexFifteenPrefix"
+[[lean_lib]]
+name = "SimplexFifteenProjective"
+[[lean_lib]]
+name = "Solution"
+[[lean_lib]]
+name = "Challenge"

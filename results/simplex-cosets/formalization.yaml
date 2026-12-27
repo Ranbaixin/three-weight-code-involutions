@@ -1,0 +1,115 @@
+version: v0.4
+project:
+  name: Farthest cosets of punctured binary simplex codes
+  description: Let C be a binary linear code of dimension r at least 15 and length N - k, where
+    N = 2^r and 1 <= k <= r. Its coordinate functionals must be nonzero and pairwise distinct.
+    Its covering radius is N/2 - k. If k < r, there is one farthest coset. If k = r, let T be
+    the missing nonzero functionals. The count is 1 + 5(N/4) if T is linearly independent, 1 +
+    3(N/4)^2 if T has rank r - 2 and sum zero, and 1 otherwise. Each farthest coset contributes
+    N words. All three counts at k = r occur by deleting r - 1 nonzero points in any given r-dimensional
+    binary vector space and evaluating its dual on the remaining nonzero points.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B75
+  - 94B05
+  - 05B25
+sources:
+- title: Farthest cosets of punctured binary simplex codes
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/blob/70fca29421f52ee555c1182f27f834a3fc81eaaf/README.md
+  authors:
+  - Ranbaixin
+  relationship: formalizes
+  note: Project mathematical account in the README. The proof and account were developed together.
+    The earlier implementation is listed separately.
+- title: Covering radius—survey and recent results
+  id: https://doi.org/10.1109/TIT.1985.1057043
+  type: paper
+  authors:
+  - G. D. Cohen
+  - M. G. Karpovsky
+  - H. F. Mattson, Jr.
+  - J. R. Schatz
+  relationship: background
+  note: Page 330, after Lemma 1, for the full simplex code and the effect of one deletion on the
+    radius. The Lean proof does not assume these results.
+- title: On the cosets of the simplex code
+  id: https://doi.org/10.1016/0012-365X(85)90025-1
+  type: paper
+  authors:
+  - T. Helleseth
+  - H. F. Mattson, Jr.
+  relationship: background
+  note: The published abstract gives uniqueness for the full simplex code. Only the abstract was
+    used for this comparison.
+related_formalizations:
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/70fca29421f52ee555c1182f27f834a3fc81eaaf
+  relationship: adapts
+  note: Same two results and same underlying Lean proofs. This version inlines the dual indexing
+    in the comparison modules so the challenge imports only Mathlib. Both versions represent one
+    development.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Codex developed the proof, wrote the Lean files and exposition, checked the
+      mapping between them and prepared this submission. Separate sessions reviewed the statements,
+      argument and tests.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Earlier exploration and checks in the wider project. No particular step of
+      this argument is attributed to those tools.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Independent Codex sessions inspected mathematical scope, proof dependencies, statement
+    alignment and test evidence. These are machine reviews. No human mathematical review or peer
+    review is claimed.
+fidelity:
+  divergences: The mathematical scope agrees with the cited project note. The range r >= 15 is
+    sufficient and is not claimed sharp. Counts use fixed coordinates, without quotienting by
+    coordinate permutations. The boundary spectrum describes the values over varying deletion
+    sets. Two deliberate placeholders in Challenge.lean specify the comparison targets. Solution.lean
+    imports neither that file nor any external computation. The permitted axioms are propext,
+    Classical.choice and Quot.sound. Novelty is unknown.
+status:
+  scope: Both the exact count and the complete endpoint spectrum.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: PuncturedSimplex.exact_counts
+    file: Solution.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: PuncturedSimplex.check_spectrum
+    file: Solution.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
