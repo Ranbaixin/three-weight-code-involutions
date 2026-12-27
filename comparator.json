@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Clique32Exact",
+  "theorem_names": [
+    "ThreeWeight.General.Clique32.constraints_iff",
+    "ThreeWeight.General.Clique32.twelve_distinct"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
