@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ThreeWeight.Edge32Comparison.collision",
+    "ThreeWeight.Edge32Comparison.sharp",
+    "ThreeWeight.Edge32Comparison.maximal_of_spectrum"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

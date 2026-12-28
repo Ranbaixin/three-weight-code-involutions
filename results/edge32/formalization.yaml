@@ -1,0 +1,321 @@
+version: v0.4
+project:
+  name: Four-point transversals of binary codes of length 32
+  description: >-
+    For a binary linear code C of length 32, let T(C) count the four-element sets
+    of coordinates that meet the support of every word of weight 20. Two projective
+    codes of dimension 10 and minimum distance 12 have T(C) = 10085 and the same
+    weight distribution, yet no coordinate permutation takes one to the other.
+    Each has 1, 150, 160, 271, 256, 90 and 96 words of weights 0, 12, 13, 16, 17,
+    20 and 21 respectively, and no others. Every binary linear code of length 32,
+    dimension 10 and minimum distance at least 12 that admits no extension to
+    dimension 11 at the same length and distance threshold has covering radius at
+    most 11. Both examples admit no such extension and attain this bound at the
+    all-one vector. For any binary linear code of length 32, dimension 10 and
+    minimum distance at least 12 with the displayed distribution, no strictly
+    larger binary linear code on the same coordinates has minimum distance at least 12.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.IT
+  - math.CO
+  msc2020:
+  - 94B05
+  - 94B75
+sources:
+- title: Four-point transversals of binary codes of length 32
+  authors:
+  - Ranbaixin
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/blob/a340bb7ea56a7423bc1a741a8539c5ee3aa9a7ac/README.md
+  relationship: formalizes
+  note: >-
+    This project note and the Lean proofs were developed together. Its three rows
+    under What is compared describe the three selected declarations, with shared
+    witnesses and overlapping conclusions. The corresponding software appears
+    separately under related formalizations.
+- title: Extendible binary codes of length 32, their covering layers and their parents
+  authors:
+  - Ranbaixin
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/blob/091ed00cb3a73479eff9cb6dc79dedcc3e699905/results/layers32/README.md
+  relationship: adapts
+  note: >-
+    The earlier work relates covering radius 12 to extension in dimension 10
+    and distinguishes the nine extendible classes by T. Here we study the
+    complementary case. The upper bound follows from the earlier criterion.
+    The two inequivalent examples attain it and have equal T and equal weight
+    distributions. The earlier boundary pair had T values 160 and 272.
+- title: A missing position in the minimum supports of binary codes of length 32
+  authors:
+  - Ranbaixin
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/blob/a698599030e59dee7168becbcb9f56ae8c2a66da/results/missed32/README.md
+  location: Sections 1–3 and 5 of the argument
+  relationship: adapts
+  note: >-
+    The two index-2 representatives are already inequivalent in that
+    classification. Its formulas give their common weight distribution,
+    covering radius 11 and distance 11 from the all-one vector. We test
+    the weight-20 transversal statistic on this pair.
+- title: Reconstructing binary codes of length 32 from their minimum supports
+  authors:
+  - Ranbaixin
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/blob/db890ac47b84a4d1ed8899e8f895e06d86dad8e1/results/rebuild32/README.md
+  location: Section 5 of the argument, tag 2 and the displayed permutation
+  relationship: adapts
+  note: >-
+    A permutation identifies the even subcodes of these two representatives.
+    As weight 20 is even, this already implies equality of T. Here Lean
+    computes the common value 10085 directly and distinguishes the codes
+    by recomputing T after clearing their parity position. The earlier
+    permutation is not used in the proof.
+- title: rebuild32/incidence.py
+  authors:
+  - Ranbaixin
+  type: other
+  id: https://github.com/Ranbaixin/three-weight-code-involutions/blob/fa92670dc3da26343989ac849e58abba7549b277/rebuild32/incidence.py
+  relationship: background
+  note: >-
+    For the same two representatives, the finite check counts 10050 four-sets
+    contained in exactly two minimum supports. Those supports have size 12.
+    The present statistic tests intersection with every support of size 20.
+    The Lean proof takes no data from that script.
+- title: Optimal binary linear codes of length ≤ 30
+  authors:
+  - D. B. Jaffe
+  type: paper
+  id: https://doi.org/10.1016/S0012-365X(99)00135-1
+  relationship: background
+  note: >-
+    The covering library cites the publisher's abstract for the two binary
+    [32,11,12] parent classes. The obstruction used here follows from the
+    allowed parent weights proved in the included Lean code.
+- title: Minimum lengths for codes with given minimal primal and dual distance
+  authors:
+  - I. Bouyukliev
+  - E. Jacobsson
+  type: paper
+  id: https://www.moi.math.bas.bg/oc2009/a4.pdf
+  relationship: background
+  note: >-
+    The earlier project account cites page 23 for the two parent classes and
+    their weight distribution. We do not assume a classification table.
+- title: Divisible minimal codes
+  authors:
+  - V. Chubenko
+  - S. Kurz
+  type: paper
+  id: https://arxiv.org/abs/2312.00885v3
+  relationship: background
+  note: >-
+    The project bibliography points to page 10 for representatives of the
+    two length-31 types obtained by deleting the zero position. The witnesses
+    here have 32 positions and a specified replacement at position zero.
+- title: The Covering Radius of Cyclic Codes of Length up to 31
+  authors:
+  - D. E. Downie
+  - N. J. A. Sloane
+  type: paper
+  id: https://neilsloane.com/doc/Me120.pdf
+  relationship: background
+  note: >-
+    The covering library cites Table I for related length-31 covering data.
+    Here the radius 11 refers to the two dimension-10 examples of length 32.
+- title: Infinite families of 2-designs and 3-designs from linear codes
+  authors:
+  - C. Ding
+  - C. Li
+  type: paper
+  id: https://arxiv.org/abs/1607.04813v1
+  relationship: background
+  note: >-
+    The earlier project account cites Theorem 15 and the end of Section 5
+    for the parent support designs. The included library proves the spanning
+    property it uses in the covering argument.
+- title: The [32,10,12] TFCI code
+  authors:
+  - A. E. Brouwer
+  type: paper
+  id: https://aeb.win.tue.nl/codes/tfci/tfci.pdf
+  relationship: background
+  note: >-
+    The earlier covering project discusses the arrays on page 3. Its account
+    notes that the TFCI code contains the all-one word. The two examples here
+    have maximum weight 21, despite having the same length, dimension and
+    minimum distance as the TFCI code.
+related_formalizations:
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a340bb7ea56a7423bc1a741a8539c5ee3aa9a7ac
+  relationship: other
+  note: >-
+    This is the same development. All 116 files, including the two Lean
+    interfaces and all proof modules, are reproduced byte for byte here.
+    The project directory adds metadata and palomar.json for the registry's
+    choice of checkers. The three declarations and their proofs are unchanged.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/091ed00cb3a73479eff9cb6dc79dedcc3e699905/results/layers32
+  relationship: builds-on
+  note: >-
+    We include 94 unchanged proof modules. They supply the dimension-11
+    weight constraint, the radius and extension criterion, the transversal
+    invariant and its two values after clearing position zero. In particular
+    the proof of separate in Edge32Base uses the counts in Hit32Check1 and Hit32Check3.
+    Edge32Code3 and Edge32Code5 reuse the same steps to check membership
+    of the two tables of row combinations.
+    The modified examples lie outside both earlier classifications.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/a698599030e59dee7168becbcb9f56ae8c2a66da/results/missed32
+  relationship: adapts
+  note: >-
+    Mark32Classes.lean, lines 27–43, distinguishes the representatives
+    with indices (false,2) and (true,2). They use exponents 3 and 5,
+    respectively, with (0,1) at zero as in Mark32Normal and Mark32Orbit.
+    Edge32Base specializes the parity and clearing argument of Pin32Base
+    and Pin32Align. The proof imports no Mark32 or Pin32 modules.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/db890ac47b84a4d1ed8899e8f895e06d86dad8e1/results/rebuild32
+  relationship: other
+  note: >-
+    Rebuild32Across.lean, lines 84–89, proves across_even for this pair.
+    Rebuild32Q2Check32 and Rebuild32Q2Check52 contain the same packed
+    row combinations as Edge32Code3 and Edge32Code5. The earlier test
+    counts four-sets contained in exactly two minimum supports, giving 10050.
+    Edge32Hit3 and Edge32Hit5 use different masks for the weight-20
+    transversal test. No Rebuild32 module is imported.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/b5b03fa2e36fa4416cd42e3bd2340ebb8b403c24/results/all32
+  relationship: builds-on
+  note: >-
+    The covering library carries forward the earlier classification for
+    nonzero weights in {12,16,20}. The retained proof modules include this
+    work. The two displayed codes also have nonzero words of odd weight.
+- id: https://github.com/Ranbaixin/three-weight-code-involutions/tree/70b018a91c5991613918af09e6b358010a866490/results/short31
+  relationship: other
+  note: >-
+    The companion project studies the length-31 problem and the duals of
+    the parents. Both projects share earlier library modules. Here clearing
+    a coordinate leaves a zero column in a word of length 32.
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    models:
+    - OpenAI GPT-6 family
+    prompting_notes: >-
+      Codex developed the covering library and the Edge32 arguments, wrote
+      the Lean sources, generated the finite tables and prepared the
+      comparison files, checks and exposition. Separate sessions examined
+      the mathematics, witness data, statement alignment and source history.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: >-
+      Earlier shared work only. The covering project credits DeepSeek Flash
+      with suggesting an index-swap parity argument and MiMo with earlier
+      checks. We do not attribute the Edge32 collision proof to those tools.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: >-
+    Independent Codex sessions reviewed the claims and recomputed the two
+    examples. These are machine reviews. No human mathematical review,
+    peer review or priority claim is made. Novelty is unknown.
+fidelity:
+  divergences: >-
+    The three targets have the scope stated in the project note. All
+    coordinates are retained. Equivalence allows every permutation of the
+    32 coordinates. Extension means inclusion in a binary linear code on
+    those coordinates with dimension 11 and minimum distance at least 12.
+    Over the binary field the weight of x + y is the Hamming distance
+    between x and y. The universal part of sharp bounds the distance
+    from every ambient word to the code. The witness predicate adds
+    attainment, including at the all-one vector. Only the two witnesses
+    must be projective. The sharp bound and
+    maximality do not classify all nonextendible codes. The three deliberate
+    holes in Challenge.lean specify the targets. Solution.lean imports the
+    proofs independently. The comparison permits propext, Classical.choice
+    and Quot.sound. Lean checks the finite certificates internally. The
+    papers are cited through earlier project accounts. Their contents
+    were not independently rechecked for this comparison.
+    No external classification, Python calculation or model output is a
+    proof assumption.
+status:
+  scope: >-
+    Solution.lean and its proof imports. The three deliberate placeholders
+    in Challenge.lean are excluded from the counts.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: ThreeWeight.Edge32Comparison.collision
+    file: Solution.lean
+    comparator_config: palomar.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: ThreeWeight.Edge32Comparison.sharp
+    file: Solution.lean
+    comparator_config: palomar.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: ThreeWeight.Edge32Comparison.maximal_of_spectrum
+    file: Solution.lean
+    comparator_config: palomar.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+alignment:
+- declaration: ThreeWeight.Edge32Comparison.collision
+  source: Project note README.md, What is compared, row collision (line 13)
+  note: >-
+    Solution.lean lines 61–67 apply Edge32.lean lines 44–51. The claim
+    is existential. The proof uses the explicit rows of Y3 and Y5. The
+    field description of the columns (x,x^e) with (0,1) at zero is
+    checked by tables.py for e = 3 and 5. Lean works directly with
+    binary rows. Both codes are projective, have the given spectrum and
+    T = 10085, admit no extension and attain radius 11 at the all-one
+    vector. An equivalence must preserve the unique parity position.
+    Clearing this bit in every word retains all 32 positions and gives codes
+    with transversal counts 930 and 1085. For each example the proof checks
+    two tables of 32 row combinations. Their pairwise sums give all 1024
+    words. Each coordinate mask records which weight-20 words vanish there.
+    Hit32.compute counts four-sets whose four masks have empty intersection.
+- declaration: ThreeWeight.Edge32Comparison.sharp
+  source: Project note README.md, What is compared, row sharp (line 14)
+  note: >-
+    Solution.lean lines 69–73 apply Edge32.lean lines 54–64. For every
+    nonextendible code of dimension 10 and minimum distance at least 12
+    the bound requires no projectivity or spectrum hypothesis.
+    Deep32.bound gives a radius of at most 12. A word farther away
+    would give a parent in which the weight-12 words lie in a proper
+    subspace, contradicting Design32.span_minimum. Deep32.radius_iff_extension
+    rules out equality at 12 without an extension. The same two inequivalent
+    witnesses give equality at 11 because their largest weight is 21.
+- declaration: ThreeWeight.Edge32Comparison.maximal_of_spectrum
+  source: Project note README.md, What is compared, row maximal_of_spectrum (line 15)
+  note: >-
+    Solution.lean lines 75–78 apply Edge32.lean lines 27–36. For the
+    dimension-10 code the hypothesis specifies every weight frequency,
+    including the zero word and zero counts at unlisted weights.
+    The conclusion covers
+    all binary linear supercodes of minimum distance at least 12 on the same
+    coordinates, with no restriction on their dimension. Parent32.forced
+    excludes weight 13 from any dimension-11 parent. A word in a proper
+    supercode outside the given code would already give such a parent.

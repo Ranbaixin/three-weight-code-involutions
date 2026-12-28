@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: software
+title: Four-point transversals of binary codes of length 32
+message: Cite the formalization by its title, author and the full commit you used.
+authors:
+- alias: Ranbaixin
+license: MIT
+abstract: For a binary linear code C of length 32, let T(C) count the four-element sets of
+  coordinates that meet the support of every word of weight 20. Two projective codes of
+  dimension 10 and minimum distance 12 have T(C) = 10085 and the same weight distribution, yet
+  no coordinate permutation takes one to the other. Each has 1, 150, 160, 271, 256, 90 and 96
+  words of weights 0, 12, 13, 16, 17, 20 and 21 respectively, and no others. Every binary
+  linear code of length 32, dimension 10 and minimum distance at least 12 that admits no
+  extension to dimension 11 at the same length and distance threshold has covering radius at
+  most 11. Both examples admit no such extension and attain this bound at the all-one vector.
+  For any binary linear code of length 32, dimension 10 and minimum distance at least 12 with
+  the displayed distribution, no strictly larger binary linear code on the same coordinates has
+  minimum distance at least 12.
+repository-code: https://github.com/Ranbaixin/three-weight-code-involutions
+keywords:
+- binary linear codes
+- covering radius
+- code equivalence
+- transversals
+- Lean 4
