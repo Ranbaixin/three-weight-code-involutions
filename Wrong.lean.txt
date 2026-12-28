@@ -1,0 +1,5 @@
+import Solution
+
+example : False := @ThreeWeight.Edge32Comparison.collision
+example : False := @ThreeWeight.Edge32Comparison.sharp
+example : False := @ThreeWeight.Edge32Comparison.maximal_of_spectrum
