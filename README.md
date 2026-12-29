@@ -2,6 +2,8 @@
 
 Let $C$ be a full-support binary linear code of length 48 and dimension 9. Assume every nonzero word has weight 20, 24 or 28. **Every involutory coordinate automorphism of $C$ fixes a coordinate.** Consequently a coordinate automorphism cannot have four cycles of length 12, six cycles of length 8, or any uniform positive even cycle length. Projective codes have full support, so the obstruction applies to the projective parameters in Table 1 of Kiermaier, Kurz, Solé, Stoll and Wassermann. The unrestricted existence question is outside the theorem. [Original paper and Table 1](https://doi.org/10.1007/s10623-022-01118-z)
 
+**The unrestricted question.** With the same length and allowed weights, the maximum dimension is 8, even with zero or repeated columns and no symmetry assumption. The [separate Lean proof](https://github.com/Ranbaixin/discrete-theory-proofs/blob/0decb16cb67d56d0f2a0b4017d29713504a1bdb9/TARGETS.md#componentsp1) includes an example attaining all three weights. To reproduce it, use `components/P1` in the [length-48 release](https://github.com/Ranbaixin/discrete-theory-proofs/releases/tag/binary-codes-48-v1.0.0). The argument below establishes the conditional obstruction directly.
+
 ## Proof
 
 For a word $x$, write $A(x)=48-2\,\mathrm{wt}(x)$. This is the sum of the 48 signs $(-1)^{x_i}$. Each coordinate is nonzero on some codeword. Translating by such a word cancels the signs in pairs, so the sum of $A(x)$ over $C$ vanishes. At every nonzero word, $A(x)$ is $8$, $0$ or $-8$ and $A(x)^3=64A(x)$. At zero it is 48. Therefore
